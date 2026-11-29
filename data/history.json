@@ -431,8 +431,15 @@
   "layout": "a-gravure-blanc",
   "photo": "",
   "category": "service",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "17913449769575043",
+    "container": "17918082156550679",
+    "permalink": "https://www.instagram.com/stories/lecomptoirdurotatif/4041180663316028786"
+   }
+  },
   "price": "",
   "error": ""
  },
