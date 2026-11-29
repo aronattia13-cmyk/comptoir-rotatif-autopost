@@ -97,3 +97,5 @@
 {"ts": "2026-11-29T01:38:40+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-11-29T01:38:42+01:00", "event": "planifié", "uid": "2026-12-07-mon-post", "family": "product", "title": "Détartreur compatible Satelec DTE avec LED", "reason": ""}
 {"ts": "2026-11-29T01:38:44+01:00", "event": "planifié", "uid": "2026-12-07-mon-story", "family": "product", "title": "Détartreur compatible EMS Woodpecker sans LED", "reason": ""}
+{"ts": "2026-11-29T09:31:41+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-11-29T09:32:00+01:00", "event": "publié", "uid": "2026-11-29-sun-post", "links": {"instagram": "https://www.instagram.com/p/DgUaDQ6m_J8/", "facebook": "https://www.facebook.com/122121827061321317/posts/122122858083321317"}}
