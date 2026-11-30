@@ -482,8 +482,15 @@
   "layout": "a-blanc",
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_10_bb3052b3-4600-48ed-aa48-863e699b0629.png?v=1750350666",
   "category": "contre-angle",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "18149095114609963",
+    "container": "17918259882550679",
+    "permalink": "https://www.instagram.com/stories/lecomptoirdurotatif/4041905499511569223"
+   }
+  },
   "price": "779.99",
   "error": ""
  },
