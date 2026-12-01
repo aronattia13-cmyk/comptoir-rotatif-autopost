@@ -115,3 +115,5 @@
 {"ts": "2026-12-01T09:58:42+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-12-01T09:58:45+01:00", "event": "planifié", "uid": "2026-12-09-wed-post", "family": "product", "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray", "reason": ""}
 {"ts": "2026-12-01T09:58:46+01:00", "event": "planifié", "uid": "2026-12-09-wed-story", "family": "product", "title": "Détartreurs compatibles Satelec DTE avec LED", "reason": ""}
+{"ts": "2026-12-01T16:31:39+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-01T16:31:50+01:00", "event": "publié", "uid": "2026-12-01-tue-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4042630258926438541"}}
