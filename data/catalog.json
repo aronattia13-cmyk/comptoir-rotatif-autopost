@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T09:58:42+01:00",
+ "fetched": "2026-12-01T20:21:38+01:00",
  "products": [
   {
    "id": "15012991664451",
@@ -129,7 +129,7 @@
   {
    "id": "15012987339075",
    "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
-   "title": "Lot de 50 DETARTREURS COMPTATIBLES EMS WOODPECKER AVEC LED",
+   "title": "Lot de 50 DETARTREURS COMPATIBLES EMS WOODPECKER AVEC LED",
    "display_name": "Détartreurs compatibles EMS Woodpecker avec LED",
    "reference": "detatreur-comptatible-ems-woodpecker-avec-led",
    "reference_is_sku": false,
@@ -176,7 +176,7 @@
   {
    "id": "15012980195651",
    "handle": "detartreur-comptatible-satelec-dte-avec-led",
-   "title": "Lot de 50 DETARTREURS COMPTATIBLES SATELEC DTE AVEC LED",
+   "title": "Lot de 50 DETARTREURS COMPATIBLES SATELEC DTE AVEC LED",
    "display_name": "Détartreurs compatibles Satelec DTE avec LED",
    "reference": "detartreur-comptatible-satelec-dte-avec-led",
    "reference_is_sku": false,
@@ -246,7 +246,7 @@
   {
    "id": "15005079568707",
    "handle": "connection-satelec-dte-avec-led",
-   "title": "Lot de 5 DETARTREUR COMPTATIBLE SATELEC DTE AVEC LED",
+   "title": "Lot de 5 DETARTREUR COMPATIBLE SATELEC DTE AVEC LED",
    "display_name": "Détartreur compatible Satelec DTE avec LED",
    "reference": "connection-satelec-dte-avec-led",
    "reference_is_sku": false,
@@ -269,7 +269,7 @@
   {
    "id": "15005078815043",
    "handle": "connection-satelec-dte",
-   "title": "Lot de 5 DETARTREUR COMPTATIBLE SATELEC DTE SANS LED",
+   "title": "Lot de 5 DETARTREUR COMPATIBLE SATELEC DTE SANS LED",
    "display_name": "Détartreur compatible Satelec DTE sans LED",
    "reference": "connection-satelec-dte",
    "reference_is_sku": false,
@@ -292,7 +292,7 @@
   {
    "id": "15005077504323",
    "handle": "ems-woodpecker",
-   "title": "Lot de 5 DETARTREUR COMPTATIBLE EMS WOODPECKER AVEC LED",
+   "title": "Lot de 5 DETARTREUR COMPATIBLE EMS WOODPECKER AVEC LED",
    "display_name": "Détartreur compatible EMS Woodpecker avec LED",
    "reference": "ems-woodpecker",
    "reference_is_sku": false,
