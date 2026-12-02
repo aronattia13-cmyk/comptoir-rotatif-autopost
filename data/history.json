@@ -556,8 +556,20 @@
   "layout": "a-gravure-brume",
   "photo": "",
   "category": "service",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "18166449745538049",
+    "container": "17918571489550679",
+    "permalink": "https://www.instagram.com/p/DgcIbpBkUdN/"
+   },
+   "facebook": {
+    "status": "published",
+    "id": "1150324318158203_122123144883321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122123144883321317"
+   }
+  },
   "price": "",
   "error": ""
  },
