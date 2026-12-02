@@ -119,21 +119,3 @@ def test_blog_and_service_render():
 
 def test_kerning_engine_available():
     assert features.check("raqm"), "libraqm missing: kerning would be off"
-
-
-def test_design_extra_specs_never_invented():
-    from types import SimpleNamespace
-    from comptoir import design_extra
-    p = SimpleNamespace(display_name="Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray")
-    rows = dict(design_extra.specs(p))
-    assert rows == {"Rapport": "1:1", "Bague": "bleue", "Vitesse": "40 000 tr/min", "Éclairage": "LED", "Spray": "simple"}
-    q = SimpleNamespace(display_name="Détartreur compatible EMS Woodpecker sans LED")
-    assert dict(design_extra.specs(q)) == {"Compatibilité": "EMS Woodpecker", "Éclairage": "sans LED"}
-
-
-def test_design_extra_story_never_post_only():
-    from types import SimpleNamespace
-    from comptoir import design_extra
-    p = SimpleNamespace(lot_size=5, display_name="Turbine raccord rapide KaVo LED triple spray", handle="t", category="turbine")
-    assert not design_extra.eligible("v-fiche", p, "story", [], {})
-    assert not design_extra.eligible("v-gamme", p, "story", [], {})

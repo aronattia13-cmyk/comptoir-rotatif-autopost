@@ -28,12 +28,6 @@ def check_item(item: PlanItem, catalog: list[Product], verify_urls: bool = True)
             shown = item.payload.get("rendered_price")
             if shown and Decimal(shown) != Decimal(item.price):
                 errors.append(f"le visuel affiche un ancien prix ({shown} au lieu de {item.price}) : visuel à régénérer")
-        for h, shown_x in (item.payload.get("rendered_extra_prices") or {}).items():
-            x = next((y for y in catalog if y.handle == h), None)
-            if x is None or not x.available:
-                errors.append(f"produit {h} du visuel indisponible : visuel à régénérer")
-            elif x.price != Decimal(shown_x):
-                errors.append(f"prix de {h} modifié ({shown_x} -> {x.price}) : visuel à régénérer")
         if verify_urls and item.url and not check_url(item.url):
             errors.append(f"fiche produit injoignable: {item.url}")
     elif item.family == "tip":

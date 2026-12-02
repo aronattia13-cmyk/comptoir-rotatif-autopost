@@ -19,7 +19,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import design, design_extra
+from . import design
 from .blog import Article, usable
 from .catalog import Product, publishable
 from .history import Entry, History
@@ -271,37 +271,13 @@ class Planner:
             for p in self.products:
                 if product_family(p, self.families) != fam:
                     continue
-                free = [l for l in order if not self.visual_used(p.handle, surface, l, today)
-                        and design_extra.eligible(l, p, surface, self.products, self.families)
-                        and not self._layout_cooling(l, today)]
+                free = [l for l in order if not self.visual_used(p.handle, surface, l, today)]
                 if free:
-                    cands.append((self.h.last_date(reference=p.handle) or date(2000, 1, 1), p.handle, p,
-                                  self._pick_free(free, weights, surface)))
+                    cands.append((self.h.last_date(reference=p.handle) or date(2000, 1, 1), p.handle, p, free[0]))
             if cands:
                 _, _, p, layout = min(cands, key=lambda c: (c[0], c[1]))
                 return p, layout
         return None
-
-    def _pick_free(self, free: list[str], weights: dict[str, float], surface: str = "post") -> str:
-        """Parmi les visuels encore inédits pour ce produit et ce support, celui le plus en retard
-        sur sa part cible ; jamais la même mise en page que les 2 derniers visuels produits du même
-        support ni que le dernier visuel produit (variété sans répétition)."""
-        recent = [e.layout for e in self.h.recent(40, family="product") if e.layout in weights]
-        n = len(recent) + 1
-        same = [e.layout for e in self.h.recent(60, family="product") if e.surface == surface][-2:]
-        avoid = set(same) | ({recent[-1]} if recent else set())
-        ranked = sorted(free, key=lambda v: (-(weights[v] * n - recent.count(v)), -weights[v]))
-        return next((v for v in ranked if v not in avoid), ranked[0])
-
-    def _layout_cooling(self, layout: str, today: date) -> bool:
-        """Mises en page multi-produits (trio, gamme) : espacées dans le temps, tous supports confondus."""
-        cds = self.s.get("layout_cooldown_days") or {}
-        group = design_extra.MULTI if layout in design_extra.MULTI else {layout}
-        days = cds.get(layout)
-        if not days:
-            return False
-        return any(e.family == "product" and e.layout in group and e.status not in ("missed", "skipped")
-                   and 0 <= (today - date.fromisoformat(e.date)).days < days for e in self.h.entries)
 
     def pick_tip(self, today: date):
         cd = self.cd.get("same_tip", 60)
