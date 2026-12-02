@@ -306,8 +306,10 @@ def cmd_refresh(args):
                 data_changed = True
             continue
         shown = payload.get("rendered_price") or q["price"]
+        extras_ok = all(any(x.handle == h and x.available and x.price == Decimal(v) for x in products)
+                        for h, v in (payload.get("rendered_extra_prices") or {}).items())
         if (p.price == Decimal(q["price"]) and Decimal(shown) == p.price
-                and p.lot_size == q["lot_size"] and p.display_name == q["title"]):
+                and p.lot_size == q["lot_size"] and p.display_name == q["title"] and extras_ok):
             continue
         old = shown
         it = planner.PlanItem(**{**q, "status": "planned"})

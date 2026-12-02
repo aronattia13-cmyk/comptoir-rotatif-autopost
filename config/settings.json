@@ -128,11 +128,16 @@
   "post_format": "portrait",
   "design": "A",
   "product_variants": {
-    "a-blanc": 0.7,
-    "a-brume": 0.2,
-    "a-blanc-serif": 0.1
+    "a-blanc": 0.35,
+    "a-brume": 0.12,
+    "a-blanc-serif": 0.08,
+    "v-prix-piece": 0.15,
+    "v-deux-lots": 0.12,
+    "v-fiche": 0.08,
+    "v-trio": 0.05,
+    "v-gamme": 0.05
   },
-  "_product_variants_doc": "Direction A variants and their target share of product visuals (validated 2026-11-15: 70/20/10).",
+  "_product_variants_doc": "Direction A. 15/11/2026 : a-blanc/a-brume/a-blanc-serif. 02/12/2026 : David valide 5 nouvelles mises en page (design_extra.py : prix par pièce, deux lots, fiche technique, trio, gamme). Parts cibles ; pour chaque produit et support, le visuel inédit le plus en retard sur sa part est choisi. Les publications déjà planifiées ou publiées ne sont jamais modifiées.",
   "meta": {
     "graph_version": "v25.0",
     "container_poll_seconds": 5,
@@ -173,5 +178,10 @@
   "slot_overrides": {
     "2026-11-24-tue-story": "product"
   },
-  "_slot_overrides_doc": "Créneau précis -> type imposé (ex. publicité produit à la place d'un conseil retiré). Les règles de rotation, prix Shopify et anti-doublon s'appliquent."
+  "_slot_overrides_doc": "Créneau précis -> type imposé (ex. publicité produit à la place d'un conseil retiré). Les règles de rotation, prix Shopify et anti-doublon s'appliquent.",
+  "layout_cooldown_days": {
+    "v-trio": 10,
+    "v-gamme": 10
+  },
+  "_layout_cooldown_doc": "Visuels multi-produits (trio, gamme) : au moins 10 jours entre deux, tous supports confondus."
 }

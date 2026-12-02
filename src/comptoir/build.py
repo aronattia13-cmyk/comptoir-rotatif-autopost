@@ -8,7 +8,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from . import captions, design, media, whatsapp
+from . import captions, design, design_extra, media, whatsapp
 from .blog import Article
 from .catalog import Product
 from .planner import PlanItem
@@ -36,6 +36,11 @@ def product_shot(p: Product, need_cutout: bool) -> design.Shot:
     return design.prepare(imgs[design.choose_photo(imgs)], need_cutout)
 
 
+def _families() -> dict:
+    import json
+    return json.loads((ROOT / "config" / "settings.json").read_text()).get("product_families") or {}
+
+
 def file_sha256(path) -> str:
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
@@ -56,8 +61,15 @@ def build_item(item: PlanItem, products: list[Product], articles: list[Article],
 
     if item.family == "product":
         p = next(x for x in products if x.handle == item.reference)
-        shot = product_shot(p, need_cutout=item.layout == "a-brume")
-        img = design.product_story(p, shot, item.layout) if story else design.product_post(p, shot, item.layout)
+        if item.layout in design_extra.LAYOUTS:
+            fams = _families()
+            img = design_extra.render(item.layout, p, item.surface, products, fams,
+                                      lambda x: product_shot(x, need_cutout=True))
+            item.payload["rendered_extra_prices"] = {x.handle: str(x.price) for x in
+                                                     design_extra.extra_products(item.layout, p, products, fams)}
+        else:
+            shot = product_shot(p, need_cutout=item.layout == "a-brume")
+            img = design.product_story(p, shot, item.layout) if story else design.product_post(p, shot, item.layout)
         ig = captions.product_caption(p, seed, "instagram")
         fb = captions.product_caption(p, seed, "facebook")
     elif item.family == "blog":
