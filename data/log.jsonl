@@ -138,3 +138,6 @@
 {"ts": "2026-12-04T09:31:55+01:00", "event": "publié", "uid": "2026-12-04-fri-post", "links": {"instagram": "https://www.instagram.com/p/DghSBERjoAz/", "facebook": "https://www.facebook.com/122121827061321317/posts/122123315979321317"}}
 {"ts": "2026-12-04T16:31:39+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-04T16:31:55+01:00", "event": "publié", "uid": "2026-12-04-fri-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4044804587664210757"}}
+{"ts": "2026-12-04T20:21:18+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-04T20:21:19+01:00", "event": "planifié", "uid": "2026-12-12-sat-post", "family": "product", "title": "Détartreur compatible Satelec DTE sans LED", "reason": ""}
+{"ts": "2026-12-04T20:21:20+01:00", "event": "planifié", "uid": "2026-12-12-sat-story", "family": "product", "title": "Détartreur compatible EMS Woodpecker avec LED", "reason": ""}

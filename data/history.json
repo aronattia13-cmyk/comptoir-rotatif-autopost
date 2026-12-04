@@ -921,5 +921,37 @@
   "platforms": {},
   "price": "4529.99",
   "error": ""
+ },
+ {
+  "uid": "2026-12-12-sat-post",
+  "date": "2026-12-12",
+  "slot": "sat-post",
+  "family": "product",
+  "surface": "post",
+  "subject": "detartreur|détartreur compatible satelec dte san led",
+  "reference": "connection-satelec-dte",
+  "layout": "a-blanc",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur_3_2.png?v=1750327468",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "349.99",
+  "error": ""
+ },
+ {
+  "uid": "2026-12-12-sat-story",
+  "date": "2026-12-12",
+  "slot": "sat-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "detartreur|détartreur compatible ems woodpecker avec led",
+  "reference": "ems-woodpecker",
+  "layout": "a-brume",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur_4.png?v=1750327149",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "349.99",
+  "error": ""
  }
 ]
