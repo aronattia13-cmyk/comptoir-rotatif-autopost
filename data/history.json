@@ -658,8 +658,20 @@
   "layout": "a-blanc-serif",
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_9_4cbebde1-c6cd-4995-ba61-d93b5931132b.png?v=1749133629",
   "category": "contre-angle",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "18405913954206875",
+    "container": "17918841753550679",
+    "permalink": "https://www.instagram.com/p/DghSBERjoAz/"
+   },
+   "facebook": {
+    "status": "published",
+    "id": "1150324318158203_122123315979321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122123315979321317"
+   }
+  },
   "price": "4529.99",
   "error": ""
  },
