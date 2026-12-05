@@ -141,3 +141,6 @@
 {"ts": "2026-12-04T20:21:18+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-12-04T20:21:19+01:00", "event": "planifié", "uid": "2026-12-12-sat-post", "family": "product", "title": "Détartreur compatible Satelec DTE sans LED", "reason": ""}
 {"ts": "2026-12-04T20:21:20+01:00", "event": "planifié", "uid": "2026-12-12-sat-story", "family": "product", "title": "Détartreur compatible EMS Woodpecker avec LED", "reason": ""}
+{"ts": "2026-12-05T02:48:20+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-05T02:48:22+01:00", "event": "planifié", "uid": "2026-12-13-sun-post", "family": "product", "title": "Contre-angle 1:5 (bague rouge) LED spray", "reason": ""}
+{"ts": "2026-12-05T02:48:24+01:00", "event": "planifié", "uid": "2026-12-13-sun-story", "family": "product", "title": "Turbines raccord rapide KaVo – LED triple spray", "reason": ""}
