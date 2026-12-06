@@ -149,3 +149,6 @@
 {"ts": "2026-12-05T16:30:43+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-05T16:30:54+01:00", "event": "publié", "uid": "2026-12-05-sat-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4045528883148486380"}}
 {"ts": "2026-12-05T20:21:25+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-06T01:58:59+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-06T01:59:07+01:00", "event": "planifié", "uid": "2026-12-14-mon-post", "family": "product", "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray", "reason": ""}
+{"ts": "2026-12-06T01:59:08+01:00", "event": "planifié", "uid": "2026-12-14-mon-story", "family": "product", "title": "Détartreur compatible Satelec DTE avec LED", "reason": ""}
