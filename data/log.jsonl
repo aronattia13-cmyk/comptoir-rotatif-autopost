@@ -152,3 +152,5 @@
 {"ts": "2026-12-06T01:58:59+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-12-06T01:59:07+01:00", "event": "planifié", "uid": "2026-12-14-mon-post", "family": "product", "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray", "reason": ""}
 {"ts": "2026-12-06T01:59:08+01:00", "event": "planifié", "uid": "2026-12-14-mon-story", "family": "product", "title": "Détartreur compatible Satelec DTE avec LED", "reason": ""}
+{"ts": "2026-12-06T09:31:43+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-06T09:31:58+01:00", "event": "publié", "uid": "2026-12-06-sun-post", "links": {"instagram": "https://www.instagram.com/p/DgmbnfsDQP2/", "facebook": "https://www.facebook.com/122121827061321317/posts/122123511423321317"}}
