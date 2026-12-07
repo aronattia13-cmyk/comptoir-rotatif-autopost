@@ -839,8 +839,15 @@
   "layout": "a-brume",
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur.png?v=1750325141",
   "category": "detartreur",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "18441602350177853",
+    "container": "17919349383550679",
+    "permalink": "https://www.instagram.com/stories/lecomptoirdurotatif/4046978978007164840"
+   }
+  },
   "price": "349.99",
   "error": ""
  },
