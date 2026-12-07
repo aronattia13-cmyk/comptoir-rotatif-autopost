@@ -157,3 +157,6 @@
 {"ts": "2026-12-06T16:31:45+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-06T16:32:01+01:00", "event": "publié", "uid": "2026-12-06-sun-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4046254185808457433"}}
 {"ts": "2026-12-06T20:21:07+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-07T02:13:12+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-07T02:13:13+01:00", "event": "planifié", "uid": "2026-12-15-tue-post", "family": "service", "title": "Gravure personnalisée de vos instruments", "reason": ""}
+{"ts": "2026-12-07T02:13:15+01:00", "event": "planifié", "uid": "2026-12-15-tue-story", "family": "product", "title": "Contre-angles 1:5 (bague rouge) LED spray", "reason": ""}
