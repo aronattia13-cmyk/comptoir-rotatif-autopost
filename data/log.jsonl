@@ -160,3 +160,5 @@
 {"ts": "2026-12-07T02:13:12+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-12-07T02:13:13+01:00", "event": "planifié", "uid": "2026-12-15-tue-post", "family": "service", "title": "Gravure personnalisée de vos instruments", "reason": ""}
 {"ts": "2026-12-07T02:13:15+01:00", "event": "planifié", "uid": "2026-12-15-tue-story", "family": "product", "title": "Contre-angles 1:5 (bague rouge) LED spray", "reason": ""}
+{"ts": "2026-12-07T09:31:35+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-07T09:31:56+01:00", "event": "publié", "uid": "2026-12-07-mon-post", "links": {"instagram": "https://www.instagram.com/p/DgpAZ14mj6x/", "facebook": "https://www.facebook.com/122121827061321317/posts/122123621571321317"}}
