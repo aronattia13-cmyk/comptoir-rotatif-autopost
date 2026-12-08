@@ -167,3 +167,5 @@
 {"ts": "2026-12-08T07:27:53+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
 {"ts": "2026-12-08T07:27:54+01:00", "event": "planifié", "uid": "2026-12-16-wed-post", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker sans LED", "reason": ""}
 {"ts": "2026-12-08T07:27:59+01:00", "event": "planifié", "uid": "2026-12-16-wed-story", "family": "product", "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray", "reason": ""}
+{"ts": "2026-12-08T09:31:39+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-08T09:31:59+01:00", "event": "publié", "uid": "2026-12-08-tue-post", "links": {"instagram": "https://www.instagram.com/p/DgrlMvzFjDZ/", "facebook": "https://www.facebook.com/122121827061321317/posts/122123704071321317"}}
