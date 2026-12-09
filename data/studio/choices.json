@@ -1,5 +1,5 @@
 {
- "updated": "test-obsolete",
+ "updated": "2026-12-10T00:19:18+01:00",
  "source": "Studio pub (base « choix »), synchronisé par la tâche planifiée de Claude",
  "choices": {
   "1": "dislike",
@@ -10,6 +10,6 @@
   "14": "like",
   "15": "like",
   "17": "like",
-  "5": "like"
+  "18": "like"
  }
 }
