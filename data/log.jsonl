@@ -172,3 +172,6 @@
 {"ts": "2026-12-08T16:31:52+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-08T16:32:07+01:00", "event": "publié", "uid": "2026-12-08-tue-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4047703800236421923"}}
 {"ts": "2026-12-08T20:21:41+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
+{"ts": "2026-12-09T05:08:01+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
+{"ts": "2026-12-09T05:08:04+01:00", "event": "planifié", "uid": "2026-12-17-thu-post", "family": "product", "title": "Turbine raccord rapide KaVo – LED triple spray", "reason": ""}
+{"ts": "2026-12-09T05:08:06+01:00", "event": "planifié", "uid": "2026-12-17-thu-story", "family": "product", "title": "Détartreurs compatibles Satelec DTE avec LED", "reason": ""}
