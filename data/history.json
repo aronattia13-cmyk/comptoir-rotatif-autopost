@@ -941,8 +941,15 @@
   "layout": "a-blanc",
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_28.png?v=1750326142",
   "category": "detartreur",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "18006713244011160",
+    "container": "17919829626550679",
+    "permalink": "https://www.instagram.com/stories/lecomptoirdurotatif/4048428475899904172"
+   }
+  },
   "price": "3029.99",
   "error": ""
  },
