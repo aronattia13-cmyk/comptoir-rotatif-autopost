@@ -21,7 +21,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import blog, build, catalog, checks, planner, whatsapp
+from . import blog, build, catalog, checks, planner, studio, whatsapp
 from .history import History
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -88,6 +88,7 @@ def cmd_weekly(args):
         queue.append(it.to_dict())
         log("planifié" if it.status == "planned" else "créneau vide", uid=it.uid, family=it.family,
             title=it.title, reason=it.reason)
+    studio_reconcile(queue, history, products, articles)
     history.save()
     save_queue(queue)
     write_dashboard(products, articles, history, queue)
@@ -283,7 +284,7 @@ def cmd_refresh(args):
     history = History.load()
     queue = load_queue()
     today = paris_today().isoformat()
-    site_changed = data_changed = False
+    site_changed = data_changed = studio_reconcile(queue, history, products, articles)
     for q in queue:
         e = history.get(q["uid"])
         if q["status"] not in ("planned", "partial") or q["date"] < today:
@@ -293,8 +294,8 @@ def cmd_refresh(args):
             if img and not payload.get(key) and (ROOT / img).exists():
                 payload[key] = build.file_sha256(ROOT / img)          # backfill (older items)
                 data_changed = True
-        if q["family"] != "product":
-            continue
+        if q["family"] != "product" or studio.is_studio(q.get("layout")):
+            continue                     # Studio : jamais régénéré (contrôlé par studio_reconcile)
         p = next((x for x in products if x.handle == q["reference"]), None)
         published_somewhere = bool(e and any(v.get("status") == "published" for v in e.platforms.values()))
         if p is None or not p.available:
@@ -331,6 +332,80 @@ def cmd_refresh(args):
     print(f"refresh: visuels régénérés={site_changed}")
 
 
+def _sync_entry(e, it):
+    if e:
+        e.family, e.subject, e.reference, e.layout = it.family, it.subject, it.reference, it.layout
+        e.photo, e.category, e.price, e.status = it.photo_url, it.category, it.price, it.status
+        e.error = it.reason if it.status != "planned" else ""
+
+
+def studio_reconcile(queue, history, products, articles, now=None) -> bool:
+    """Accorde la file d'attente avec le Studio, pour chaque créneau futur non publié :
+    - créneau Studio dont la création n'est plus ❤️, ou dont un prix affiché ne correspond plus
+      à Shopify : remplacé par un visuel standard (même créneau, aucune publication en plus) ;
+    - créneau produit réservé nommément (settings studio.pins) : reçoit la création validée.
+    Ne touche jamais un créneau déjà publié (même partiellement) ni un créneau à moins de 10 min."""
+    now = now or datetime.now(TZ)
+    st = studio.settings(_settings())
+    pool, choices = studio.load_pool(), studio.load_choices()
+    pl = planner.Planner(products, articles, history)
+    changed = False
+    for q in queue:
+        if q["status"] != "planned":
+            continue
+        it = planner.PlanItem(**q)
+        e = history.get(it.uid)
+        if it.scheduled_at() <= now + timedelta(minutes=10) or (e and any(
+                v.get("status") == "published" for v in e.platforms.values())):
+            continue
+        day = date.fromisoformat(it.date)
+        if studio.is_studio(it.layout):
+            errs = studio.check_item_errors(q, products, pool, choices)
+            if not errs:
+                continue
+            old = it.layout
+            if e:
+                e.status = "skipped"                 # ne pas se bloquer soi-même dans la rotation
+            new = planner.PlanItem(uid=it.uid, date=it.date, time=it.time, slot=it.slot, family="product",
+                                   surface=it.surface, facebook=it.facebook)
+            pl.fill_rotation(new, day)
+            if new.status == "planned":
+                build.build_item(new, products, articles)
+            q.clear(); q.update(new.to_dict())
+            _sync_entry(e, new)
+            changed = True
+            log("Studio : créneau remplacé", uid=it.uid, ancien=old, nouveau=new.layout or new.status,
+                raison="; ".join(errs))
+        elif it.family == "product" and it.uid in st["pins"] and st["enabled"]:
+            c = studio.pick(pl, day, it.surface, it.uid, pool, choices)
+            if not c:
+                log("Studio : création réservée non éligible, visuel standard conservé", uid=it.uid,
+                    creation=st["pins"][it.uid])
+                continue
+            studio.fill(it, c, products)
+            build.build_item(it, products, articles)
+            q.clear(); q.update(it.to_dict())
+            _sync_entry(e, it)
+            changed = True
+            log("Studio : création programmée", uid=it.uid, creation=c.id)
+    return changed
+
+
+def cmd_studio(args):
+    """Applique les choix du Studio à la file (après synchronisation de choices.json)."""
+    products = catalog.load_catalog(storefront_token=os.environ.get("SHOPIFY_STOREFRONT_TOKEN") or None)
+    art_file = ROOT / "data" / "articles.json"
+    articles = blog.from_dicts(json.loads(art_file.read_text())) if art_file.exists() else []
+    history = History.load()
+    queue = load_queue()
+    if studio_reconcile(queue, history, products, articles):
+        history.save()
+        save_queue(queue)
+        write_dashboard(products, articles, history, queue)
+        write_bio_page(articles, products, queue)
+    print("studio: file à jour")
+
+
 def cmd_rebuild(args):
     """Re-render planned, not-yet-published future items with current Shopify
     data and current settings (e.g. WhatsApp configured or not). Never touches
@@ -340,12 +415,13 @@ def cmd_rebuild(args):
     history = History.load()
     queue = load_queue()
     today = paris_today().isoformat()
+    studio_reconcile(queue, history, products, articles)
     for q in queue:
         e = history.get(q["uid"])
         if q["status"] != "planned" or q["date"] < today or (e and e.platforms):
             continue
         it = planner.PlanItem(**q)
-        if it.family == "product":
+        if it.family == "product" and not studio.is_studio(it.layout):
             p = next((x for x in products if x.handle == it.reference), None)
             if not p or not p.available:
                 q["status"], q["reason"] = "skipped", "produit indisponible au moment de la reconstruction"
@@ -662,6 +738,7 @@ def main(argv=None):
     d.add_argument("--mode", choices=["test", "live", "auto"], default=os.environ.get("PUBLISH_MODE", "test"))
     sub.add_parser("rebuild")
     sub.add_parser("refresh")
+    sub.add_parser("studio")
     c = sub.add_parser("meta-check")
     c.add_argument("--container-test", action="store_true")
     k = sub.add_parser("check")
@@ -677,7 +754,7 @@ def main(argv=None):
     t.add_argument("--platform", choices=["", "both", "instagram", "facebook"], default="both")
     t.add_argument("--recover-failed", action="store_true")
     args = ap.parse_args(argv)
-    {"weekly": cmd_weekly, "due": cmd_due, "meta-check": cmd_meta_check, "rebuild": cmd_rebuild, "refresh": cmd_refresh,
+    {"weekly": cmd_weekly, "due": cmd_due, "meta-check": cmd_meta_check, "rebuild": cmd_rebuild, "refresh": cmd_refresh, "studio": cmd_studio,
      "publish-test": cmd_publish_test, "check": cmd_check, "catchup": cmd_catchup}[args.cmd](args)
 
 

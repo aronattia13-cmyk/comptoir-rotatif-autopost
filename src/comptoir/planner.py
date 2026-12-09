@@ -19,7 +19,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import design
+from . import design, studio
 from .blog import Article, usable
 from .catalog import Product, publishable
 from .history import Entry, History
@@ -240,6 +240,7 @@ class Planner:
         for fam in self.families:
             if any(d in (today, today - timedelta(days=1)) for d in self._family_days(fam, today)):
                 blocked.add(fam)
+        blocked |= studio.pinned_families(self, today)     # calendrier Studio validé
         def last_surface(f):
             es = [e for e in self.h.entries if e.family == "product" and e.status not in ("missed", "skipped")
                   and e.reference in {p.handle for p in self.all_products if product_family(p, self.families) == f}]
@@ -343,6 +344,10 @@ class Planner:
 
     def fill_rotation(self, item: PlanItem, day: date):
         """Remplit un créneau du rythme 7 j/7, avec repli sans répétition ; sinon créneau vide (signalé)."""
+        if item.uid in studio.settings(self.s)["pins"]:     # créneau Studio validé nommément
+            c = studio.pick(self, day, item.surface, item.uid)
+            if c:
+                return studio.fill(item, c, self.all_products)
         order = self._share_order(day) if item.family == "auto" else self.FALLBACKS.get(item.family, [item.family])
         same_day = {e.family for e in self.h.entries if e.date == day.isoformat() and e.status not in ("missed", "skipped")}
         if item.family == "auto":                 # pas deux conseils / gravures / articles le même jour
@@ -351,6 +356,20 @@ class Planner:
         for fam in order:
             if fam == "product":
                 r = self.pick_product_rotation(day, item.surface)
+                # ❤️ Studio d'abord, sauf s'il priverait la semaine d'une famille encore jamais montrée
+                need = None
+                if self.families:
+                    wk = day.isocalendar()[:2]
+                    seen = set()
+                    for e in self.h.entries:
+                        if e.family == "product" and e.status not in ("missed", "skipped") \
+                                and date.fromisoformat(e.date).isocalendar()[:2] == wk:
+                            seen |= studio.entry_families(e, self)
+                    blocked = studio.family_days_blocked(self, day)
+                    need = {f for f in self.families if f not in seen and f not in blocked} or None
+                c = studio.pick(self, day, item.surface, item.uid, need=need)
+                if c:
+                    return studio.fill(item, c, self.all_products)
                 if r:
                     return self._fill_product(item, *r)
             elif fam == "tip":

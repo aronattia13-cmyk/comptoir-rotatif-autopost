@@ -1,0 +1,873 @@
+{
+ "updated": "2026-12-10",
+ "note": "Créations du Studio pub. Seules celles marquées ❤️ dans choices.json sont éligibles.",
+ "creations": [
+  {
+   "id": 1,
+   "surface": "post",
+   "image": "data/studio/pool/01.jpg",
+   "direction": "Premium & luxueux",
+   "concept": "Écrin nocturne : produit sous spot, reflet sur sol miroir, bandeau ivoire",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 2,
+   "surface": "post",
+   "image": "data/studio/pool/02.jpg",
+   "direction": "Minimaliste façon Apple",
+   "concept": "Fond blanc cassé, titre court, produit monumental, prix en une ligne",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "title": "Contre-angle 1:5 bague rouge — LED, spray",
+    "headline": "Compatible tout moteur électrique ou pneumatique.",
+    "cta": "Tous les détails : lien en bio."
+   }
+  },
+  {
+   "id": 3,
+   "surface": "post",
+   "image": "data/studio/pool/03.jpg",
+   "direction": "Photographie produit ultra-réaliste",
+   "concept": "Macro plein cadre de la tête éclairée (vraie photo), légende éditoriale",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "title": "Contre-angle bague bleue 1:1 — 40 000 tr/min, LED, simple spray",
+    "headline": "Vu de près : l'éclairage LED intégré à la tête.",
+    "cta": "Fiche produit : lien en bio."
+   }
+  },
+  {
+   "id": 4,
+   "surface": "post",
+   "image": "data/studio/pool/04.jpg",
+   "direction": "Ambiance cabinet dentaire moderne",
+   "concept": "Lumière de scialytique, plateau d'instruments : turbine, CA rouge, CA bleu",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "title": "Le plateau rotatif, au complet.",
+    "headline": "Pour compléter l'équipement de votre cabinet.",
+    "cta": "Tous les détails : lien en bio."
+   }
+  },
+  {
+   "id": 5,
+   "surface": "post",
+   "image": "data/studio/pool/05.jpg",
+   "direction": "Publicité commerciale percutante",
+   "concept": "Typographie massive, bande rouge prix, produit en diagonale",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 6,
+   "surface": "post",
+   "image": "data/studio/pool/06.jpg",
+   "direction": "Mise en avant des économies",
+   "concept": "Chiffre-choc + calcul transparent lot de 50 vs 10 lots de 5",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 7,
+   "surface": "post",
+   "image": "data/studio/pool/07.jpg",
+   "direction": "Design moderne et dynamique",
+   "concept": "Diagonales de vitesse, typo grotesque, pastilles d'information",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 8,
+   "surface": "post",
+   "image": "data/studio/pool/08.jpg",
+   "direction": "Comparaison neuf vs réparation",
+   "concept": "Écran partagé : parcours de réparation vs prix unitaire neuf en lot (aucun coût de réparation inventé)",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 9,
+   "surface": "post",
+   "image": "data/studio/pool/09.jpg",
+   "direction": "Présentation des lots",
+   "concept": "Éventail de 5 instruments réels : le lot devient l'image",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 10,
+   "surface": "post",
+   "image": "data/studio/pool/10.jpg",
+   "direction": "Création originale",
+   "concept": "Planche technique façon plan d'ingénieur, annotations issues de la fiche produit uniquement",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 11,
+   "surface": "story",
+   "image": "data/studio/pool/11.jpg",
+   "direction": "Premium & luxueux",
+   "concept": "Ivoire et champagne, niche en arche façon vitrine de joaillier",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 12,
+   "surface": "story",
+   "image": "data/studio/pool/12.jpg",
+   "direction": "Minimaliste façon Apple",
+   "concept": "Keynote sur fond noir : deux mots, un produit, un prix",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 13,
+   "surface": "story",
+   "image": "data/studio/pool/13.jpg",
+   "direction": "Photographie produit ultra-réaliste",
+   "concept": "Diptyque macro : tête LED en haut, bague bleue en bas (vraies photos)",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 14,
+   "surface": "story",
+   "image": "data/studio/pool/14.jpg",
+   "direction": "Ambiance cabinet dentaire moderne",
+   "concept": "Lumière opératoire + barre porte-instruments du fauteuil, poste complet",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    },
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 15,
+   "surface": "story",
+   "image": "data/studio/pool/15.jpg",
+   "direction": "Publicité commerciale percutante",
+   "concept": "Aplat rouge (couleur prix du site), chiffre géant, produit plongeant",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 16,
+   "surface": "story",
+   "image": "data/studio/pool/16.jpg",
+   "direction": "Mise en avant des économies",
+   "concept": "Le calcul posé comme une note : 10 lots de 5 vs 1 lot de 50",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    },
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 17,
+   "surface": "story",
+   "image": "data/studio/pool/17.jpg",
+   "direction": "Design moderne et dynamique",
+   "concept": "Cartes produit en cascade inclinée, rythme de swipe",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 18,
+   "surface": "story",
+   "image": "data/studio/pool/18.jpg",
+   "direction": "Comparaison neuf vs réparation",
+   "concept": "Deux chronologies côte à côte ; le prix unitaire en lot comme repère (aucun coût de réparation inventé)",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 19,
+   "surface": "story",
+   "image": "data/studio/pool/19.jpg",
+   "direction": "Présentation des lots",
+   "concept": "Le lot rendu visible : 5 instruments en haut, les 50 alignés en bas",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 20,
+   "surface": "story",
+   "image": "data/studio/pool/20.jpg",
+   "direction": "Création originale",
+   "concept": "Pièce de musée : vitrine, socle, cartel d'exposition",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 21,
+   "surface": "post",
+   "image": "data/studio/pool/21.jpg",
+   "direction": "Minimaliste clinique",
+   "concept": "Duo comparatif 1:5 / 1:1 façon fiche Apple, caractéristiques issues des fiches",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 22,
+   "surface": "post",
+   "image": "data/studio/pool/22.jpg",
+   "direction": "Photographie produit réelle",
+   "concept": "Macro de la tête de turbine (vraie photo) + bandeau blanc d'information",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 23,
+   "surface": "post",
+   "image": "data/studio/pool/23.jpg",
+   "direction": "Photographie produit réelle",
+   "concept": "Vue démontée réelle de l'instrument, carte d'information flottante",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 24,
+   "surface": "post",
+   "image": "data/studio/pool/24.jpg",
+   "direction": "Ambiance cabinet moderne",
+   "concept": "Tiroir d'instruments vu de dessus, chaque instrument dans son logement",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    },
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    },
+    {
+     "handle": "pour-kavo-piece-a-main-a-fiber-optique-multiflex-460-coupleur-led-6-trous-adaptateur-de-coupleur-a-raccord-rapide-outils-dentaires",
+     "price": "99.99",
+     "lot": 1
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 25,
+   "surface": "post",
+   "image": "data/studio/pool/25.jpg",
+   "direction": "Publicité commerciale percutante",
+   "concept": "Étiquette de prix géante en rouge boutique, produit qui la frôle",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 26,
+   "surface": "post",
+   "image": "data/studio/pool/26.jpg",
+   "direction": "Design moderne et dynamique",
+   "concept": "Mosaïque bento des 4 familles aux couleurs du site",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 27,
+   "surface": "post",
+   "image": "data/studio/pool/27.jpg",
+   "direction": "Mise en avant des économies",
+   "concept": "Graphique en barres des prix unitaires lot de 5 vs lot de 50, 4 familles",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    },
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    },
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    },
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 28,
+   "surface": "post",
+   "image": "data/studio/pool/28.jpg",
+   "direction": "Minimaliste clinique",
+   "concept": "Détartreur monumental en diagonale, texte calé en bas à gauche",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 29,
+   "surface": "post",
+   "image": "data/studio/pool/29.jpg",
+   "direction": "Ambiance cabinet moderne",
+   "concept": "Plateau sur champ opératoire bleu, vue plongeante, lumière de scialytique",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 30,
+   "surface": "post",
+   "image": "data/studio/pool/30.jpg",
+   "direction": "Argumentaire / pédagogie",
+   "concept": "Question fréquente de praticien + réponse tirée de la fiche produit",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 31,
+   "surface": "story",
+   "image": "data/studio/pool/31.jpg",
+   "direction": "Photographie produit réelle",
+   "concept": "Photo studio réelle sur fond gris, prolongée en fondu sur toute la hauteur",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 32,
+   "surface": "story",
+   "image": "data/studio/pool/32.jpg",
+   "direction": "Ambiance cabinet moderne",
+   "concept": "Cinq postes, cinq turbines : le lot de 5 traduit en organisation du cabinet",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 33,
+   "surface": "story",
+   "image": "data/studio/pool/33.jpg",
+   "direction": "Design moderne et dynamique",
+   "concept": "Menu de prix géant façon tableau d'affichage, une ligne par famille",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    },
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    },
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 34,
+   "surface": "story",
+   "image": "data/studio/pool/34.jpg",
+   "direction": "Publicité commerciale percutante",
+   "concept": "Pourcentage géant calculé sur les vrais prix unitaires, tableau de preuve",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    },
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    },
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    },
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    },
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    },
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    },
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 35,
+   "surface": "story",
+   "image": "data/studio/pool/35.jpg",
+   "direction": "Minimaliste clinique",
+   "concept": "Version story du n°02 validé, appliquée à la turbine (photo haute définition)",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 36,
+   "surface": "story",
+   "image": "data/studio/pool/36.jpg",
+   "direction": "Photographie produit réelle",
+   "concept": "Triptyque macro des trois têtes (vraies photos), étiquettes prix",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 37,
+   "surface": "story",
+   "image": "data/studio/pool/37.jpg",
+   "direction": "Argumentaire neuf vs réparation",
+   "concept": "Trois questions à se poser avant une réparation, puis le prix neuf en repère",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 38,
+   "surface": "story",
+   "image": "data/studio/pool/38.jpg",
+   "direction": "Argumentaire / pédagogie",
+   "concept": "Guide de choix en deux colonnes Satelec DTE / EMS Woodpecker",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    },
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    },
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    },
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    },
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    },
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 39,
+   "surface": "story",
+   "image": "data/studio/pool/39.jpg",
+   "direction": "Design moderne et dynamique",
+   "concept": "Bloc-notes de réassort coché, instruments couchés à côté de chaque ligne",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    },
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  },
+  {
+   "id": 40,
+   "surface": "story",
+   "image": "data/studio/pool/40.jpg",
+   "direction": "Ambiance cabinet / confiance",
+   "concept": "Lumière opératoire + engagements affichés sur le site, contre-angles en vedette",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    },
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {}
+  }
+ ]
+}

@@ -51,6 +51,15 @@ def plan(products, articles, weeks=4, history=None, **kw):
     return planner.simulate(products, articles, history or History([]), START, weeks, settings=SETTINGS, **kw)
 
 
+def fams_all(products, item):
+    """Familles visibles : une création Studio multi-produits montre toutes ses familles."""
+    from comptoir import studio
+    if studio.is_studio(item.layout):
+        c = studio.load_pool()[studio.studio_id(item.layout)]
+        return studio.families_of(c, products, SETTINGS["product_families"], planner.product_family)
+    return {fam(products, item)}
+
+
 def fam(products, item):
     p = next(x for x in products if x.handle == item.reference)
     return planner.product_family(p, SETTINGS["product_families"])
@@ -330,7 +339,7 @@ def test_un_an_sans_epuisement_ni_doublon_rapproche(products, articles):
     assert 0.60 <= len(prods) / len(items) <= 0.72
     for w in range(52):
         week = [i for i in prods if (date.fromisoformat(i.date) - START).days // 7 == w]
-        assert len({fam(products, i) for i in week}) == 5, w
+        assert len(set().union(*(fams_all(products, i) for i in week))) == 5, w
     last, gap = {}, SETTINGS["cooldown_days"]["same_visual"]
     for i in prods:
         k = (i.reference, i.surface, i.layout)

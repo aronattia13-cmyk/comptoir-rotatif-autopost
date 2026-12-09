@@ -173,5 +173,20 @@
   "slot_overrides": {
     "2026-11-24-tue-story": "product"
   },
-  "_slot_overrides_doc": "Créneau précis -> type imposé (ex. publicité produit à la place d'un conseil retiré). Les règles de rotation, prix Shopify et anti-doublon s'appliquent."
+  "_slot_overrides_doc": "Créneau précis -> type imposé (ex. publicité produit à la place d'un conseil retiré). Les règles de rotation, prix Shopify et anti-doublon s'appliquent.",
+  "studio": {
+    "enabled": true,
+    "cooldown_days": 38,
+    "pins": {
+      "2026-12-14-mon-post": 3,
+      "2026-12-15-tue-story": 18,
+      "2026-12-17-thu-post": 2,
+      "2026-12-18-fri-post": 4,
+      "2026-12-18-fri-story": 13,
+      "2026-12-19-sat-story": 15,
+      "2026-12-20-sun-story": 14,
+      "2026-12-22-tue-story": 17
+    },
+    "_note": "Créations ❤️ du Studio pub. pins = calendrier validé par David le 10/12/2026 ; au-delà, choix automatique parmi les ❤️."
+  }
 }

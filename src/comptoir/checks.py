@@ -6,6 +6,7 @@ from decimal import Decimal
 from .blog import check_url
 from .catalog import Product
 from .planner import PlanItem
+from . import studio
 
 
 def check_item(item: PlanItem, catalog: list[Product], verify_urls: bool = True) -> list[str]:
@@ -14,7 +15,13 @@ def check_item(item: PlanItem, catalog: list[Product], verify_urls: bool = True)
         return [f"statut {item.status}"]
     if not item.photo_url and item.family not in ("service", "tip"):
         errors.append("aucune photo réelle disponible")
-    if item.family == "product":
+    if item.family == "product" and studio.is_studio(item.layout):
+        errors += studio.check_item_errors({"layout": item.layout, "surface": item.surface}, catalog)
+        if not item.payload.get("studio"):
+            errors.append("créneau Studio sans données de création")
+        if verify_urls and item.url and not check_url(item.url):
+            errors.append(f"fiche produit injoignable: {item.url}")
+    elif item.family == "product":
         p = next((x for x in catalog if x.handle == item.reference), None)
         if p is None:
             errors.append("produit absent du catalogue Shopify actuel")
