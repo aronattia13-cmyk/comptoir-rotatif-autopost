@@ -1208,5 +1208,37 @@
   "platforms": {},
   "price": "3029.99",
   "error": ""
+ },
+ {
+  "uid": "2026-12-18-fri-post",
+  "date": "2026-12-18",
+  "slot": "fri-post",
+  "family": "blog",
+  "surface": "post",
+  "subject": "https://lecomptoirdurotatif.com/blogs/infos/turbines-dentaires-led-equipez-votre-cabinet-a-la-bonne-echelle",
+  "reference": "https://lecomptoirdurotatif.com/blogs/infos/turbines-dentaires-led-equipez-votre-cabinet-a-la-bonne-echelle",
+  "layout": "a-blog",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/articles/Turbine_dentaire_metallique_sur_fond_blanc_2.png?v=1792594425",
+  "category": "blog",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
+ },
+ {
+  "uid": "2026-12-18-fri-story",
+  "date": "2026-12-18",
+  "slot": "fri-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "detartreur|détartreur compatible ems woodpecker san led",
+  "reference": "connection-ems-woodpecker-sans-led",
+  "layout": "a-blanc-serif",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur.png?v=1750325141",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "349.99",
+  "error": ""
  }
 ]

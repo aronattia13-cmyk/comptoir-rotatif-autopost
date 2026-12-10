@@ -180,3 +180,6 @@
 {"ts": "2026-12-09T16:31:41+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-09T16:31:56+01:00", "event": "publié", "uid": "2026-12-09-wed-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4048428475899904172"}}
 {"ts": "2026-12-09T20:21:48+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
+{"ts": "2026-12-10T09:18:21+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
+{"ts": "2026-12-10T09:18:21+01:00", "event": "planifié", "uid": "2026-12-18-fri-post", "family": "blog", "title": "Turbines LED : équipez votre cabinet à la bonne échelle", "reason": ""}
+{"ts": "2026-12-10T09:18:22+01:00", "event": "planifié", "uid": "2026-12-18-fri-story", "family": "product", "title": "Détartreur compatible EMS Woodpecker sans LED", "reason": ""}
