@@ -964,8 +964,20 @@
   "layout": "a-brume",
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur_4.png?v=1750327149",
   "category": "detartreur",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "17972581500297140",
+    "container": "17919935820550679",
+    "permalink": "https://www.instagram.com/p/Dgwuyy_lzTQ/"
+   },
+   "facebook": {
+    "status": "published",
+    "id": "1150324318158203_122123855673321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122123855673321317"
+   }
+  },
   "price": "3029.99",
   "error": ""
  },
