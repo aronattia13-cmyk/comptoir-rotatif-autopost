@@ -94,6 +94,13 @@ def _already_on_meta(client, caption: str, platform: str, hours: int = 36) -> di
     return _find_recent(posts or [], caption, field, datetime.now(timezone.utc) - timedelta(hours=hours))
 
 
+def _fmt(payload: dict, story: bool) -> str:
+    """Format attendu de l'image : story 1080×1920, post 1080×1350 (visuels A) ou 1080×1080 (Studio)."""
+    if story:
+        return "story"
+    return "square" if payload.get("format") == "square" else "portrait"
+
+
 def publish_item(item: dict, client: MetaClient, base_url: str, done: dict,
                  poll: int = 5, timeout: int = 180, get=None) -> dict:
     """Publish one queue item. `done` = platforms already recorded in history
@@ -105,7 +112,7 @@ def publish_item(item: dict, client: MetaClient, base_url: str, done: dict,
     # -- Instagram --------------------------------------------------------
     if "instagram" not in done:
         url = public_url(base_url, payload["image"])
-        verify_public_image(url, SIZES["story" if story else "portrait"], get=get,
+        verify_public_image(url, SIZES[_fmt(payload, story)], get=get,
                             expected_sha256=payload.get("image_sha256"))
         caption = "" if story else payload.get("caption_instagram", "")
         started = datetime.now(timezone.utc) - timedelta(minutes=2)
@@ -155,7 +162,8 @@ def _fb_send(client, base_url, payload, img, caption, results, get) -> dict:
     sha = payload.get("facebook_image_sha256") if payload.get("facebook_image") else payload.get("image_sha256")
     started = datetime.now(timezone.utc) - timedelta(minutes=2)
     try:
-        verify_public_image(url, SIZES["portrait"], get=get, expected_sha256=sha)
+        fmt = "portrait" if payload.get("facebook_image") else _fmt(payload, False)
+        verify_public_image(url, SIZES[fmt], get=get, expected_sha256=sha)
         body = client.fb_photo(url, caption, published=True)
         pid = body.get("post_id") or body.get("id")
     except AmbiguousPublish as exc:
