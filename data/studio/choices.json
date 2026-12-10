@@ -1,5 +1,5 @@
 {
- "updated": "test-synchro-main",
+ "updated": "2026-12-10T23:14:51+01:00",
  "source": "Studio pub (base « choix »), synchronisé par la tâche planifiée de Claude",
  "choices": {
   "1": "dislike",
@@ -10,7 +10,6 @@
   "14": "like",
   "15": "like",
   "17": "like",
-  "18": "like",
-  "5": "neutral"
+  "18": "like"
  }
 }
