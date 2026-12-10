@@ -8,7 +8,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from . import captions, design, media, whatsapp
+from . import captions, design, media, studio, whatsapp
 from .blog import Article
 from .catalog import Product
 from .planner import PlanItem
@@ -54,7 +54,18 @@ def build_item(item: PlanItem, products: list[Product], articles: list[Article],
     story = item.surface == "story"
     seed = item.uid
 
-    if item.family == "product":
+    if item.family == "product" and studio.is_studio(item.layout):
+        # Création du Studio aimée par David : image telle quelle, jamais redessinée.
+        c = studio.load_pool()[studio.studio_id(item.layout)]
+        img = Image.open(studio.ROOT / c.image).convert("RGB")
+        want = (1080, 1920) if story else (1080, 1080)
+        if img.size != want or c.surface != item.surface:
+            raise RuntimeError(f"création Studio {c.id:02d} : format {img.size} inattendu")
+        ig = studio.caption(c, products, "instagram", seed)
+        fb = studio.caption(c, products, "facebook", seed)
+        post_format = "square"
+        item.payload["studio"] = {"id": c.id, "products": c.products}
+    elif item.family == "product":
         p = next(x for x in products if x.handle == item.reference)
         shot = product_shot(p, need_cutout=item.layout == "a-brume")
         img = design.product_story(p, shot, item.layout) if story else design.product_post(p, shot, item.layout)
@@ -105,5 +116,5 @@ def build_item(item: PlanItem, products: list[Product], articles: list[Article],
     item.payload["caption_instagram"] = "" if story else ig
     item.payload["caption_facebook"] = fb if item.facebook else ""
     item.payload["format"] = "story" if story else post_format
-    item.payload["design"] = "A"
+    item.payload["design"] = "studio" if studio.is_studio(item.layout) else "A"
     return item

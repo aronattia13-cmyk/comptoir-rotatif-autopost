@@ -21,7 +21,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import blog, build, catalog, checks, planner, whatsapp
+from . import blog, build, catalog, checks, planner, studio, whatsapp
 from .history import History
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -270,6 +270,27 @@ def _publish_one(q: dict, e, client, only: str | None = None) -> None:
         log("publication partielle", uid=q["uid"], results=res)
 
 
+def studio_fallback(q: dict, e, p, products, articles, history) -> bool:
+    """Créneau Studio plus valable (❤️ retiré ou prix affiché ≠ Shopify) : le même créneau, même
+    produit, reprend le premier visuel standard libre. Renvoie True si le créneau a changé."""
+    errs = studio.check_item_errors(q, products)
+    if not errs:
+        return False
+    pl = planner.Planner(products, articles, history)
+    weights = pl.s.get("product_variants") or {v: 1 for v in planner.PRODUCT_LAYOUTS}
+    order = sorted(weights, key=lambda v: -weights[v])
+    day = date.fromisoformat(q["date"])
+    layout = next((l for l in order if not pl.visual_used(p.handle, q["surface"], l, day)), order[0])
+    it = planner.PlanItem(**{**q, "status": "planned", "payload": {}})
+    pl._fill_product(it, p, layout)
+    build.build_item(it, products, articles)
+    q.update({k: v for k, v in it.to_dict().items() if k != "status"})
+    if e:
+        e.layout, e.photo, e.price = it.layout, it.photo_url, it.price
+    log("visuel Studio remplacé par un visuel standard", uid=q["uid"], raison="; ".join(errs))
+    return True
+
+
 def cmd_refresh(args):
     """Before every publication pass: compare live Shopify data with every
     future, not-fully-published product slot. If price, lot size or name
@@ -305,6 +326,12 @@ def cmd_refresh(args):
                 log("créneau annulé — produit indisponible", uid=q["uid"])
                 data_changed = True
             continue
+        if studio.is_studio(q.get("layout")):
+            # Visuel Studio : jamais redessiné. S'il n'est plus ❤️ ou si un prix affiché a changé,
+            # le même créneau reprend un visuel standard du même produit (rotation inchangée).
+            if not published_somewhere and studio_fallback(q, e, p, products, articles, history):
+                site_changed = data_changed = True
+            continue                                    # (publié en partie : le contrôle bloque la suite)
         shown = payload.get("rendered_price") or q["price"]
         if (p.price == Decimal(q["price"]) and Decimal(shown) == p.price
                 and p.lot_size == q["lot_size"] and p.display_name == q["title"]):

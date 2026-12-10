@@ -19,7 +19,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import design
+from . import design, studio
 from .blog import Article, usable
 from .catalog import Product, publishable
 from .history import Entry, History
@@ -103,6 +103,8 @@ class Planner:
         self.service_photos = service_photos if service_photos is not None else self._find_service_photos()
         self.tips = load_json(TIPS).get("tips", []) if tips is None else tips
         self.families = self.s.get("product_families") or {}
+        # Bibliothèque Studio : créations ❤️ (prix exacts) = visuels supplémentaires de leur produit.
+        self.studio = studio.library(self.s, self.all_products)
 
     # ------------------------------------------------------------------ #
     def _find_service_photos(self) -> list[str]:
@@ -271,7 +273,8 @@ class Planner:
             for p in self.products:
                 if product_family(p, self.families) != fam:
                     continue
-                free = [l for l in order if not self.visual_used(p.handle, surface, l, today)]
+                variants = self.studio.get((p.handle, surface), []) + order     # ❤️ Studio d'abord
+                free = [l for l in variants if not self.visual_used(p.handle, surface, l, today)]
                 if free:
                     cands.append((self.h.last_date(reference=p.handle) or date(2000, 1, 1), p.handle, p, free[0]))
             if cands:
@@ -292,6 +295,8 @@ class Planner:
         item.subject, item.reference, item.category = model_key(p), p.handle, p.category
         item.price, item.lot_size, item.title, item.url = str(p.price), p.lot_size, p.display_name, p.url
         item.photo_url, item.photo_source, item.layout = p.image_url, "product", layout
+        if studio.is_studio(layout):
+            item.photo_url, item.photo_source = studio.load_pool()[studio.studio_id(layout)].image, "studio"
 
     def _fill_tip(self, item: PlanItem, t: dict, day: date):
         item.family = "tip"
