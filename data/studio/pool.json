@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Créations du Studio pub. Seules celles marquées ❤️ dans choices.json sont éligibles.",
  "creations": [
   {
@@ -868,6 +868,92 @@
     }
    ],
    "caption": {}
+  },
+  {
+   "id": 41,
+   "surface": "post",
+   "image": "data/studio/pool/41.jpg",
+   "direction": "Flyer turbines · premium",
+   "concept": "Piédestal de verre et anneaux fins sur fond nacré, titre serif centré, deux prix de lot",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "title": "Turbines raccord rapide KaVo — LED, triple spray",
+    "headline": "Deux formats de lot pour équiper vos fauteuils."
+   }
+  },
+  {
+   "id": 42,
+   "surface": "post",
+   "image": "data/studio/pool/42.jpg",
+   "direction": "Flyer turbines · minimaliste",
+   "concept": "Grille suisse : produit couché entre deux filets, informations aux quatre coins",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "title": "Turbine raccord rapide KaVo — LED, triple spray"
+   }
+  },
+  {
+   "id": 43,
+   "surface": "post",
+   "image": "data/studio/pool/43.jpg",
+   "direction": "Flyer turbines · dynamique",
+   "concept": "Coupe diagonale blanc/bleu, produit géant incliné, tampon rouge du prix unitaire en lot de 50",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "title": "Turbines raccord rapide KaVo — LED, triple spray",
+    "headline": "Deux formats de lot pour équiper vos fauteuils."
+   }
+  },
+  {
+   "id": 44,
+   "surface": "post",
+   "image": "data/studio/pool/44.jpg",
+   "direction": "Flyer turbines · cabinet moderne",
+   "concept": "Planning du jour d'un cabinet, lumière de fenêtre, turbine en grand à côté",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    },
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "title": "Turbines raccord rapide KaVo — LED, triple spray",
+    "headline": "Deux formats de lot pour équiper vos fauteuils."
+   }
   }
  ]
 }
