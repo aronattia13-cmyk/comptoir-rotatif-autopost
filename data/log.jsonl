@@ -195,3 +195,4 @@
 {"ts": "2026-12-11T10:47:37+01:00", "event": "planifié", "uid": "2026-12-19-sat-story", "family": "product", "title": "Turbines raccord rapide KaVo – LED triple spray", "reason": ""}
 {"ts": "2026-12-11T16:31:37+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-11T16:31:54+01:00", "event": "publié", "uid": "2026-12-11-fri-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4049878012900993259"}}
+{"ts": "2026-12-11T20:23:13+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
