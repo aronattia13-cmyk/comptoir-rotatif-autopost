@@ -1066,8 +1066,20 @@
   "layout": "a-blanc",
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur_3_2.png?v=1750327468",
   "category": "detartreur",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "17899279929616712",
+    "container": "17920229457550679",
+    "permalink": "https://www.instagram.com/p/Dg14YoZjrHF/"
+   },
+   "facebook": {
+    "status": "published",
+    "id": "1150324318158203_122123998731321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122123998731321317"
+   }
+  },
   "price": "349.99",
   "error": ""
  },
