@@ -1322,5 +1322,37 @@
   "platforms": {},
   "price": "4709.99",
   "error": ""
+ },
+ {
+  "uid": "2026-12-20-sun-post",
+  "date": "2026-12-20",
+  "slot": "sun-post",
+  "family": "product",
+  "surface": "post",
+  "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray",
+  "reference": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+  "layout": "studio-03",
+  "photo": "data/studio/pool/03.jpg",
+  "category": "contre-angle",
+  "status": "planned",
+  "platforms": {},
+  "price": "529.99",
+  "error": ""
+ },
+ {
+  "uid": "2026-12-20-sun-story",
+  "date": "2026-12-20",
+  "slot": "sun-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "detartreur|détartreur compatible satelec dte san led",
+  "reference": "connection-satelec-dte",
+  "layout": "a-blanc-serif",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur_3_2.png?v=1750327468",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "349.99",
+  "error": ""
  }
 ]
