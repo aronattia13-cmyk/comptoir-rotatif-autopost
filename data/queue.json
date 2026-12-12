@@ -1,37 +1,5 @@
 [
  {
-  "uid": "2026-12-12-sat-story",
-  "date": "2026-12-12",
-  "time": "16:30",
-  "slot": "sat-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "detartreur|détartreur compatible ems woodpecker avec led",
-  "reference": "ems-woodpecker",
-  "category": "detartreur",
-  "layout": "a-brume",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur_4.png?v=1750327149",
-  "photo_source": "product",
-  "price": "349.99",
-  "lot_size": 5,
-  "title": "Détartreur compatible EMS Woodpecker avec LED",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/ems-woodpecker",
-  "payload": {
-   "image": "site/media/2026-12-12-sat-story.jpg",
-   "image_sha256": "794ee8e162ec6dc69bc5a8dc71f144f540210a73af4039e41ac17456bb76abdc",
-   "rendered_price": "349.99",
-   "rendered_lot": 5,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2026-12-13-sun-post",
   "date": "2026-12-13",
   "time": "09:30",
