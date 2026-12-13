@@ -207,3 +207,5 @@
 {"ts": "2026-12-13T09:03:24+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
 {"ts": "2026-12-13T09:03:25+01:00", "event": "planifié", "uid": "2026-12-21-mon-post", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker avec LED", "reason": ""}
 {"ts": "2026-12-13T09:03:28+01:00", "event": "planifié", "uid": "2026-12-21-mon-story", "family": "product", "title": "Contre-angles 1:5 (bague rouge) LED spray", "reason": ""}
+{"ts": "2026-12-13T09:31:44+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-13T09:32:02+01:00", "event": "publié", "uid": "2026-12-13-sun-post", "links": {"instagram": "https://www.instagram.com/p/Dg4dLtyjO-Y/", "facebook": "https://www.facebook.com/122121827061321317/posts/122124084327321317"}}
