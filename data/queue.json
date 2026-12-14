@@ -1,37 +1,5 @@
 [
  {
-  "uid": "2026-12-14-mon-story",
-  "date": "2026-12-14",
-  "time": "16:30",
-  "slot": "mon-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "detartreur|détartreur compatible satelec dte avec led",
-  "reference": "connection-satelec-dte-avec-led",
-  "category": "detartreur",
-  "layout": "a-blanc",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_28.png?v=1750326142",
-  "photo_source": "product",
-  "price": "349.99",
-  "lot_size": 5,
-  "title": "Détartreur compatible Satelec DTE avec LED",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/connection-satelec-dte-avec-led",
-  "payload": {
-   "image": "site/media/2026-12-14-mon-story.jpg",
-   "image_sha256": "0a1f35e6f723377288a9147af8767adf9ff068c91d5ccadff83eb98f46b2015f",
-   "rendered_price": "349.99",
-   "rendered_lot": 5,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2026-12-15-tue-post",
   "date": "2026-12-15",
   "time": "09:30",

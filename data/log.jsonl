@@ -219,3 +219,4 @@
 {"ts": "2026-12-14T09:39:27+01:00", "event": "planifié", "uid": "2026-12-22-tue-story", "family": "product", "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray", "reason": ""}
 {"ts": "2026-12-14T16:31:37+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-14T16:31:53+01:00", "event": "publié", "uid": "2026-12-14-mon-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4052052332670048763"}}
+{"ts": "2026-12-14T20:24:46+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
