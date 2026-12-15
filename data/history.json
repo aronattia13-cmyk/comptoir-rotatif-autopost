@@ -1219,8 +1219,20 @@
   "layout": "a-gravure-blanc",
   "photo": "",
   "category": "service",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "18001481736048129",
+    "container": "17920728690550679",
+    "permalink": "https://www.instagram.com/p/Dg9myZ0jiX6/"
+   },
+   "facebook": {
+    "status": "published",
+    "id": "1150324318158203_122124237003321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122124237003321317"
+   }
+  },
   "price": "",
   "error": ""
  },
