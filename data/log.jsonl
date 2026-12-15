@@ -227,3 +227,4 @@
 {"ts": "2026-12-15T15:44:01+01:00", "event": "planifié", "uid": "2026-12-23-wed-story", "family": "product", "title": "Détartreur compatible EMS Woodpecker avec LED", "reason": ""}
 {"ts": "2026-12-15T16:31:39+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-15T16:31:55+01:00", "event": "publié", "uid": "2026-12-15-tue-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4052777122720028816"}}
+{"ts": "2026-12-15T20:24:07+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}

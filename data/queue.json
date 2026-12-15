@@ -1,37 +1,5 @@
 [
  {
-  "uid": "2026-12-15-tue-story",
-  "date": "2026-12-15",
-  "time": "16:30",
-  "slot": "tue-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
-  "reference": "contre-angle-1-5-bague-rouge-led-spray",
-  "category": "contre-angle",
-  "layout": "a-blanc",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_10_bb3052b3-4600-48ed-aa48-863e699b0629.png?v=1750350666",
-  "photo_source": "product",
-  "price": "6779.99",
-  "lot_size": 50,
-  "title": "Contre-angles 1:5 (bague rouge) LED spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/contre-angle-1-5-bague-rouge-led-spray",
-  "payload": {
-   "image": "site/media/2026-12-15-tue-story.jpg",
-   "image_sha256": "9814de09256fa0f1e8ee4879663df041acfcc637dc8566dd821ba08c25306e6a",
-   "rendered_price": "6779.99",
-   "rendered_lot": 50,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2026-12-16-wed-post",
   "date": "2026-12-16",
   "time": "09:30",
