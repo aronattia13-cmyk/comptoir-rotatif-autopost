@@ -233,3 +233,5 @@
 {"ts": "2026-12-16T09:59:36+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
 {"ts": "2026-12-16T09:59:38+01:00", "event": "planifié", "uid": "2026-12-24-thu-post", "family": "product", "title": "Contre-angle 1:5 (bague rouge) LED spray", "reason": ""}
 {"ts": "2026-12-16T09:59:38+01:00", "event": "planifié", "uid": "2026-12-24-thu-story", "family": "product", "title": "Turbines raccord rapide KaVo – LED triple spray", "reason": ""}
+{"ts": "2026-12-16T16:31:33+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-16T16:31:44+01:00", "event": "publié", "uid": "2026-12-16-wed-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4053501851149014324"}}
