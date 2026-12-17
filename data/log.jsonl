@@ -239,3 +239,5 @@
 {"ts": "2026-12-17T02:00:06+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
 {"ts": "2026-12-17T02:00:06+01:00", "event": "planifié", "uid": "2026-12-25-fri-post", "family": "service", "title": "Un instrument, un collaborateur", "reason": ""}
 {"ts": "2026-12-17T02:00:07+01:00", "event": "planifié", "uid": "2026-12-25-fri-story", "family": "product", "title": "Détartreurs compatibles Satelec DTE avec LED", "reason": ""}
+{"ts": "2026-12-17T09:31:40+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-17T09:31:57+01:00", "event": "publié", "uid": "2026-12-17-thu-post", "links": {"instagram": "https://www.instagram.com/p/DhCwWvaoGZw/", "facebook": "https://www.facebook.com/122121827061321317/posts/122124375969321317"}}
