@@ -1565,5 +1565,37 @@
   "platforms": {},
   "price": "4709.99",
   "error": ""
+ },
+ {
+  "uid": "2026-12-25-fri-post",
+  "date": "2026-12-25",
+  "slot": "fri-post",
+  "family": "service",
+  "surface": "post",
+  "subject": "gravure-un-instrument",
+  "reference": "gravure",
+  "layout": "a-gravure-brume",
+  "photo": "",
+  "category": "service",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
+ },
+ {
+  "uid": "2026-12-25-fri-story",
+  "date": "2026-12-25",
+  "slot": "fri-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "detartreur|détartreur compatible satelec dte avec led",
+  "reference": "detartreur-comptatible-satelec-dte-avec-led",
+  "layout": "a-blanc-serif",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_28.png?v=1750326142",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "3029.99",
+  "error": ""
  }
 ]
