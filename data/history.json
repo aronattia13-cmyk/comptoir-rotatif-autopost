@@ -1635,5 +1635,37 @@
   "platforms": {},
   "price": "3029.99",
   "error": ""
+ },
+ {
+  "uid": "2026-12-26-sat-post",
+  "date": "2026-12-26",
+  "slot": "sat-post",
+  "family": "blog",
+  "surface": "post",
+  "subject": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires",
+  "reference": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires",
+  "layout": "a-blog",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_9_4cbebde1-c6cd-4995-ba61-d93b5931132b.png?v=1749133629",
+  "category": "blog",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
+ },
+ {
+  "uid": "2026-12-26-sat-story",
+  "date": "2026-12-26",
+  "slot": "sat-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
+  "reference": "contre-angle-1-5-bague-rouge-led-spray",
+  "layout": "a-blanc-serif",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_10_bb3052b3-4600-48ed-aa48-863e699b0629.png?v=1750350666",
+  "category": "contre-angle",
+  "status": "planned",
+  "platforms": {},
+  "price": "6779.99",
+  "error": ""
  }
 ]

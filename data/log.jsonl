@@ -249,3 +249,6 @@
 {"ts": "2026-12-18T09:32:34+01:00", "event": "publié", "uid": "2026-12-18-fri-post", "links": {"instagram": "https://www.instagram.com/p/DhFVNxgmgON/", "facebook": "https://www.facebook.com/122121827061321317/posts/122124443571321317"}}
 {"ts": "2026-12-18T16:31:41+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-18T16:31:53+01:00", "event": "publié", "uid": "2026-12-18-fri-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4054951465307216048"}}
+{"ts": "2026-12-18T20:25:37+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
+{"ts": "2026-12-18T20:25:37+01:00", "event": "planifié", "uid": "2026-12-26-sat-post", "family": "blog", "title": "Organisation rationnelle face aux contraintes réglementaires", "reason": ""}
+{"ts": "2026-12-18T20:25:39+01:00", "event": "planifié", "uid": "2026-12-26-sat-story", "family": "product", "title": "Contre-angles 1:5 (bague rouge) LED spray", "reason": ""}
