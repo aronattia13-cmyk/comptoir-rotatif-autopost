@@ -1423,8 +1423,20 @@
   "layout": "studio-02",
   "photo": "data/studio/pool/02.jpg",
   "category": "contre-angle",
-  "status": "planned",
-  "platforms": {},
+  "status": "published",
+  "platforms": {
+   "instagram": {
+    "status": "published",
+    "id": "18026904374936812",
+    "container": "17921466777550679",
+    "permalink": "https://www.instagram.com/p/DhH59vjDgzB/"
+   },
+   "facebook": {
+    "status": "published",
+    "id": "1150324318158203_122124511401321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122124511401321317"
+   }
+  },
   "price": "779.99",
   "error": ""
  },
