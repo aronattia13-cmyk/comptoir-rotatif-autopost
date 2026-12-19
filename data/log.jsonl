@@ -255,3 +255,5 @@
 {"ts": "2026-12-18T23:50:03+01:00", "event": "catalogue", "products": 14, "publishable": 14, "articles": 3}
 {"ts": "2026-12-19T09:31:50+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-19T09:32:05+01:00", "event": "publié", "uid": "2026-12-19-sat-post", "links": {"instagram": "https://www.instagram.com/p/DhH59vjDgzB/", "facebook": "https://www.facebook.com/122121827061321317/posts/122124511401321317"}}
+{"ts": "2026-12-19T16:31:58+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-19T16:32:19+01:00", "event": "publié", "uid": "2026-12-19-sat-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4055676405756809631"}}
