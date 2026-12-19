@@ -1,79 +1,5 @@
 [
  {
-  "uid": "2026-12-19-sat-post",
-  "date": "2026-12-19",
-  "time": "09:30",
-  "slot": "sat-post",
-  "family": "product",
-  "surface": "post",
-  "facebook": true,
-  "status": "published",
-  "reason": "",
-  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
-  "reference": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-  "category": "contre-angle",
-  "layout": "studio-02",
-  "photo_url": "data/studio/pool/02.jpg",
-  "photo_source": "studio",
-  "price": "779.99",
-  "lot_size": 5,
-  "title": "Contre-angle 1:5 (bague rouge) LED spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-  "payload": {
-   "studio": {
-    "id": 2,
-    "products": [
-     {
-      "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-      "price": "779.99",
-      "lot": 5
-     }
-    ]
-   },
-   "image": "site/media/2026-12-19-sat-post.jpg",
-   "image_sha256": "2c7364a78f7f5c70c131c94b033a4d0a3cd3f7701cf681eb058c9ba0b1054efb",
-   "rendered_price": "779.99",
-   "rendered_lot": 5,
-   "caption_instagram": "Contre-angle 1:5 bague rouge — LED, spray\nLot de 5 — 779,99 € (soit 156 € l'unité)\n\nCompatible tout moteur électrique ou pneumatique.\nPrix affiché pour le lot de 5 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #contreangle #instrumentsrotatifs",
-   "caption_facebook": "Contre-angle 1:5 bague rouge — LED, spray\nLot de 5 — 779,99 € (soit 156 € l'unité)\n\nCompatible tout moteur électrique ou pneumatique.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-   "format": "square",
-   "design": "studio"
-  }
- },
- {
-  "uid": "2026-12-19-sat-story",
-  "date": "2026-12-19",
-  "time": "16:30",
-  "slot": "sat-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "turbine|turbine raccord rapide kavo led triple spray",
-  "reference": "10-turbines-raccord-rapide-kavo-led-triple-spray",
-  "category": "turbine",
-  "layout": "a-brume",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_22.png?v=1750332884",
-  "photo_source": "product",
-  "price": "4709.99",
-  "lot_size": 50,
-  "title": "Turbines raccord rapide KaVo – LED triple spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/10-turbines-raccord-rapide-kavo-led-triple-spray",
-  "payload": {
-   "image": "site/media/2026-12-19-sat-story.jpg",
-   "image_sha256": "23a25f1f9916aee12c6ce168ed2e888f5a709016663bf725cd3ff70123afaecf",
-   "rendered_price": "4709.99",
-   "rendered_lot": 50,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2026-12-20-sun-post",
   "date": "2026-12-20",
   "time": "09:30",
@@ -552,6 +478,83 @@
    "caption_facebook": "",
    "format": "story",
    "design": "A"
+  }
+ },
+ {
+  "uid": "2026-12-27-sun-post",
+  "date": "2026-12-27",
+  "time": "09:30",
+  "slot": "sun-post",
+  "family": "service",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "gravure-equipe",
+  "reference": "gravure",
+  "category": "service",
+  "layout": "a-gravure-blanc",
+  "photo_url": "",
+  "photo_source": "typographic",
+  "price": "",
+  "lot_size": 0,
+  "title": "Vos instruments, identifiés",
+  "body": "Praticiens et assistants retrouvent facilement leurs propres instruments.",
+  "url": "",
+  "payload": {
+   "whatsapp_link": null,
+   "facebook_image": "site/media/2026-12-27-sun-post-fb.jpg",
+   "image": "site/media/2026-12-27-sun-post.jpg",
+   "image_sha256": "8447c44e5c4a557d28827a35b2468c70bc148226844ddd0f610b3279c79231b2",
+   "facebook_image_sha256": "f4dba93a84c8c37bf9e454ab941c24978f6ddaa3338e9f719e675bcacfcb7265",
+   "rendered_price": "",
+   "rendered_lot": 0,
+   "caption_instagram": "Vos instruments, identifiés\n\nPraticiens et assistants retrouvent facilement leurs propres instruments.\n\nRenseignements : lien en bio ou message privé.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #gravure #organisationcabinet",
+   "caption_facebook": "Vos instruments, identifiés\n\nPraticiens et assistants retrouvent facilement leurs propres instruments.\n\nRenseignements : https://lecomptoirdurotatif.com/pages/contact",
+   "format": "portrait",
+   "design": "A"
+  }
+ },
+ {
+  "uid": "2026-12-27-sun-story",
+  "date": "2026-12-27",
+  "time": "16:30",
+  "slot": "sun-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray",
+  "reference": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+  "category": "contre-angle",
+  "layout": "studio-13",
+  "photo_url": "data/studio/pool/13.jpg",
+  "photo_source": "studio",
+  "price": "529.99",
+  "lot_size": 5,
+  "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+  "payload": {
+   "studio": {
+    "id": 13,
+    "products": [
+     {
+      "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+      "price": "529.99",
+      "lot": 5
+     }
+    ]
+   },
+   "image": "site/media/2026-12-27-sun-story.jpg",
+   "image_sha256": "e0fcccf87b1d0ee3f9a2d4d93eb23e2e616ef0130edbf1330cabd53dcedfc2e6",
+   "rendered_price": "529.99",
+   "rendered_lot": 5,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
   }
  }
 ]

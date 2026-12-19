@@ -1,6 +1,30 @@
 {
- "fetched": "2026-12-18T23:50:03+01:00",
+ "fetched": "2026-12-19T20:24:54+01:00",
  "products": [
+  {
+   "id": "15012986028355",
+   "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+   "title": "Lot de 50 DETARTREURS COMPATIBLES EMS WOODPECKER SANS LED",
+   "display_name": "Détartreurs compatibles EMS Woodpecker sans LED",
+   "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+   "reference_is_sku": false,
+   "price": "3029.99",
+   "compare_at_price": null,
+   "lot_size": 50,
+   "category": "detartreur",
+   "available": true,
+   "image_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur3_2.png?v=1750332586",
+   "url": "https://lecomptoirdurotatif.com/products/10-detartreurs-compatibles-ems-woodpecker-sans-led",
+   "image_urls": [
+    "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur3_2.png?v=1750332586",
+    "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/WhatsAppImage2025-06-09at18.25.35_1.jpg?v=1750332586",
+    "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/WhatsAppImage2025-06-09at18.24.55_1.jpg?v=1750332586"
+   ],
+   "warnings": [
+    "SKU vide dans Shopify (référence = handle)",
+    "handle indique 10, titre indique lot de 50"
+   ]
+  },
   {
    "id": "15012991664451",
    "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
@@ -179,7 +203,9 @@
     "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/WhatsAppImage2025-06-09at18.25.35_1.jpg?v=1750332586",
     "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/WhatsAppImage2025-06-09at18.24.55_1.jpg?v=1750332586"
    ],
-   "warnings": []
+   "warnings": [
+    "doublon probable de 10-detartreurs-compatibles-ems-woodpecker-sans-led"
+   ]
   },
   {
    "id": "15005080125763",
