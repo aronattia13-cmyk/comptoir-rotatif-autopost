@@ -265,3 +265,6 @@
 {"ts": "2026-12-20T09:32:21+01:00", "event": "publié", "uid": "2026-12-20-sun-post", "links": {"instagram": "https://www.instagram.com/p/DhKeySJjaxB/", "facebook": "https://www.facebook.com/122121827061321317/posts/122124584259321317"}}
 {"ts": "2026-12-20T16:32:15+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-20T16:32:27+01:00", "event": "publié", "uid": "2026-12-20-sun-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4056401301755382471"}}
+{"ts": "2026-12-20T20:23:59+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-20T20:24:00+01:00", "event": "planifié", "uid": "2026-12-28-mon-post", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker sans LED", "reason": ""}
+{"ts": "2026-12-20T20:24:00+01:00", "event": "planifié", "uid": "2026-12-28-mon-story", "family": "product", "title": "Turbine raccord rapide KaVo – LED triple spray", "reason": ""}

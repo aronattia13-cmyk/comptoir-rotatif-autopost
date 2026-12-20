@@ -1737,5 +1737,37 @@
   "platforms": {},
   "price": "529.99",
   "error": ""
+ },
+ {
+  "uid": "2026-12-28-mon-post",
+  "date": "2026-12-28",
+  "slot": "mon-post",
+  "family": "product",
+  "surface": "post",
+  "subject": "detartreur|détartreur compatible ems woodpecker san led",
+  "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+  "layout": "a-brume",
+  "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur3_2.png?v=1750332586",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "3029.99",
+  "error": ""
+ },
+ {
+  "uid": "2026-12-28-mon-story",
+  "date": "2026-12-28",
+  "slot": "mon-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "turbine|turbine raccord rapide kavo led triple spray",
+  "reference": "turbine",
+  "layout": "studio-14",
+  "photo": "data/studio/pool/14.jpg",
+  "category": "turbine",
+  "status": "planned",
+  "platforms": {},
+  "price": "549.99",
+  "error": ""
  }
 ]
