@@ -16,6 +16,7 @@ from comptoir.history import Entry, History
 
 ROOT = Path(__file__).resolve().parents[1]
 SETTINGS = json.loads((ROOT / "config" / "settings.json").read_text())
+SETTINGS.pop("bibliotheques", None)      # ancien fonctionnement (retour arrière) ; le nouveau : test_bibliotheques.py
 OFF = {**SETTINGS, "studio": {"enabled": False}}
 START = date(2026, 12, 14)
 LIKES = {2: "like", 3: "like", 4: "like", 13: "like", 14: "like", 15: "like", 17: "like", 18: "like"}
@@ -24,7 +25,7 @@ LIKES = {2: "like", 3: "like", 4: "like", 13: "like", 14: "like", 15: "like", 17
 def live_products():
     """Catalogue réel enregistré (prix identiques à ceux affichés sur les créations)."""
     out = []
-    for d in json.loads((ROOT / "data" / "catalog.json").read_text())["products"]:
+    for d in json.loads((ROOT / "tests" / "fixtures" / "etat_2026-12-21" / "catalog.json").read_text())["products"]:
         d = dict(d)
         d["price"] = Decimal(d["price"])
         d["compare_at_price"] = Decimal(d["compare_at_price"]) if d.get("compare_at_price") else None
@@ -39,7 +40,7 @@ def products():
 
 @pytest.fixture
 def articles():
-    arts = blog.from_dicts(json.loads((ROOT / "data" / "articles.json").read_text()))
+    arts = blog.from_dicts(json.loads((ROOT / "tests" / "fixtures" / "etat_2026-12-21" / "articles.json").read_text()))
     for a in arts:
         a.url_ok = True
     return arts

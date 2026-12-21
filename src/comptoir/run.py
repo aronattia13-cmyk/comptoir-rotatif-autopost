@@ -16,12 +16,13 @@ import argparse
 import html
 import json
 import os
+import subprocess
 import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import blog, build, catalog, checks, planner, studio, whatsapp
+from . import bibliotheque, blog, build, catalog, checks, planner, studio, whatsapp
 from .history import History
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -71,12 +72,25 @@ def cmd_weekly(args):
 
     history = History.load()
     start = paris_today() + timedelta(days=1)
+    separe = _separe()
+    if separe:
+        _archiver(history, load_queue())
     removed = drop_obsolete_slots(history, start)
     if removed:
         log("créneaux de l'ancien calendrier retirés (jamais publiés)", uids=removed)
-    items = planner.Planner(products, articles, history).plan(start, args.days)
+    pl = planner.Planner(products, articles, history)
+    items = pl.plan(start, args.days)
     queue = [q for q in load_queue() if q["status"] in ("planned",) and q["date"] >= paris_today().isoformat()
              and q["uid"] not in removed]
+    if separe:
+        items, rendus = _rendre(pl, items, products, articles, history)
+        queue += [it.to_dict() for it in items if it.status == "planned"]
+        history.save()
+        save_queue(queue)
+        write_dashboard(products, articles, history, queue)
+        write_bio_page(articles, products, queue)
+        _bilan_stock(pl, history, rendus)
+        return                                          # créneaux vides : état normal, exécution verte
     for it in items:
         try:
             build.build_item(it, products, articles)
@@ -96,6 +110,78 @@ def cmd_weekly(args):
     if empty:
         # Alerte dès la planification (exécution rouge + e-mail) : un créneau vide se corrige avant le jour J.
         sys.exit(f"{len(empty)} créneau(x) sans contenu cette semaine : {', '.join(empty)} (voir le tableau de contrôle)")
+
+
+def _archiver(history, queue):
+    """Archive permanente des posts. Une archive illisible suspend les posts, jamais les stories."""
+    try:
+        n = bibliotheque.archiver(history, queue)
+        if n:
+            log("posts archivés", nombre=n)
+    except bibliotheque.ArchiveIllisible as exc:
+        log("ARCHIVE ILLISIBLE — posts suspendus, stories maintenues", error=str(exc))
+
+
+def _rendre(pl, items, products, articles, history, essais: int = 15):
+    """Rend chaque créneau. Un rendu impossible fait essayer une autre création ; à défaut le créneau
+    reste vide et sera retenté au passage suivant. Ne bloque jamais les autres créneaux."""
+    rates, exclus = [], set()                           # une création en échec n'est plus essayée ce passage
+    for it in items:
+        n = 0
+        while it.status == "planned":
+            try:
+                build.build_item(it, products, articles)
+                break
+            except Exception as exc:
+                rates.append(f"{it.uid} : {it.title} ({exc})"[:200])
+                exclus.add(bibliotheque.cle_de(it))
+                _liberer(history, it.uid)
+                it.payload = {}
+                n += 1
+                if n >= essais:
+                    it.status, it.reason = "vide", "rendu impossible"
+                    break
+                pl.fill_separe(it, date.fromisoformat(it.date), exclus)
+                if it.status == "planned":
+                    history.add(_entree(it))
+        log("planifié" if it.status == "planned" else "créneau vide", uid=it.uid, family=it.family,
+            title=it.title, reason=it.reason)
+    return items, rates
+
+
+def _entree(it):
+    from .history import Entry
+    return Entry(uid=it.uid, date=it.date, slot=it.slot, family=it.family, surface=it.surface, subject=it.subject,
+                 reference=it.reference, layout=it.layout, photo=it.photo_url, category=it.category,
+                 status="planned", price=it.price)
+
+
+def _liberer(history, uid):
+    history.entries[:] = [e for e in history.entries if e.uid != uid]
+
+
+def _sortie(**kw):
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write("".join(f"{k}={v}\n" for k, v in kw.items()))
+
+
+def _bilan_stock(pl, history, rates):
+    """data/stock.json + sorties du workflow (alerte de stock bas, rendus impossibles)."""
+    st = bibliotheque.stock(history, pl.s, pl.all_products, pl.services, pl.products, paris_today().isoformat())
+    (LOG.parent / "stock.json").write_text(json.dumps(
+        {"maj": datetime.now(TZ).isoformat(timespec="seconds"), **st}, ensure_ascii=False, indent=1) + "\n")
+    log("stock", **st)
+    anomalies = list(rates)
+    try:
+        bibliotheque.lire_archive()
+    except bibliotheque.ArchiveIllisible as exc:
+        anomalies.append(str(exc))
+    if anomalies:
+        Path(os.environ.get("ALERT_FILE", "/tmp/autopost-alerte.txt")).write_text("\n".join(anomalies) + "\n")
+    _sortie(stock_posts=st["posts"], stock_bas="true" if st["posts"] < st["seuil_posts"] else "false",
+            anomalies=len(anomalies))
 
 
 def drop_obsolete_slots(history: History, start: date) -> list[str]:
@@ -129,12 +215,24 @@ def cmd_due(args):
     problems = 0
     client = None
     announced = False
+    separe = _separe()
+
+    def save():
+        if separe:
+            _archiver(history, queue)
+        history.save()
+        save_queue(queue)
+    if mode == "live":
+        problems += reconcilier(history, queue, save, now)
+    pl = planner.Planner(products, [], history) if separe else None
     secrets = [os.environ.get(k, "") for k in ("META_SYSTEM_USER_TOKEN", "META_APP_SECRET", "SHOPIFY_STOREFRONT_TOKEN")]
     for q in queue:
         it = planner.PlanItem(**{**q, "status": "planned" if q["status"] == "partial" else q["status"]})
         if q["status"] not in ("planned", "partial") or it.scheduled_at() > now or history.is_published(it.uid):
             continue
         e = history.get(it.uid)
+        if e and any(v.get("status") == "reserve" for v in e.platforms.values()):
+            continue                                    # envoi en cours ailleurs, ou tranché au prochain passage
         if not announced:
             log("mode", mode=mode)
             announced = True
@@ -153,6 +251,8 @@ def cmd_due(args):
             continue
         errors = checks.check_item(it, products)
         text = (it.payload.get("caption_instagram", "") + it.payload.get("caption_facebook", ""))
+        if separe:
+            errors += bibliotheque.motifs_refus(q, history, pl.s, products, pl.services, pl.products)
         if checks.scan_for_secrets(text, secrets):
             errors.append("secret détecté dans une légende")
         if errors and checks.needs_regeneration(errors):
@@ -179,12 +279,12 @@ def cmd_due(args):
             log("simulé (mode TEST, rien publié)", uid=it.uid, title=it.title)
         else:
             client = client or _client()
-            _publish_one(q, e, client=client)
+            _publish_one(q, e, client=client, save=save) if separe else _publish_one(q, e, client=client)
+            save()
             if q["status"] in ("failed", "uncertain") or (
                     q["status"] == "partial" and any(v.get("status") == "failed" for v in (e.platforms if e else {}).values())):
                 problems += 1
-    history.save()
-    save_queue(queue)
+    save()
     if problems:
         # Non-zero exit = GitHub marks the run red and e-mails the owner.
         # Nothing is retried automatically (no duplicate risk).
@@ -203,7 +303,23 @@ def live_activated_at():
 
 
 def _settings() -> dict:
-    return json.loads((ROOT / "config" / "settings.json").read_text())
+    return json.loads(planner.SETTINGS.read_text())
+
+
+def _separe() -> bool:
+    return bibliotheque.actif(_settings())
+
+
+def persister(message: str) -> bool:
+    """Enregistre data/ dans le dépôt AVANT de continuer (AUTOPOST_PERSIST=git, workflows de publication).
+    False = pas enregistré : l'appelant ne doit rien envoyer."""
+    if os.environ.get("AUTOPOST_PERSIST") != "git":
+        return True
+    r = subprocess.run(["bash", str(ROOT / "scripts" / "enregistrer.sh"), message], cwd=ROOT,
+                       capture_output=True, text=True)
+    if r.returncode:
+        print((r.stdout + r.stderr)[-600:])
+    return r.returncode == 0
 
 
 def _client():
@@ -221,7 +337,45 @@ def _base_url() -> str:
     return url
 
 
-def _publish_one(q: dict, e, client, only: str | None = None) -> None:
+def reconcilier(history, queue, save, now) -> int:
+    """Réservations laissées par une exécution interrompue (panne, relance, redémarrage) : on regarde chez
+    Meta si l'envoi a eu lieu. Trouvé = publié. Pas trouvé ou lecture impossible = « incertain » :
+    rien n'est renvoyé, une alerte part. Renvoie le nombre de cas incertains."""
+    from .publisher import retrouver
+    par_uid = {q["uid"]: q for q in queue}
+    client, incertains, change = None, 0, False
+    for e in history.entries:
+        reserves = {k: v for k, v in e.platforms.items() if v.get("status") == "reserve"}
+        if not reserves:
+            continue
+        depuis = min(datetime.fromisoformat(v["ts"]) for v in reserves.values())
+        if now - depuis < timedelta(minutes=10):
+            continue                                    # peut-être encore en cours : prochain passage
+        q = par_uid.get(e.uid)
+        for reseau in reserves:
+            trouve, erreur = None, "aucune trace chez Meta après une interruption"
+            try:
+                client = client or _client()
+                legende = (q or {}).get("payload", {}).get(f"caption_{reseau}", "")
+                if e.surface == "story" or legende:
+                    trouve = retrouver(client, reseau, e.surface, legende, depuis)
+            except Exception as exc:
+                erreur = f"vérification impossible chez Meta ({type(exc).__name__})"
+            e.platforms[reseau] = ({"status": "published", **trouve, "note": "retrouvé chez Meta après interruption"}
+                                   if trouve else {"status": "uncertain", "error": erreur})
+        etats = {v.get("status") for v in e.platforms.values()}
+        e.status = "uncertain" if "uncertain" in etats else "published" if etats <= {"published", "skipped"} else "partial"
+        if q:
+            q["status"] = e.status
+        incertains += e.status == "uncertain"
+        change = True
+        log("interruption tranchée", uid=e.uid, statut=e.status)
+    if change:
+        save()
+    return incertains
+
+
+def _publish_one(q: dict, e, client, only: str | None = None, save=None) -> None:
     """Real publication of one queue item, with per-platform idempotency.
     only='instagram' or 'facebook' restricts this run to one network (tests)."""
     from .meta import MetaError, redact
@@ -233,15 +387,36 @@ def _publish_one(q: dict, e, client, only: str | None = None) -> None:
         if only in {k for k, v in (e.platforms if e else {}).items() if v.get("status") == "published"}:
             log("déjà publié sur cette plateforme — rien à faire", uid=q["uid"], platform=only)
             return
+    reserves = []
+    if e and save:
+        # Réservation enregistrée dans le dépôt AVANT l'envoi : quoi qu'il arrive ensuite (panne, relance,
+        # redémarrage), aucune autre exécution ne renverra ce contenu.
+        reserves = [k for k in ("instagram", "facebook") if k not in done and
+                    (k == "instagram" or (q.get("facebook") and
+                                          (q["surface"] != "story" or q["payload"].get("facebook_image"))))]
+        avant = {k: e.platforms.get(k) for k in reserves}
+        for k in reserves:
+            e.platforms[k] = {"status": "reserve", "ts": datetime.now(TZ).isoformat(timespec="seconds")}
+        save()
+        if not persister(f"Réservation {q['uid']}"):
+            _rendre_reservation(e, avant)
+            save()
+            q["reason"] = "réservation non enregistrée : rien envoyé, nouvel essai au prochain passage"
+            log("réservation impossible — rien envoyé", uid=q["uid"])
+            return
+    else:
+        avant = {}
     try:
         res = publish_item(q, client, _base_url(), done,
                            poll=cfg["container_poll_seconds"], timeout=cfg["container_timeout_seconds"])
     except StaleMedia as exc:
         # Old visual still online: nothing sent, retried after redeploy.
+        _rendre_reservation(e, avant)
         q["reason"] = redact(str(exc))
         log("image en ligne pas encore à jour — rien envoyé, nouvel essai", uid=q["uid"])
         return
     except (MetaError, MediaNotPublic) as exc:
+        _rendre_reservation(e, avant)                   # refus clair de Meta : rien n'a été publié
         msg = redact(str(exc))
         q["status"], q["reason"] = "failed", msg
         if e:
@@ -249,6 +424,7 @@ def _publish_one(q: dict, e, client, only: str | None = None) -> None:
         log("échec publication", uid=q["uid"], error=msg)
         return
     if e:
+        _rendre_reservation(e, {k: v for k, v in avant.items() if k not in res})
         e.platforms.update(res)
     needed = {"instagram"} | ({"facebook"} if q.get("facebook") and
                               (q["surface"] != "story" or q["payload"].get("facebook_image")) else set())
@@ -268,6 +444,32 @@ def _publish_one(q: dict, e, client, only: str | None = None) -> None:
         if e:
             e.status = "partial"
         log("publication partielle", uid=q["uid"], results=res)
+
+
+def _rendre_reservation(e, avant: dict) -> None:
+    """Remet l'état précédent des canaux réservés pour lesquels rien n'a été envoyé."""
+    for k, v in avant.items():
+        if v is None:
+            e.platforms.pop(k, None)
+        else:
+            e.platforms[k] = v
+
+
+def _remplacer(q, pl, products, articles, history, motifs) -> None:
+    """Créneau dont la création n'est plus publiable : une autre création validée, sinon créneau vide."""
+    ancien = q["layout"]
+    exclus = {bibliotheque.cle_de(q)}
+    it = planner.PlanItem(**{**{k: q[k] for k in planner.PlanItem.__dataclass_fields__ if k in q},
+                             "status": "planned", "payload": {}})
+    _liberer(history, q["uid"])
+    pl.fill_separe(it, date.fromisoformat(q["date"]), exclus)
+    if it.status == "planned":
+        history.add(_entree(it))
+        _rendre(pl, [it], products, articles, history)
+    q.clear()
+    q.update(it.to_dict())
+    log("créneau remplacé" if it.status == "planned" else "créneau vidé", uid=it.uid, ancien=ancien,
+        nouveau=it.layout if it.status == "planned" else "", raison="; ".join(motifs))
 
 
 def studio_fallback(q: dict, e, p, products, articles, history) -> bool:
@@ -305,10 +507,20 @@ def cmd_refresh(args):
     queue = load_queue()
     today = paris_today().isoformat()
     site_changed = data_changed = False
+    separe = _separe()
+    pl = planner.Planner(products, articles, history) if separe else None
+    if separe:
+        _archiver(history, queue)
     for q in queue:
         e = history.get(q["uid"])
         if q["status"] not in ("planned", "partial") or q["date"] < today:
             continue
+        if separe and not (e and any(v.get("status") in bibliotheque.ENVOYE for v in e.platforms.values())):
+            motifs = bibliotheque.motifs_refus(q, history, pl.s, products, pl.services, pl.products)
+            if motifs:
+                _remplacer(q, pl, products, articles, history, motifs)
+                site_changed = data_changed = True
+                continue
         payload = q.get("payload", {})
         for key, img in (("image_sha256", payload.get("image")), ("facebook_image_sha256", payload.get("facebook_image"))):
             if img and not payload.get(key) and (ROOT / img).exists():
@@ -339,7 +551,14 @@ def cmd_refresh(args):
         old = shown
         it = planner.PlanItem(**{**q, "status": "planned"})
         it.price, it.lot_size, it.title = str(p.price), p.lot_size, p.display_name
-        build.build_item(it, products, articles)
+        try:
+            build.build_item(it, products, articles)
+        except Exception as exc:
+            if not separe:
+                raise
+            # Photo momentanément injoignable : ce créneau attend, les autres ne sont pas bloqués.
+            log("visuel non régénéré, nouvel essai au prochain passage", uid=q["uid"], error=str(exc)[:200])
+            continue
         q.update({k: v for k, v in it.to_dict().items() if k != "status"})
         if e:
             e.price = it.price
@@ -425,6 +644,24 @@ def cmd_meta_check(args):
         sys.exit(1)
 
 
+def _controle_manuel(q, e, history, queue, products):
+    """Publication lancée à la main : mêmes règles que l'automatique. Renvoie la fonction de sauvegarde."""
+    if e is None:
+        sys.exit("Refus : créneau absent de l'historique.")
+    if any(v.get("status") in ("reserve", "uncertain") for v in e.platforms.values()):
+        sys.exit("Refus : un envoi est en cours ou incertain pour ce créneau.")
+    pl = planner.Planner(products, [], history)
+    motifs = bibliotheque.motifs_refus(q, history, pl.s, products, pl.services, pl.products)
+    if motifs:
+        sys.exit("Refus : " + "; ".join(motifs))
+
+    def save():
+        _archiver(history, queue)
+        history.save()
+        save_queue(queue)
+    return save
+
+
 CONFIRM_PHRASE = "JE CONFIRME LA PUBLICATION DE TEST"
 
 
@@ -455,7 +692,7 @@ def cmd_publish_test(args):
     if recover:
         if e is None:
             sys.exit("Rattrapage refusé : élément absent de l'historique.")
-        if any(v.get("status") in ("published", "uncertain") for v in e.platforms.values()):
+        if any(v.get("status") in bibliotheque.ENVOYE for v in e.platforms.values()):
             sys.exit("Rattrapage refusé : déjà publié ou statut incertain sur une plateforme.")
         if date.fromisoformat(q["date"]) < datetime.now(TZ).date() - timedelta(days=7):
             sys.exit("Rattrapage refusé : élément de plus de 7 jours.")
@@ -469,7 +706,8 @@ def cmd_publish_test(args):
     log("PUBLICATION DE TEST demandée", uid=q["uid"], title=q["title"], platform=only or "both")
     if q["status"] == "simulated":
         q["status"] = "planned"
-    _publish_one(q, e, client=_client(), only=only)
+    save = _controle_manuel(q, e, history, queue, products) if _separe() else None
+    _publish_one(q, e, client=_client(), only=only, **({"save": save} if save else {}))
     if recover:
         ig = (e.platforms if e else {}).get("instagram", {})
         if ig.get("status") == "published":
@@ -505,8 +743,8 @@ def channel_report(now: datetime | None = None, grace_min: int = 45, client=None
     history = History.load()
     rows = []
     for q in load_queue():
-        if q["date"] != now.date().isoformat():
-            continue
+        if q["date"] != now.date().isoformat() or q["status"] == "vide":
+            continue                                    # créneau vide : rien n'était attendu
         it = planner.PlanItem(**{k: q[k] for k in planner.PlanItem.__dataclass_fields__ if k in q})
         if now < it.scheduled_at() + timedelta(minutes=grace_min):
             continue
@@ -573,7 +811,7 @@ def cmd_catchup(args):
         sys.exit("Rattrapage refusé : créneau de plus de 2 jours.")
     e = history.get(q["uid"])
     v = (e.platforms if e else {}).get(args.platform, {})
-    if v.get("status") in ("published", "uncertain"):
+    if v.get("status") in bibliotheque.ENVOYE:
         sys.exit(f"Rattrapage refusé : déjà {v.get('status')} sur {args.platform} (id {v.get('id', '-')}).")
     client = _client()
     first = (q["payload"].get(f"caption_{args.platform}") or q.get("title", "")).splitlines()[0].strip()
@@ -592,7 +830,10 @@ def cmd_catchup(args):
     if e and e.status == "missed":
         e.status = "planned"
     log("RATTRAPAGE demandé", uid=q["uid"], platform=args.platform)
-    _publish_one(q, e, client=client, only=args.platform)
+    save = _controle_manuel(q, e, history, queue, catalog.load_catalog()) if _separe() else None
+    _publish_one(q, e, client=client, only=args.platform, **({"save": save} if save else {}))
+    if save:
+        save()
     r = (e.platforms if e else {}).get(args.platform, {})
     print(f"RÉSULTAT {args.platform}: {r.get('status')} id={r.get('id', '-')} {r.get('permalink', '')}")
     history.save()
@@ -601,6 +842,15 @@ def cmd_catchup(args):
         sys.exit("Rattrapage non confirmé : voir data/log.jsonl")
 
 # --------------------------------------------------------------------- #
+def _stock_html() -> str:
+    f = LOG.parent / "stock.json"
+    if not f.exists():
+        return ""
+    st = json.loads(f.read_text())
+    return (f'<p>Posts en stock : <b>{st["posts"]}</b> ({st["posts_programmes"]} programmés, {st["posts_libres"]} libres)'
+            f' · stories en rotation : <b>{st["stories"]}</b></p>')
+
+
 def write_dashboard(products, articles, history: History, queue):
     upcoming = [q for q in queue if q["status"] == "planned"]
     done = sorted([e for e in history.entries if e.status in ("published", "simulated")], key=lambda e: e.date)
@@ -631,7 +881,7 @@ table{{border-collapse:collapse;width:100%;background:#fff}}td,th{{border-bottom
 <body><main><h1>Tableau de contrôle</h1>
 <p>Mode : <b>{"RÉEL" if LIVE_FLAG.exists() else "TEST (aucune publication)"}</b> · mis à jour {datetime.now(TZ):%d/%m/%Y %H:%M}</p>
 <p>Dernière publication : {esc(last.reference.split("/")[-1]) + " (" + last.date + ", " + last.status + ")" if last else "aucune"}</p>
-<h2>Prochaines publications</h2><div class="g">{"".join(card(q) for q in upcoming) or "Aucune"}</div>
+{_stock_html()}<h2>Prochaines publications</h2><div class="g">{"".join(card(q) for q in upcoming) or "Aucune"}</div>
 <h2>Erreurs et créneaux vides</h2><ul>{errs}</ul>
 <h2>Historique</h2><table><tr><th>Date</th><th>Type</th><th>Sujet</th><th>Statut</th><th>Liens</th></tr>{hist}</table>
 <h2>Prix récupérés dans Shopify</h2><table><tr><th>Produit</th><th>Lot</th><th>Prix</th><th>Dispo</th><th>Alertes</th></tr>{prices}</table>

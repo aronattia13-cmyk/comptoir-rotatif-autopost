@@ -300,6 +300,11 @@ class MetaClient:
         return self.call("GET", f"{self.ig_user_id()}/media", token=self.page_token(),
                          fields="id,caption,timestamp,permalink", limit=limit).get("data", [])
 
+    def ig_recent_stories(self) -> list[dict]:
+        """Stories encore en ligne (24 h)."""
+        return self.call("GET", f"{self.ig_user_id()}/stories", token=self.page_token(),
+                         fields="id,timestamp,permalink").get("data", [])
+
     # --------------------------------------------------------- facebook ----
     def fb_photo(self, image_url: str, caption: str, published: bool = True) -> dict:
         try:
