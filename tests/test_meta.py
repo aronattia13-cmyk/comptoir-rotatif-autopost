@@ -212,6 +212,8 @@ def test_diagnose_never_publishes():
     routes[("GET", "me/permissions")] = [Resp(200, {"data": [{"permission": p, "status": "granted"}
                                                               for p in meta.REQUIRED_SCOPES]})]
     routes[("GET", "IG1/content_publishing_limit")] = [Resp(200, {"data": [{"quota_usage": 0}]})]
+    for lecture in ("IG1/stories", "IG1/media", "PAGE1/posts"):
+        routes[("GET", lecture)] = [Resp(200, {"data": []})]
     c = client(routes)
     c.cfg.ig_user_id = "IG1"
     routes[("GET", "PAGE1")] = [Resp(200, {"access_token": "PAGETOKEN123", "name": "LCDR",

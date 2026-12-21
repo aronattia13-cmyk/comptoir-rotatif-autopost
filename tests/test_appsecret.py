@@ -58,6 +58,8 @@ class Session:
             return R(200, {"access_token": PAGE, "name": "LCDR", "instagram_business_account": {"id": "9"}})
         if path.endswith("content_publishing_limit"):
             return R(200, {"data": [{"quota_usage": 0}]})
+        if path in ("9/stories", "9/media", "123/posts"):
+            return R(200, {"data": []})
         raise AssertionError(path)
 
     def get(self, url, params=None, timeout=None):

@@ -295,6 +295,10 @@ def diagnose(client: MetaClient, base_url: str | None, sample_image: str | None 
     check("Page Facebook", lambda: client.page_info().get("name", "?"))
     check("Compte Instagram lié", lambda: f"IG id {client.ig_user_id()}")
     check("Quota de publication Instagram", lambda: str(client.publishing_limit()))
+    # Lectures utilisées par l'anti-doublon après une interruption (voir retrouver()).
+    check("Lecture des stories en ligne (anti-doublon)", lambda: f"{len(client.ig_recent_stories())} en ligne")
+    check("Lecture des posts récents (anti-doublon)",
+          lambda: f"{len(client.ig_recent_media(5))} Instagram, {len(client.fb_recent_posts(5))} Facebook")
     if base_url and sample_image:
         url = public_url(base_url, sample_image)
         ok = check("Image publique (GitHub Pages)", lambda: str(verify_public_image(url, get=get)))
