@@ -1,0 +1,222 @@
+{
+ "note": "Stories standard validées au 21/12/2026, réutilisables. Les stories ❤️ du Studio s'y ajoutent.",
+ "pieces": [
+  {
+   "family": "service",
+   "reference": "gravure",
+   "layout": "a-gravure-blanc",
+   "subject": "gravure-identifier"
+  },
+  {
+   "family": "product",
+   "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+   "layout": "a-brume",
+   "subject": "detartreur|détartreur compatible ems woodpecker san led"
+  },
+  {
+   "family": "product",
+   "reference": "connection-satelec-dte",
+   "layout": "a-blanc",
+   "subject": "detartreur|détartreur compatible satelec dte san led"
+  },
+  {
+   "family": "product",
+   "reference": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+   "layout": "a-blanc",
+   "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray"
+  },
+  {
+   "family": "product",
+   "reference": "connection-ems-woodpecker-sans-led",
+   "layout": "a-blanc",
+   "subject": "detartreur|détartreur compatible ems woodpecker san led"
+  },
+  {
+   "family": "service",
+   "reference": "gravure",
+   "layout": "a-gravure-brume",
+   "subject": "gravure-un-instrument"
+  },
+  {
+   "family": "product",
+   "reference": "turbine",
+   "layout": "a-blanc",
+   "subject": "turbine|turbine raccord rapide kavo led triple spray"
+  },
+  {
+   "family": "service",
+   "reference": "gravure",
+   "layout": "a-gravure-blanc",
+   "subject": "gravure-equipe"
+  },
+  {
+   "family": "product",
+   "reference": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+   "layout": "a-blanc",
+   "subject": "contre-angle|contre angle 1:5 bague rouge led spray"
+  },
+  {
+   "family": "product",
+   "reference": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+   "layout": "a-brume",
+   "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray"
+  },
+  {
+   "family": "product",
+   "reference": "ems-woodpecker",
+   "layout": "a-blanc",
+   "subject": "detartreur|détartreur compatible ems woodpecker avec led"
+  },
+  {
+   "family": "product",
+   "reference": "turbine",
+   "layout": "a-brume",
+   "subject": "turbine|turbine raccord rapide kavo led triple spray"
+  },
+  {
+   "family": "product",
+   "reference": "connection-satelec-dte",
+   "layout": "a-brume",
+   "subject": "detartreur|détartreur compatible satelec dte san led"
+  },
+  {
+   "family": "product",
+   "reference": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+   "layout": "a-brume",
+   "subject": "contre-angle|contre angle 1:5 bague rouge led spray"
+  },
+  {
+   "family": "product",
+   "reference": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+   "layout": "a-blanc-serif",
+   "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray"
+  },
+  {
+   "family": "product",
+   "reference": "connection-ems-woodpecker-sans-led",
+   "layout": "a-brume",
+   "subject": "detartreur|détartreur compatible ems woodpecker san led"
+  },
+  {
+   "family": "product",
+   "reference": "turbine",
+   "layout": "a-blanc-serif",
+   "subject": "turbine|turbine raccord rapide kavo led triple spray"
+  },
+  {
+   "family": "product",
+   "reference": "detartreur-comptatible-satelec-dte-avec-led",
+   "layout": "a-blanc",
+   "subject": "detartreur|détartreur compatible satelec dte avec led"
+  },
+  {
+   "family": "product",
+   "reference": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+   "layout": "a-blanc-serif",
+   "subject": "contre-angle|contre angle 1:5 bague rouge led spray"
+  },
+  {
+   "family": "product",
+   "reference": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+   "layout": "a-blanc",
+   "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray"
+  },
+  {
+   "family": "product",
+   "reference": "ems-woodpecker",
+   "layout": "a-brume",
+   "subject": "detartreur|détartreur compatible ems woodpecker avec led"
+  },
+  {
+   "family": "product",
+   "reference": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+   "layout": "a-blanc",
+   "subject": "turbine|turbine raccord rapide kavo led triple spray"
+  },
+  {
+   "family": "product",
+   "reference": "connection-satelec-dte-avec-led",
+   "layout": "a-blanc",
+   "subject": "detartreur|détartreur compatible satelec dte avec led"
+  },
+  {
+   "family": "product",
+   "reference": "contre-angle-1-5-bague-rouge-led-spray",
+   "layout": "a-blanc",
+   "subject": "contre-angle|contre angle 1:5 bague rouge led spray"
+  },
+  {
+   "family": "product",
+   "reference": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+   "layout": "a-brume",
+   "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray"
+  },
+  {
+   "family": "product",
+   "reference": "detartreur-comptatible-satelec-dte-avec-led",
+   "layout": "a-brume",
+   "subject": "detartreur|détartreur compatible satelec dte avec led"
+  },
+  {
+   "family": "product",
+   "reference": "connection-ems-woodpecker-sans-led",
+   "layout": "a-blanc-serif",
+   "subject": "detartreur|détartreur compatible ems woodpecker san led"
+  },
+  {
+   "family": "product",
+   "reference": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+   "layout": "a-brume",
+   "subject": "turbine|turbine raccord rapide kavo led triple spray"
+  },
+  {
+   "family": "product",
+   "reference": "connection-satelec-dte",
+   "layout": "a-blanc-serif",
+   "subject": "detartreur|détartreur compatible satelec dte san led"
+  },
+  {
+   "family": "product",
+   "reference": "contre-angle-1-5-bague-rouge-led-spray",
+   "layout": "a-brume",
+   "subject": "contre-angle|contre angle 1:5 bague rouge led spray"
+  },
+  {
+   "family": "product",
+   "reference": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+   "layout": "a-blanc-serif",
+   "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray"
+  },
+  {
+   "family": "product",
+   "reference": "ems-woodpecker",
+   "layout": "a-blanc-serif",
+   "subject": "detartreur|détartreur compatible ems woodpecker avec led"
+  },
+  {
+   "family": "product",
+   "reference": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+   "layout": "a-blanc-serif",
+   "subject": "turbine|turbine raccord rapide kavo led triple spray"
+  },
+  {
+   "family": "product",
+   "reference": "detartreur-comptatible-satelec-dte-avec-led",
+   "layout": "a-blanc-serif",
+   "subject": "detartreur|détartreur compatible satelec dte avec led"
+  },
+  {
+   "family": "product",
+   "reference": "contre-angle-1-5-bague-rouge-led-spray",
+   "layout": "a-blanc-serif",
+   "subject": "contre-angle|contre angle 1:5 bague rouge led spray"
+  }
+ ],
+ "en_pause": [
+  {
+   "family": "product",
+   "reference": "pour-kavo-piece-a-main-a-fiber-optique-multiflex-460-coupleu",
+   "raison": "prix affiché périmé (99,99 € au lieu de 119,99 €)"
+  }
+ ]
+}

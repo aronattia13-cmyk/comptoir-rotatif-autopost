@@ -16,6 +16,7 @@ from comptoir.history import Entry, History
 ROOT = Path(__file__).resolve().parents[1]
 FIX = Path(__file__).parent / "fixtures"
 SETTINGS = json.loads((ROOT / "config" / "settings.json").read_text())
+SETTINGS.pop("bibliotheques", None)      # ancien fonctionnement (retour arrière) ; le nouveau : test_bibliotheques.py
 TZ = ZoneInfo("Europe/Paris")
 START = date(2026, 11, 23)  # lundi
 

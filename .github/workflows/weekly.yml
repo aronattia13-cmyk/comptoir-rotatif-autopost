@@ -11,18 +11,25 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 concurrency: { group: comptoir-state, cancel-in-progress: false }
 jobs:
   plan:
     runs-on: ubuntu-latest
+    outputs:
+      stock_bas: ${{ steps.plan.outputs.stock_bas }}
+      stock_posts: ${{ steps.plan.outputs.stock_posts }}
+      anomalies: ${{ steps.plan.outputs.anomalies }}
     steps:
       - uses: actions/checkout@v5
+        with: { ref: main }
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: sudo apt-get install -y --no-install-recommends libfribidi0   # kerning (raqm)
       - run: pip install -r requirements.txt
-      - run: python -m pytest -q
+      # Tests : tests.yml, à chaque envoi de code. Ici, un test ne doit jamais bloquer la planification.
       - name: Plan + render
+        id: plan
         env:
           PYTHONPATH: src
           WHATSAPP_NUMBER: ${{ secrets.WHATSAPP_NUMBER }}
@@ -43,3 +50,21 @@ jobs:
     environment: { name: github-pages }
     steps:
       - uses: actions/deploy-pages@v4
+  # Après enregistrement et mise en ligne : une anomalie est signalée sans jamais bloquer la planification.
+  # Un créneau vide ou un stock bas n'est PAS une anomalie (exécution verte).
+  bilan:
+    needs: [plan, deploy]
+    if: ${{ always() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          STOCK_BAS: ${{ needs.plan.outputs.stock_bas }}
+          STOCK_POSTS: ${{ needs.plan.outputs.stock_posts }}
+        run: bash scripts/alerte_stock.sh
+      - if: ${{ needs.plan.outputs.anomalies != '0' && needs.plan.outputs.anomalies != '' }}
+        run: |
+          echo "Rendus impossibles ou archive illisible : voir data/log.jsonl (les autres créneaux sont planifiés)."
+          exit 1

@@ -94,6 +94,24 @@ def _already_on_meta(client, caption: str, platform: str, hours: int = 36) -> di
     return _find_recent(posts or [], caption, field, datetime.now(timezone.utc) - timedelta(hours=hours))
 
 
+def retrouver(client, reseau: str, surface: str, legende: str, depuis: datetime) -> dict | None:
+    """Après une panne : la publication réservée à `depuis` est-elle visible chez Meta ?
+    Lecture seule. Laisse passer les erreurs de lecture : l'appelant conclut « incertain »."""
+    if surface == "story":
+        fin = depuis + timedelta(minutes=15)
+        for s in client.ig_recent_stories():
+            try:
+                quand = datetime.strptime((s.get("timestamp") or "")[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+            except ValueError:
+                continue
+            if depuis - timedelta(minutes=1) <= quand <= fin:
+                return {"id": s["id"], "permalink": s.get("permalink", "")}
+        return None
+    posts = client.ig_recent_media(25) if reseau == "instagram" else client.fb_recent_posts(25)
+    p = _find_recent(posts, legende, "caption" if reseau == "instagram" else "message", depuis - timedelta(minutes=1))
+    return p and {"id": p["id"], "permalink": p.get("permalink") or p.get("permalink_url", "")}
+
+
 def _fmt(payload: dict, story: bool) -> str:
     """Format attendu de l'image : story 1080×1920, post 1080×1350 (visuels A) ou 1080×1080 (Studio)."""
     if story:

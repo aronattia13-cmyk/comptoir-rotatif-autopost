@@ -23,6 +23,16 @@ Product variants in rotation (`config/settings.json` → `product_variants`): `a
 
 Demo: `python scripts/demo_a.py` → `site/demo_a/`. Direction study (A/B/C): `design/directions.py`.
 
+## Bibliothèques séparées (posts / stories)
+
+Règles, fichiers et choix : `src/comptoir/bibliotheque.py`. Interrupteur : `config/settings.json` → `bibliotheques.enabled` (false = ancien fonctionnement).
+
+- **Posts** : une seule publication. Archive permanente `data/archives/posts.json` (ne jamais y supprimer d'entrée). Aucun nouveau post validé = créneau vide, exécution verte.
+- **Stories** : `data/bibliotheque/stories.json` + ❤️ du Studio, rotation souple, sans lien avec les posts.
+- **Anti-doublon** : réservation enregistrée sur `main` avant chaque envoi (`scripts/enregistrer.sh`) ; après une interruption, vérification chez Meta, sinon « incertain » : jamais renvoyé.
+- **Simulation** (copie jetable, faux Meta) : `python scripts/simulation.py --jours 60 --scenario actuel|alimente|pannes|vide|sans_photos`.
+- **Mise en service** : relancer `python scripts/migration_bibliotheques.py` sur l'état du jour avant la fusion.
+
 ## Phase 2 — how it runs
 
 | Workflow | When | What |

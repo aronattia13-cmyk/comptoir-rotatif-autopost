@@ -79,6 +79,7 @@ jobs:
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
           META_APP_ID: ${{ vars.META_APP_ID }}
           PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
+          AUTOPOST_PERSIST: git        # réservation enregistrée avant chaque envoi
         run: python -m comptoir.run due --mode auto
       - name: Contrôle par canal (Story IG, Post IG, Post FB)
         id: check

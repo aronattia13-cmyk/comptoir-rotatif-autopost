@@ -19,7 +19,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import design, studio
+from . import bibliotheque, design, studio
 from .blog import Article, usable
 from .catalog import Product, publishable
 from .history import Entry, History
@@ -105,6 +105,8 @@ class Planner:
         self.families = self.s.get("product_families") or {}
         # Bibliothèque Studio : créations ❤️ (prix exacts) = visuels supplémentaires de leur produit.
         self.studio = studio.library(self.s, self.all_products)
+        # Bibliothèques séparées (posts à usage unique, stories réutilisables).
+        self.separe = bibliotheque.actif(self.s)
 
     # ------------------------------------------------------------------ #
     def _find_service_photos(self) -> list[str]:
@@ -369,6 +371,42 @@ class Planner:
         item.status, item.reason = "skipped", "aucun contenu inédit et validé disponible (conseils à valider ?)"
 
     # ------------------------------------------------------------------ #
+    # Bibliothèques séparées (settings « bibliotheques ») : voir bibliotheque.py
+    def groupes(self) -> dict:
+        return {p.handle: product_family(p, self.families) or p.category for p in self.all_products}
+
+    def fill_separe(self, item: PlanItem, day: date, exclure=()) -> None:
+        """Post : une création validée jamais publiée, sinon créneau vide. Story : rotation souple,
+        indépendante des posts. Un créneau vide est un état normal, jamais une erreur."""
+        if item.surface == "post":
+            try:
+                libres = bibliotheque.posts_libres(self.h, self.s, self.all_products, self.services,
+                                                   self.products, item.uid)
+            except bibliotheque.ArchiveIllisible as exc:
+                item.status, item.reason = "vide", f"posts suspendus : {exc}"
+                return
+            c = bibliotheque.choisir_post([x for x in libres if x["cle"] not in exclure], self.h, day,
+                                          self.groupes(), item.uid)
+            vide = "aucun nouveau post validé : rien à publier"
+        else:
+            pieces = bibliotheque.disponibles("story", self.s, self.all_products, self.services, self.products)
+            c = bibliotheque.choisir_story([x for x in pieces if x["cle"] not in exclure], self.h, day,
+                                           self.groupes(), self.s, item.uid)
+            vide = "aucune story validée utilisable : rien à publier"
+        if c is None:
+            item.status, item.reason = "vide", vide
+            return
+        item.status, item.reason, item.body, item.url, item.price, item.lot_size = "planned", "", "", "", "", 0
+        if c["family"] == "product":
+            self._fill_product(item, next(p for p in self.products if p.handle == c["reference"]), c["layout"])
+            return
+        msg = next(m for m in self.services[c["reference"]]["messages"] if m["id"] == c["subject"])
+        item.family = item.category = "service"
+        item.subject, item.reference, item.layout = c["subject"], c["reference"], c["layout"]
+        item.title, item.body = msg["title"], msg["body"]
+        item.photo_url, item.photo_source = "", "typographic"
+
+    # ------------------------------------------------------------------ #
     def plan(self, start: date, days: int, commit_to_history: bool = True) -> list[PlanItem]:
         """Plan [start, start+days). Planned items are written to history
         (status 'planned') so later choices see them — use a History copy
@@ -389,7 +427,9 @@ class Planner:
                             family=s["family"], surface=s["surface"], facebook=s.get("facebook", False))
             wk = day.isocalendar()[1]
             cats = week_cats.setdefault(wk, [])
-            if rotation:
+            if self.separe:
+                self.fill_separe(item, day)
+            elif rotation:
                 forced = (self.s.get("slot_overrides") or {}).get(uid)
                 if forced:
                     item.family = forced

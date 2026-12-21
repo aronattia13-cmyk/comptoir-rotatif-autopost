@@ -34,6 +34,7 @@ jobs:
     environment: meta-publication      # optional extra approval gate in GitHub
     steps:
       - uses: actions/checkout@v5
+        with: { ref: main }
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
@@ -50,6 +51,7 @@ jobs:
           PLATFORM: ${{ inputs.platform }}
           TARGET_UID: ${{ inputs.uid }}
           RECOVER: ${{ inputs.recover_failed && '--recover-failed' || '' }}
+          AUTOPOST_PERSIST: git        # réservation enregistrée avant chaque envoi
         run: python -m comptoir.run publish-test --confirm "$CONFIRM" --surface "$SURFACE" --platform "$PLATFORM" --uid "$TARGET_UID" $RECOVER
       - if: always()
         run: |

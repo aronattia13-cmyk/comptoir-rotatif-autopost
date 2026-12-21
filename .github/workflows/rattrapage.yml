@@ -37,6 +37,7 @@ jobs:
           UID_: ${{ inputs.uid }}
           PLATFORM: ${{ inputs.platform }}
           CONFIRM: ${{ inputs.confirm }}
+          AUTOPOST_PERSIST: git        # réservation enregistrée avant chaque envoi
         run: python -m comptoir.run catchup --uid "$UID_" --platform "$PLATFORM" --confirm "$CONFIRM"
       - if: always()
         run: |

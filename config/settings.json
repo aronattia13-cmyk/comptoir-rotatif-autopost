@@ -177,5 +177,11 @@
   "studio": {
     "enabled": true,
     "_note": "Bibliothèque Studio pub : les créations ❤️ (data/studio/choices.json, synchronisé depuis le Studio) sont des visuels supplémentaires de leur produit dans la rotation habituelle, avec la même règle anti-répétition (cooldown_days.same_visual)."
+  },
+  "bibliotheques": {
+    "enabled": true,
+    "_note": "Posts et stories séparés (21/12/2026). Posts : une seule publication, archive permanente, créneau vide si aucun nouveau post validé. Stories : rotation souple. Mettre enabled à false revient à l'ancien fonctionnement.",
+    "seuil_alerte_posts": 7,
+    "stories": { "visuel_jours": 38, "famille_jours": 2, "produit_jours": 5, "minimum_jours": 7 }
   }
 }
