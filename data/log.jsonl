@@ -279,3 +279,4 @@
 {"ts": "2026-12-22T00:47:29+01:00", "event": "créneau vide", "uid": "2026-12-30-wed-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
 {"ts": "2026-12-22T00:47:29+01:00", "event": "planifié", "uid": "2026-12-30-wed-story", "family": "service", "title": "Gravure personnalisée de vos instruments", "reason": ""}
 {"ts": "2026-12-22T00:47:29+01:00", "event": "stock", "posts_programmes": 7, "posts_libres": 0, "posts": 7, "stories": 40, "seuil_posts": 7}
+{"ts": "2026-12-22T00:49:15+01:00", "event": "créneau vidé", "uid": "2026-12-26-sat-post", "ancien": "a-blog", "nouveau": "", "raison": "post déjà publié : jamais republié; même création déjà programmée plus tôt; création non validée, prix périmé ou produit indisponible"}

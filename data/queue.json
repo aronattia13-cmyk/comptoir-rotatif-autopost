@@ -286,8 +286,8 @@
   "family": "blog",
   "surface": "post",
   "facebook": true,
-  "status": "planned",
-  "reason": "",
+  "status": "vide",
+  "reason": "aucun nouveau post validé : rien à publier",
   "subject": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires",
   "reference": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires",
   "category": "blog",
@@ -299,16 +299,7 @@
   "title": "Organisation rationnelle face aux contraintes réglementaires",
   "body": "",
   "url": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires",
-  "payload": {
-   "image": "site/media/2026-12-26-sat-post.jpg",
-   "image_sha256": "eb8151475823192a6032985389c3ac95513d91b468fb4dc7195f75544652497d",
-   "rendered_price": "",
-   "rendered_lot": 0,
-   "caption_instagram": "À lire sur notre blog :\nOrganisation rationnelle et choix malins pour survivre aux nouvelles contraintes réglementaires dans les cabinets dentaires\n\n« En France, les contraintes réglementaires s’intensifient dans les cabinets dentaires : contrôles plus fréquents, traçabilité renforcée, protocoles de stérilisation stricts et charges en constante augmentation. »\n\nÀ lire en entier via le lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #organisationcabinet #materieldentaire",
-   "caption_facebook": "À lire sur notre blog :\nOrganisation rationnelle et choix malins pour survivre aux nouvelles contraintes réglementaires dans les cabinets dentaires\n\n« En France, les contraintes réglementaires s’intensifient dans les cabinets dentaires : contrôles plus fréquents, traçabilité renforcée, protocoles de stérilisation stricts et charges en constante augmentation. »\n\nLire l'article : https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires",
-   "format": "portrait",
-   "design": "A"
-  }
+  "payload": {}
  },
  {
   "uid": "2026-12-26-sat-story",
