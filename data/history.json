@@ -1788,5 +1788,37 @@
   "platforms": {},
   "price": "549.99",
   "error": ""
+ },
+ {
+  "uid": "2026-12-29-tue-story",
+  "date": "2026-12-29",
+  "slot": "tue-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "detartreur|détartreur compatible ems woodpecker avec led",
+  "reference": "detatreur-comptatible-ems-woodpecker-avec-led",
+  "layout": "studio-15",
+  "photo": "data/studio/pool/15.jpg",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "3029.99",
+  "error": ""
+ },
+ {
+  "uid": "2026-12-30-wed-story",
+  "date": "2026-12-30",
+  "slot": "wed-story",
+  "family": "service",
+  "surface": "story",
+  "subject": "gravure-identifier",
+  "reference": "gravure",
+  "layout": "a-gravure-blanc",
+  "photo": "",
+  "category": "service",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
  }
 ]

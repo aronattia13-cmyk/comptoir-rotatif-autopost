@@ -1,69 +1,5 @@
 [
  {
-  "uid": "2026-12-21-mon-post",
-  "date": "2026-12-21",
-  "time": "09:30",
-  "slot": "mon-post",
-  "family": "product",
-  "surface": "post",
-  "facebook": true,
-  "status": "published",
-  "reason": "",
-  "subject": "detartreur|détartreur compatible ems woodpecker avec led",
-  "reference": "detatreur-comptatible-ems-woodpecker-avec-led",
-  "category": "detartreur",
-  "layout": "a-blanc-serif",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur_4.png?v=1750327149",
-  "photo_source": "product",
-  "price": "3029.99",
-  "lot_size": 50,
-  "title": "Détartreurs compatibles EMS Woodpecker avec LED",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/detatreur-comptatible-ems-woodpecker-avec-led",
-  "payload": {
-   "image": "site/media/2026-12-21-mon-post.jpg",
-   "image_sha256": "e62d8bad1b5ea7a8fae5882e28d63a114b6a8235aee6a76ad6822972f8383be9",
-   "rendered_price": "3029.99",
-   "rendered_lot": 50,
-   "caption_instagram": "Détartreurs compatibles EMS Woodpecker avec LED\nLot de 50 unités — 3 029,99 €\n\nDisponible sur Le Comptoir du Rotatif.\nPrix affiché pour le lot de 50 unités.\nUn volume pensé pour équiper plusieurs fauteuils.\n\nFiche produit : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #detartreur #parodontie",
-   "caption_facebook": "Détartreurs compatibles EMS Woodpecker avec LED\nLot de 50 unités — 3 029,99 €\n\nDisponible sur Le Comptoir du Rotatif.\nPrix affiché pour le lot de 50 unités.\nUn volume pensé pour équiper plusieurs fauteuils.\n\nFiche produit : https://lecomptoirdurotatif.com/products/detatreur-comptatible-ems-woodpecker-avec-led",
-   "format": "portrait",
-   "design": "A"
-  }
- },
- {
-  "uid": "2026-12-21-mon-story",
-  "date": "2026-12-21",
-  "time": "16:30",
-  "slot": "mon-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
-  "reference": "contre-angle-1-5-bague-rouge-led-spray",
-  "category": "contre-angle",
-  "layout": "a-brume",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_10_bb3052b3-4600-48ed-aa48-863e699b0629.png?v=1750350666",
-  "photo_source": "product",
-  "price": "6779.99",
-  "lot_size": 50,
-  "title": "Contre-angles 1:5 (bague rouge) LED spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/contre-angle-1-5-bague-rouge-led-spray",
-  "payload": {
-   "image": "site/media/2026-12-21-mon-story.jpg",
-   "image_sha256": "fab36c20b412ee671e95b5404d2bdce50b2ff5a8737d56389d418afb61c6f5cc",
-   "rendered_price": "6779.99",
-   "rendered_lot": 50,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2026-12-22-tue-post",
   "date": "2026-12-22",
   "time": "09:30",
@@ -570,6 +506,81 @@
    "caption_facebook": "",
    "format": "story",
    "design": "studio"
+  }
+ },
+ {
+  "uid": "2026-12-29-tue-story",
+  "date": "2026-12-29",
+  "time": "16:30",
+  "slot": "tue-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "detartreur|détartreur compatible ems woodpecker avec led",
+  "reference": "detatreur-comptatible-ems-woodpecker-avec-led",
+  "category": "detartreur",
+  "layout": "studio-15",
+  "photo_url": "data/studio/pool/15.jpg",
+  "photo_source": "studio",
+  "price": "3029.99",
+  "lot_size": 50,
+  "title": "Détartreurs compatibles EMS Woodpecker avec LED",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/detatreur-comptatible-ems-woodpecker-avec-led",
+  "payload": {
+   "studio": {
+    "id": 15,
+    "products": [
+     {
+      "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+      "price": "3029.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2026-12-29-tue-story.jpg",
+   "image_sha256": "4f3d8fb22b740717f83f72da593786a9b40d7a7e739919d3bcd0d49c9f855442",
+   "rendered_price": "3029.99",
+   "rendered_lot": 50,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2026-12-30-wed-story",
+  "date": "2026-12-30",
+  "time": "16:30",
+  "slot": "wed-story",
+  "family": "service",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "gravure-identifier",
+  "reference": "gravure",
+  "category": "service",
+  "layout": "a-gravure-blanc",
+  "photo_url": "",
+  "photo_source": "typographic",
+  "price": "",
+  "lot_size": 0,
+  "title": "Gravure personnalisée de vos instruments",
+  "body": "Identifiez en un coup d'œil les instruments attribués à chaque collaborateur du cabinet.",
+  "url": "",
+  "payload": {
+   "whatsapp_link": null,
+   "image": "site/media/2026-12-30-wed-story.jpg",
+   "image_sha256": "73029a587b0a7ff0a6320effef5fea9cf03b1cfd199034b316b5d77db8f3d8ca",
+   "rendered_price": "",
+   "rendered_lot": 0,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "A"
   }
  }
 ]
