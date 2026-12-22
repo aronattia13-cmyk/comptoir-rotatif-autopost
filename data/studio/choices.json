@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:14:51+01:00",
+ "updated": "2026-12-22T15:52:40+01:00",
  "source": "Studio pub (base « choix »), synchronisé par la tâche planifiée de Claude",
  "choices": {
   "1": "dislike",
@@ -10,6 +10,15 @@
   "14": "like",
   "15": "like",
   "17": "like",
-  "18": "like"
+  "18": "like",
+  "45": "like",
+  "46": "like",
+  "47": "like",
+  "49": "like",
+  "50": "like",
+  "51": "like",
+  "52": "like",
+  "54": "like",
+  "58": "like"
  }
 }
