@@ -120,6 +120,8 @@ def check_item_errors(q: dict, catalog, pool=None, choices=None) -> list[str]:
     errs = []
     if choices.get(cid) != "like":
         errs.append(f"création Studio n°{cid:02d} n'est plus marquée ❤️ : publication interdite")
+    if not (ROOT / c.image).exists():
+        errs.append(f"création Studio n°{cid:02d} : image pas encore copiée")
     errs += [f"création Studio n°{cid:02d} : {e}" for e in price_errors(c, catalog)]
     if c.surface != q["surface"]:
         errs.append(f"création Studio n°{cid:02d} : format {c.surface} sur un créneau {q['surface']}")

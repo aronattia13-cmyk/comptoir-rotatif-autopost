@@ -41,6 +41,15 @@ def parse(lines) -> dict[str, str]:
     return dict(sorted(out.items(), key=lambda kv: int(kv[0])))
 
 
+def manquantes(choices: dict[str, str]) -> dict[str, list[str]]:
+    """{fichier pack du Studio: [numéros]} pour les ❤️ dont l'image n'est pas encore dans le dépôt."""
+    out: dict[str, list[str]] = {}
+    for c in json.loads(POOL.read_text())["creations"]:
+        if choices.get(str(c["id"])) == "like" and c.get("pack") and not (ROOT / c["image"]).exists():
+            out.setdefault(c["pack"], []).append(str(c["id"]))
+    return out
+
+
 def main(argv=None) -> int:
     argv = argv if argv is not None else sys.argv[1:]
     src = open(argv[0], encoding="utf-8") if argv else sys.stdin
@@ -49,6 +58,8 @@ def main(argv=None) -> int:
     except (ValueError, KeyError) as exc:
         print(f"entrée invalide : {exc}", file=sys.stderr)
         return 1
+    for pack, ids in sorted(manquantes(choices).items()):
+        print(f"IMAGE_A_COPIER {pack} : {', '.join(ids)}")
     old = json.loads(CHOICES.read_text()).get("choices", {}) if CHOICES.exists() else {}
     if old == choices:
         print("choix du Studio inchangés")

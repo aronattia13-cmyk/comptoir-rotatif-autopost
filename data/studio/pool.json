@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11",
- "note": "Créations du Studio pub. Seules celles marquées ❤️ dans choices.json sont éligibles.",
+ "updated": "2026-12-22",
+ "note": "Créations du Studio pub. Seules celles marquées ❤️ dans choices.json sont éligibles. À partir de la n° 45, l'image n'est copiée ici qu'après le ❤️ (scripts/studio_images.py) : une création non validée n'est jamais présente dans ce dépôt.",
  "creations": [
   {
    "id": 1,
@@ -954,6 +954,3754 @@
     "title": "Turbines raccord rapide KaVo — LED, triple spray",
     "headline": "Deux formats de lot pour équiper vos fauteuils."
    }
+  },
+  {
+   "id": 45,
+   "surface": "post",
+   "image": "data/studio/pool/45.jpg",
+   "direction": "Cinquante points",
+   "concept": "Une pastille par instrument : cinquante, exactement",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Grand lot, petit prix unitaire."
+   },
+   "sha256": "fb1ee168b28c6d3d73ca161e25941e5dd296684753d3a11194d2f140aba1978b",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 46,
+   "surface": "post",
+   "image": "data/studio/pool/46.jpg",
+   "direction": "Compteur d’économie",
+   "concept": "Un lot de 50 comparé à dix lots de 5, calcul affiché",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "bb8bc3be3385f0ba62905ec8287a0ff2d305ec8e2a70288318be1370e38a1a7d",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 47,
+   "surface": "post",
+   "image": "data/studio/pool/47.jpg",
+   "direction": "Disque de couleur",
+   "concept": "Un grand disque plein, l'instrument le traverse",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Gardez votre générateur."
+   },
+   "sha256": "c7a657c3976282e6feca58fb167f39ac34103f6b1f76bb5aab4e3e9bf260a379",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 48,
+   "surface": "post",
+   "image": "data/studio/pool/48.jpg",
+   "direction": "Billet",
+   "concept": "Un billet à détacher : destination, votre cabinet",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq d’un coup."
+   },
+   "sha256": "b8cb84b8420e5ec21ae4b6fb36d3e51b055ece4c0b3edbc993886db5a9a76868",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 49,
+   "surface": "post",
+   "image": "data/studio/pool/49.jpg",
+   "direction": "Ticket de caisse",
+   "concept": "Le calcul posé noir sur blanc, comme un ticket",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Grand cabinet, grand lot."
+   },
+   "sha256": "873c7cc52966ffa05ec3e800099968a5d54b39b4f31c982984ab44d8ba03e197",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 50,
+   "surface": "post",
+   "image": "data/studio/pool/50.jpg",
+   "direction": "Mosaïque",
+   "concept": "Une information par case : quantité, prix, photo, caractéristiques",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq prêts à servir."
+   },
+   "sha256": "374abe210e50d4f24d4e7995b24f7edc0eaf72e7d0d41ec0fa811ae9a95ba7c4",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 51,
+   "surface": "post",
+   "image": "data/studio/pool/51.jpg",
+   "direction": "Coup de tampon",
+   "concept": "La quantité tamponnée à l'encre sur l'image",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Voir grand, payer moins l’unité."
+   },
+   "sha256": "58569aeac08aa04a45a14ec6ffe8bfc04d08c20825c02bae6aee7ac2aaec0a25",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 52,
+   "surface": "post",
+   "image": "data/studio/pool/52.jpg",
+   "direction": "Photo rapprochée",
+   "concept": "Vraie photo de détail en plein cadre, offre en encart",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le lot qui dépanne."
+   },
+   "sha256": "b77fd3fd82cc2cc6111cc6af666185350b6e41baca010a99873769b0b3884cdf",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 53,
+   "surface": "post",
+   "image": "data/studio/pool/53.jpg",
+   "direction": "Affiche suisse",
+   "concept": "Grille stricte, texte vertical, très grand contraste",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Équipez chaque poste."
+   },
+   "sha256": "8b2e9dd629bddd63fe888ade37cb923bd27c87129bb12e209e2a254e01ba0c14",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 54,
+   "surface": "post",
+   "image": "data/studio/pool/54.jpg",
+   "direction": "Le carton",
+   "concept": "Un carton prêt à partir, étiqueté avec le contenu du lot",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Pensé pour les équipes."
+   },
+   "sha256": "d33c4a1b35e60088175546f9355dd5b511a055abdfde74d4e4289abb92885641",
+   "pack": "pack/01.json"
+  },
+  {
+   "id": 55,
+   "surface": "post",
+   "image": "data/studio/pool/55.jpg",
+   "direction": "Trois étages",
+   "concept": "Trois bandes pleine largeur : quantité, instrument, prix",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "0e926e327c7c5c645c1933fd8deb731b8b9ac6b3a44cbc49c621eb9c9d030eaf",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 56,
+   "surface": "post",
+   "image": "data/studio/pool/56.jpg",
+   "direction": "Conversation",
+   "concept": "Un échange de messages au cabinet, la réponse est le lot",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "1d5e537848e54d8ce0cac6f83b34bb7bbf54df24494b42145b0b870fadf244a3",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 57,
+   "surface": "post",
+   "image": "data/studio/pool/57.jpg",
+   "direction": "Perspective",
+   "concept": "Le lot entier posé au sol, vu en perspective",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le rouge vous va bien."
+   },
+   "sha256": "1eb56fd82e8541edaa608f805022c990e09cebef4f69dd1cb844b3289a1a81e1",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 58,
+   "surface": "post",
+   "image": "data/studio/pool/58.jpg",
+   "direction": "Fenêtre produit",
+   "concept": "Gros plan cadré, bords francs, offre en colonne",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Ne comptez plus sur un seul."
+   },
+   "sha256": "5a7b51bc1f5194318fbf2d278655b933faa584ebf030d54880adc6d0e5eeb719",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 59,
+   "surface": "post",
+   "image": "data/studio/pool/59.jpg",
+   "direction": "Bandeau diagonal",
+   "concept": "Une bande prix traverse l'image en biais, produit en mouvement",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un lot, cinq fauteuils."
+   },
+   "sha256": "e63108536a8ecd58edc27ec7be996f20a74d7ebfb214e52f68e22afdcda6e178",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 60,
+   "surface": "post",
+   "image": "data/studio/pool/60.jpg",
+   "direction": "Reflet",
+   "concept": "Posé sur une surface brillante, avec son reflet",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le 1:1 de tous les jours."
+   },
+   "sha256": "59b5c9b2574d65b81876609439f0e622a4b5232d0fd87296ac32441a7503a90d",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 61,
+   "surface": "post",
+   "image": "data/studio/pool/61.jpg",
+   "direction": "Trame typographique",
+   "concept": "Le nom du produit répété en fond, l'instrument au premier plan",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "d3ea9ac141ab8392302661aad0f5bebd701485512575ef5f1aa314e603d28cf3",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 62,
+   "surface": "post",
+   "image": "data/studio/pool/62.jpg",
+   "direction": "Couronne",
+   "concept": "Les instruments en cercle autour de la quantité",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "L’essentiel, par cinq."
+   },
+   "sha256": "a44ff53993fe5c6740cb059a58a5adf5c9683bf5f53a18059e35cf4f3a49ba4a",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 63,
+   "surface": "post",
+   "image": "data/studio/pool/63.jpg",
+   "direction": "Verre dépoli",
+   "concept": "Formes douces en fond, carte translucide pour l'offre",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le 1:1, au pluriel."
+   },
+   "sha256": "a51b21ae31509ca0c586daf61239be5d25a68bb426932f981cd17cd8f7207dfe",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 64,
+   "surface": "post",
+   "image": "data/studio/pool/64.jpg",
+   "direction": "Inventaire réel",
+   "concept": "Tous les instruments du lot, photographiés et alignés : la quantité se voit",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le détartreur, au pluriel."
+   },
+   "sha256": "813177893072e1b4f23e5619bbd1d2200e2449776930d586a5c9c78dd557b77a",
+   "pack": "pack/02.json"
+  },
+  {
+   "id": 65,
+   "surface": "post",
+   "image": "data/studio/pool/65.jpg",
+   "direction": "Liste cochée",
+   "concept": "Les points qui comptent, cochés un par un",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Cinquante, et l’unité s’allège."
+   },
+   "sha256": "30a98be567b64dd6831444abc2d7a9859874438e2bab44db205f695ed722f5e9",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 66,
+   "surface": "post",
+   "image": "data/studio/pool/66.jpg",
+   "direction": "Tiroir du cabinet",
+   "concept": "Vue de dessus d'un tiroir : cinq emplacements, cinq instruments",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Sans LED, sans superflu."
+   },
+   "sha256": "3007e3b122e74b89adf9f014c76a179495c4a097937e9f64a1aa1c700aea912d",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 67,
+   "surface": "post",
+   "image": "data/studio/pool/67.jpg",
+   "direction": "Deux aplats",
+   "concept": "Moitié couleur pour l'offre, moitié claire pour l'instrument",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Votre cabinet, bien équipé."
+   },
+   "sha256": "052083a3d0db7d7bad3f40906ebe3fd9cd2fa95e9883ac064355cbc829dafa84",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 68,
+   "surface": "post",
+   "image": "data/studio/pool/68.jpg",
+   "direction": "Planche de timbres",
+   "concept": "Une planche à détacher, un instrument par vignette",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Faites le plein."
+   },
+   "sha256": "df7063c24e74f60a5516b045f57583571dfbf7bee514e2e3aeacc31776ac7cc2",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 69,
+   "surface": "post",
+   "image": "data/studio/pool/69.jpg",
+   "direction": "Rayon et étiquette",
+   "concept": "Les instruments en rayon, l'étiquette de prix sur la tablette",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq, et la semaine roule."
+   },
+   "sha256": "5ae80254e40310616d3462ff74f530e575a3d896213acf6dc18f62b3fe936deb",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 70,
+   "surface": "post",
+   "image": "data/studio/pool/70.jpg",
+   "direction": "Opération",
+   "concept": "La division posée en grand : prix du lot, quantité, prix par instrument",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Un seul lot, toute l’équipe."
+   },
+   "sha256": "e6087833996df0e68622647da82d8eac7a2970339a3efe15fdccdfd1793c51e8",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 71,
+   "surface": "post",
+   "image": "data/studio/pool/71.jpg",
+   "direction": "Rayures",
+   "concept": "Rayures larges aux couleurs de la boutique, pastille d'offre",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Détartrer avec la lumière."
+   },
+   "sha256": "82b4bdf5315fa5e1eb7a9f3ea51cd1d2c0a3a2f7e4947640d9923322fbee5c1d",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 72,
+   "surface": "post",
+   "image": "data/studio/pool/72.jpg",
+   "direction": "Annonce de presse",
+   "concept": "Noir sur blanc, filets et serif : une annonce de journal professionnel",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "L’essentiel du détartrage."
+   },
+   "sha256": "f59e1f1c9d1c68e934ea819ba63af889232816521954a1f96d064b780cbcaabe",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 73,
+   "surface": "post",
+   "image": "data/studio/pool/73.jpg",
+   "direction": "Quatre prêtes, une en révision",
+   "concept": "Un instrument s'absente, les quatre autres travaillent",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "d767450314606029a049a80e189610917e2db2aa9e9c7e1121c5aeb7e3b7686b",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 74,
+   "surface": "post",
+   "image": "data/studio/pool/74.jpg",
+   "direction": "Chiffre géant",
+   "concept": "Le nombre d'instruments remplit l'affiche, le produit passe devant",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "0dc277addfcf5b03c66507a6ba4d181a510ddef228276523e8815ac7f1fe2a09",
+   "pack": "pack/03.json"
+  },
+  {
+   "id": 75,
+   "surface": "post",
+   "image": "data/studio/pool/75.jpg",
+   "direction": "Éventail",
+   "concept": "Les cinq instruments du lot déployés en éventail",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Renouvelez d’un seul geste."
+   },
+   "sha256": "f90355a9ebbd219a303e35fb1709bae2fceab6d4f21f8d939b19880755c0d63a",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 76,
+   "surface": "post",
+   "image": "data/studio/pool/76.jpg",
+   "direction": "Vagues de papier",
+   "concept": "Couches de papier découpé, l'instrument émerge",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le stock, c’est réglé."
+   },
+   "sha256": "c3df21900898991370308b72c6da4a88f022bb86c209ee351e118a314dd7d95b",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 77,
+   "surface": "post",
+   "image": "data/studio/pool/77.jpg",
+   "direction": "Nuancier",
+   "concept": "Une carte de nuancier : la couleur, l'instrument, la référence",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un stock qui tient la route."
+   },
+   "sha256": "64db436d27cd64d2919c6643e16e019e8fcade45faee342d8475d6ca6afdfc21",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 78,
+   "surface": "post",
+   "image": "data/studio/pool/78.jpg",
+   "direction": "Étiquette suspendue",
+   "concept": "Une étiquette de prix géante accrochée à l'instrument",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Votre Satelec a du renfort."
+   },
+   "sha256": "fd423375117c93ee15b23177ad04f3f43ce059ca0efb0d51765472db462f8c80",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 79,
+   "surface": "post",
+   "image": "data/studio/pool/79.jpg",
+   "direction": "Une semaine",
+   "concept": "Cinq jours, cinq instruments : l'argument de la rotation",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Votre réserve est prête."
+   },
+   "sha256": "4024dfc7f7539916c5294b6df1bf2d5afe4e8645dc1155e8f0b820eac7778f2f",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 80,
+   "surface": "post",
+   "image": "data/studio/pool/80.jpg",
+   "direction": "Bon de commande",
+   "concept": "Un bon de commande déjà rempli, prêt à signer",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "De quoi tourner sereinement."
+   },
+   "sha256": "e9b67b641610c7ceb89dadbd9dc5bd18e3549829f79cbe8bf3d016fb596cc9e4",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 81,
+   "surface": "post",
+   "image": "data/studio/pool/81.jpg",
+   "direction": "Accroche plein cadre",
+   "concept": "Une phrase, un instrument couché, l'offre en pied",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq d’avance."
+   },
+   "sha256": "0112178840241877c2cf8843ca4ecd5071f7ac4828eb12e6548887a79a171827",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 82,
+   "surface": "post",
+   "image": "data/studio/pool/82.jpg",
+   "direction": "Tableau à volets",
+   "concept": "La quantité s'affiche comme sur un tableau de gare",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le calcul est vite fait."
+   },
+   "sha256": "4246bfa38353446bc37a38f59d81c77cdb1f44427df61df93c8a4e97069e7aef",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 83,
+   "surface": "post",
+   "image": "data/studio/pool/83.jpg",
+   "direction": "Socle lumineux",
+   "concept": "Présentation produit premium sur socle, fond clair",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Une commande pour tout le centre."
+   },
+   "sha256": "c64b1162604df14f9c06a5c628b185d9e1fedc9615694b9eb4156ef850213bd8",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 84,
+   "surface": "post",
+   "image": "data/studio/pool/84.jpg",
+   "direction": "Cartes superposées",
+   "concept": "Trois cartes en cascade : quantité, prix du lot, équivalent à l'unité",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "La bague rouge, en série."
+   },
+   "sha256": "c36b3d0ce94980352b962bf1c93d10a5532e716b66fd84291926151eac7ec82d",
+   "pack": "pack/04.json"
+  },
+  {
+   "id": 85,
+   "surface": "post",
+   "image": "data/studio/pool/85.jpg",
+   "direction": "Fiche annotée",
+   "concept": "Les caractéristiques Shopify pointées sur la photo",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un de plus ? Cinq de plus."
+   },
+   "sha256": "40184b56f09f3d85d5fcd1ad8090a97fbd3e01c6476d666c5f741dc1cb7fdaf4",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 86,
+   "surface": "post",
+   "image": "data/studio/pool/86.jpg",
+   "direction": "Sous le scialytique",
+   "concept": "Lumière opératoire sur un plateau, instruments posés",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "LED et triple spray, en série."
+   },
+   "sha256": "cbba85db330d02f5a2a6a4c39651c2743c948ba54f9c71610b53db695845aeae",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 87,
+   "surface": "post",
+   "image": "data/studio/pool/87.jpg",
+   "direction": "Comparateur 5 / 50",
+   "concept": "Deux barres vraies : le prix par instrument baisse quand le lot grandit",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "EMS ? C’est compatible."
+   },
+   "sha256": "8e1edcad5fffbc32ad9a9312d16c9024cb503b78d62f013dc0b48ca190edcb65",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 88,
+   "surface": "post",
+   "image": "data/studio/pool/88.jpg",
+   "direction": "Salle de stérilisation",
+   "concept": "Mur carrelé, étagère nette, instruments prêts",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Toujours un temps d’avance."
+   },
+   "sha256": "89f57d5f3f4110681899cddebc9b2a7619902a080958f9e637f12d34daddc01c",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 89,
+   "surface": "post",
+   "image": "data/studio/pool/89.jpg",
+   "direction": "Face-à-face",
+   "concept": "Deux instruments croisés, la quantité au centre",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Passez au rouge."
+   },
+   "sha256": "4d4ad87f06b78049dfc526263b412e3b272492513bb1967c16cfe0d61863b0ba",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 90,
+   "surface": "post",
+   "image": "data/studio/pool/90.jpg",
+   "direction": "Question directe",
+   "concept": "La question que se pose un acheteur, la réponse en grand",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "107404b786bec5d6dd33efcc682ddd7c4342fc898b186e73adc29da1b19ce6ef",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 91,
+   "surface": "post",
+   "image": "data/studio/pool/91.jpg",
+   "direction": "Note au mur",
+   "concept": "Un mémo collé au-dessus du plan de travail",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Toujours un prêt dans le tiroir."
+   },
+   "sha256": "9f2ba0d6ed8657d09ad05fe98a7cb6c26a8a041be4c0a46122d59c6069cbbb2c",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 92,
+   "surface": "post",
+   "image": "data/studio/pool/92.jpg",
+   "direction": "Prix en vedette",
+   "concept": "Le prix du lot en très grand, l'instrument posé dessus",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Passez au format centre."
+   },
+   "sha256": "8d13b4efcb2f4ce8ce23668669352b241045c432ecfa793fbeb77fc2d05e0422",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 93,
+   "surface": "post",
+   "image": "data/studio/pool/93.jpg",
+   "direction": "Lumière du matin",
+   "concept": "La lumière d'une fenêtre à travers les stores, ombre portée réelle",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un lot pour souffler."
+   },
+   "sha256": "70e7f9ce22e4c63207a79f3e60018647b7fc9fd74ca27c45dbe1284b32187db3",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 94,
+   "surface": "post",
+   "image": "data/studio/pool/94.jpg",
+   "direction": "Plan du cabinet",
+   "concept": "Le lot réparti fauteuil par fauteuil",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le bleu qui travaille."
+   },
+   "sha256": "2b5082eb9c3ca29fec9e50c55fbff5a90312ae0cbe7150610ca6a33266d45640",
+   "pack": "pack/05.json"
+  },
+  {
+   "id": 95,
+   "surface": "post",
+   "image": "data/studio/pool/95.jpg",
+   "direction": "Ligne de fuite",
+   "concept": "Une file d'instruments qui s'éloigne : l'effet de série",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le lot des cabinets de groupe."
+   },
+   "sha256": "a3ad9a650542cddd4cb950fcc4a8279550aaf73f04d6e95f6d78550b8c07a7f9",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 96,
+   "surface": "post",
+   "image": "data/studio/pool/96.jpg",
+   "direction": "Porte-instruments",
+   "concept": "Rangés sur l'unit, à portée de main",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Pas un. Cinq."
+   },
+   "sha256": "959591863c29601928fc7dc0e9659e89037dfc3add82abc05b95344305696691",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 97,
+   "surface": "post",
+   "image": "data/studio/pool/97.jpg",
+   "direction": "Couverture de magazine",
+   "concept": "Mise en page de couverture, l'instrument en vedette",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Comptez par cinquante."
+   },
+   "sha256": "cd1113b618c9cb6c529bc70f475598af0ca22ed3fefc3df0338294e96d43fca7",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 98,
+   "surface": "post",
+   "image": "data/studio/pool/98.jpg",
+   "direction": "Papier millimétré",
+   "concept": "Le trait du dessin technique, clair et précis",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le 1:5, au pluriel."
+   },
+   "sha256": "2066d24654d05c70cea4291485431acacaa83898a3523d36fafa7df4e9cb3778",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 99,
+   "surface": "post",
+   "image": "data/studio/pool/99.jpg",
+   "direction": "Cinquante points",
+   "concept": "Une pastille par instrument : cinquante, exactement",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Équipez tout le centre."
+   },
+   "sha256": "8d08a0993871a97d718977b213654f9c19059573bf4a075dc8d55877337d7171",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 100,
+   "surface": "post",
+   "image": "data/studio/pool/100.jpg",
+   "direction": "Compteur d’économie",
+   "concept": "Un lot de 50 comparé à dix lots de 5, calcul affiché",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "54ed5d94b1bd4c2851bda0f20ebedbacdac172ca90826fbdae7989e88ec17789",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 101,
+   "surface": "post",
+   "image": "data/studio/pool/101.jpg",
+   "direction": "Disque de couleur",
+   "concept": "Un grand disque plein, l'instrument le traverse",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Clic, c’est raccordé."
+   },
+   "sha256": "32785ecd35a74697e57641a5d2f5cd8efbedad3699dd04789e59403e821744bd",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 102,
+   "surface": "post",
+   "image": "data/studio/pool/102.jpg",
+   "direction": "Billet",
+   "concept": "Un billet à détacher : destination, votre cabinet",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "La bague bleue, en nombre."
+   },
+   "sha256": "64b4b1b85f9fa0e9700f101364b7797c8a63bb7a5ed6d3bc5ce62213aaf8b31b",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 103,
+   "surface": "post",
+   "image": "data/studio/pool/103.jpg",
+   "direction": "Ticket de caisse",
+   "concept": "Le calcul posé noir sur blanc, comme un ticket",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un par fauteuil."
+   },
+   "sha256": "3420d058449b7a702c00daaa183f867402c426452e34b0928ca2ceb8254a2d1f",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 104,
+   "surface": "post",
+   "image": "data/studio/pool/104.jpg",
+   "direction": "Mosaïque",
+   "concept": "Une information par case : quantité, prix, photo, caractéristiques",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "40 000 tours, en série."
+   },
+   "sha256": "53cd82966b196d5f5037ad3ed1946bb5af4bfd767c6ca2708a419a68d5024272",
+   "pack": "pack/06.json"
+  },
+  {
+   "id": 105,
+   "surface": "post",
+   "image": "data/studio/pool/105.jpg",
+   "direction": "Coup de tampon",
+   "concept": "La quantité tamponnée à l'encre sur l'image",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "LED intégrée, lot complet."
+   },
+   "sha256": "7da5d8f495e610b7cac878c31b4a0730d23410bc5ae596282213ca80425287c0",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 106,
+   "surface": "post",
+   "image": "data/studio/pool/106.jpg",
+   "direction": "Photo rapprochée",
+   "concept": "Vraie photo de détail en plein cadre, offre en encart",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Dix fauteuils, cinq chacun."
+   },
+   "sha256": "d94c5f3e84703d3db57737c5b768f5ebf998fc166ef83e92aac1b6dcda83df32",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 107,
+   "surface": "post",
+   "image": "data/studio/pool/107.jpg",
+   "direction": "Affiche suisse",
+   "concept": "Grille stricte, texte vertical, très grand contraste",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Bague rouge, bonne affaire."
+   },
+   "sha256": "a742cbe01b06c949ecd04a0348d3dc17698bb8c0427e1ef14a9bf805d7e6b1b6",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 108,
+   "surface": "post",
+   "image": "data/studio/pool/108.jpg",
+   "direction": "Le carton",
+   "concept": "Un carton prêt à partir, étiqueté avec le contenu du lot",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le détartreur simple et net."
+   },
+   "sha256": "9af1a4cc32c2cfece5b20344b13639cab5f4047aaabed1fc5880354763939594",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 109,
+   "surface": "post",
+   "image": "data/studio/pool/109.jpg",
+   "direction": "Trois étages",
+   "concept": "Trois bandes pleine largeur : quantité, instrument, prix",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "5abfd65719b73343d57f496154f96fe2fafd62aafe55a53110ab3acc8d900088",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 110,
+   "surface": "post",
+   "image": "data/studio/pool/110.jpg",
+   "direction": "Conversation",
+   "concept": "Un échange de messages au cabinet, la réponse est le lot",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "32799c741ea1f31d30447497577351a20c29e569c236227c0fc83d245157d716",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 111,
+   "surface": "post",
+   "image": "data/studio/pool/111.jpg",
+   "direction": "Perspective",
+   "concept": "Le lot entier posé au sol, vu en perspective",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Avec LED, et en nombre."
+   },
+   "sha256": "968ada0655c83c063f4e4c2a8cbfd761364d4ace35386fdb049273d98cff4fe6",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 112,
+   "surface": "post",
+   "image": "data/studio/pool/112.jpg",
+   "direction": "Fenêtre produit",
+   "concept": "Gros plan cadré, bords francs, offre en colonne",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Cinquante d’un coup."
+   },
+   "sha256": "98452797faf9804b005523ee67a90d04750904d34b3837e701be4b07d287efbb",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 113,
+   "surface": "post",
+   "image": "data/studio/pool/113.jpg",
+   "direction": "Bandeau diagonal",
+   "concept": "Une bande prix traverse l'image en biais, produit en mouvement",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "La rotation sans stress."
+   },
+   "sha256": "07641f9406486c3eac365564e3e0ab3d1521f8007a6fcaeec084b0f6624f2220",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 114,
+   "surface": "post",
+   "image": "data/studio/pool/114.jpg",
+   "direction": "Reflet",
+   "concept": "Posé sur une surface brillante, avec son reflet",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "La lumière au bout du geste."
+   },
+   "sha256": "a5086f425373e08204aca42fa0b3993ff90eb80c928f43ba3aea063c5e582b37",
+   "pack": "pack/07.json"
+  },
+  {
+   "id": 115,
+   "surface": "post",
+   "image": "data/studio/pool/115.jpg",
+   "direction": "Trame typographique",
+   "concept": "Le nom du produit répété en fond, l'instrument au premier plan",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "1c3e462a64b4ce9dee5e65a464dea3c8d40c07362b9742fc2e420bec56a71e9d",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 116,
+   "surface": "post",
+   "image": "data/studio/pool/116.jpg",
+   "direction": "Couronne",
+   "concept": "Les instruments en cercle autour de la quantité",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Votre Woodpecker a du renfort."
+   },
+   "sha256": "74958f657a0810aabe0c1b3e481f03f9a075325550d6342251a9b16404c9feb6",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 117,
+   "surface": "post",
+   "image": "data/studio/pool/117.jpg",
+   "direction": "Verre dépoli",
+   "concept": "Formes douces en fond, carte translucide pour l'offre",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le lot qui suit votre planning."
+   },
+   "sha256": "a298d0ccbc9a91bd8e7019c43533c654f238d8b9fa3a3951c7172cdfde76f07e",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 118,
+   "surface": "post",
+   "image": "data/studio/pool/118.jpg",
+   "direction": "Inventaire réel",
+   "concept": "Tous les instruments du lot, photographiés et alignés : la quantité se voit",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Moins d’attente, plus de réserve."
+   },
+   "sha256": "b1ef154abeb8c9a66c35b8f27cf9eb3b1ad976369403d1e57b5364a62ac5426d",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 119,
+   "surface": "post",
+   "image": "data/studio/pool/119.jpg",
+   "direction": "Liste cochée",
+   "concept": "Les points qui comptent, cochés un par un",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Achetez groupé, payez moins l’unité."
+   },
+   "sha256": "ad6f924a27b341e1e7662fc70ccc798160032385a35a5eaa409d331c4bcb8b53",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 120,
+   "surface": "post",
+   "image": "data/studio/pool/120.jpg",
+   "direction": "Tiroir du cabinet",
+   "concept": "Vue de dessus d'un tiroir : cinq emplacements, cinq instruments",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Ne comptez plus sur une seule."
+   },
+   "sha256": "c0e5da9bd7be3348d4aeeb7bff853c50bdcff447c4a1febab28ad702cf4eeebf",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 121,
+   "surface": "post",
+   "image": "data/studio/pool/121.jpg",
+   "direction": "Deux aplats",
+   "concept": "Moitié couleur pour l'offre, moitié claire pour l'instrument",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le bon nombre pour chaque jour."
+   },
+   "sha256": "424f1d3bb0e94f13d88eb2d1e990cca8cca0986b424d5a165fb1cff21f82f25c",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 122,
+   "surface": "post",
+   "image": "data/studio/pool/122.jpg",
+   "direction": "Planche de timbres",
+   "concept": "Une planche à détacher, un instrument par vignette",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Triple spray, et en nombre."
+   },
+   "sha256": "2a1604c3ffe135985830dedac3824c062921fd29e9dfbabc76f0d69938202baf",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 123,
+   "surface": "post",
+   "image": "data/studio/pool/123.jpg",
+   "direction": "Rayon et étiquette",
+   "concept": "Les instruments en rayon, l'étiquette de prix sur la tablette",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le réassort en grand."
+   },
+   "sha256": "c4bf54ed097e7f92a763039858e44d1837bc9aff2cf0e7182c9fc6d092c410e2",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 124,
+   "surface": "post",
+   "image": "data/studio/pool/124.jpg",
+   "direction": "Opération",
+   "concept": "La division posée en grand : prix du lot, quantité, prix par instrument",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "DTE ? C’est compatible."
+   },
+   "sha256": "1f5d5d07e49f43c046af2770d00dd211e338a75941aabb423bdd72a966a9f671",
+   "pack": "pack/08.json"
+  },
+  {
+   "id": 125,
+   "surface": "post",
+   "image": "data/studio/pool/125.jpg",
+   "direction": "Rayures",
+   "concept": "Rayures larges aux couleurs de la boutique, pastille d'offre",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Voyez plus grand."
+   },
+   "sha256": "b44e2c6dc55e8e7db977378b40de883d489517a30eab7dcdab412f2386205c22",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 126,
+   "surface": "post",
+   "image": "data/studio/pool/126.jpg",
+   "direction": "Annonce de presse",
+   "concept": "Noir sur blanc, filets et serif : une annonce de journal professionnel",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Bague bleue, esprit tranquille."
+   },
+   "sha256": "5de2f104390697144bcf1c961c1ffb42801ab0eb6f0b9a371da7453b1288d9a7",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 127,
+   "surface": "post",
+   "image": "data/studio/pool/127.jpg",
+   "direction": "Quatre prêtes, une en révision",
+   "concept": "Un instrument s'absente, les quatre autres travaillent",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "b69a5e0bd7a9d10c4fb0324e2f539ea4dbc4822145a2ec23e20b9bca39e5672b",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 128,
+   "surface": "post",
+   "image": "data/studio/pool/128.jpg",
+   "direction": "Chiffre géant",
+   "concept": "Le nombre d'instruments remplit l'affiche, le produit passe devant",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "0e792cd36417cf079644dfb4032212bb50e1e460a93ced5e669675af70a201b7",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 129,
+   "surface": "post",
+   "image": "data/studio/pool/129.jpg",
+   "direction": "Éventail",
+   "concept": "Les cinq instruments du lot déployés en éventail",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un de plus ? Cinq de plus."
+   },
+   "sha256": "585490a273ff211a623e7a887d475d12ea1ae976c3b2c69d9addd7571da83d4e",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 130,
+   "surface": "post",
+   "image": "data/studio/pool/130.jpg",
+   "direction": "Vagues de papier",
+   "concept": "Couches de papier découpé, l'instrument émerge",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "La petite série, au prix du lot."
+   },
+   "sha256": "352f4d989ac809cbb82f2ea8df105c86b335408eb9e7b342f28aef9d0306d04d",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 131,
+   "surface": "post",
+   "image": "data/studio/pool/131.jpg",
+   "direction": "Nuancier",
+   "concept": "Une carte de nuancier : la couleur, l'instrument, la référence",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Pour les cabinets qui tournent."
+   },
+   "sha256": "40220c9f96877f00f17cc961353eb7bb67997d270e2ba52b20382c9d0517b32d",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 132,
+   "surface": "post",
+   "image": "data/studio/pool/132.jpg",
+   "direction": "Étiquette suspendue",
+   "concept": "Une étiquette de prix géante accrochée à l'instrument",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Gardez votre appareil EMS."
+   },
+   "sha256": "7285dfd4c10af239cd03359686e3c5e9fe351025cfaa604323a92d3669b7d485",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 133,
+   "surface": "post",
+   "image": "data/studio/pool/133.jpg",
+   "direction": "Une semaine",
+   "concept": "Cinq jours, cinq instruments : l'argument de la rotation",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq prêtes à servir."
+   },
+   "sha256": "f08642332c2aa3fed4cffb752a810eee097f84ae9c46b343a4aceaba6117f4ab",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 134,
+   "surface": "post",
+   "image": "data/studio/pool/134.jpg",
+   "direction": "Bon de commande",
+   "concept": "Un bon de commande déjà rempli, prêt à signer",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Cinquante, et l’unité s’allège."
+   },
+   "sha256": "487ab32ca21428486167532e491c7b2ea56998b0ab3a56382962c9286e6117f1",
+   "pack": "pack/09.json"
+  },
+  {
+   "id": 135,
+   "surface": "post",
+   "image": "data/studio/pool/135.jpg",
+   "direction": "Accroche plein cadre",
+   "concept": "Une phrase, un instrument couché, l'offre en pied",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Gardez votre générateur EMS."
+   },
+   "sha256": "b11c675a675147f8e936fc82e5a4e204d2467105129bf18f5df30848630d5d42",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 136,
+   "surface": "post",
+   "image": "data/studio/pool/136.jpg",
+   "direction": "Tableau à volets",
+   "concept": "La quantité s'affiche comme sur un tableau de gare",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le détartrage, sans superflu."
+   },
+   "sha256": "4af866e4ac63fd5ae754da596ddfd16323e284950d3bc462625672eccc7877a6",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 137,
+   "surface": "post",
+   "image": "data/studio/pool/137.jpg",
+   "direction": "Socle lumineux",
+   "concept": "Présentation produit premium sur socle, fond clair",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "La LED, au point de traitement."
+   },
+   "sha256": "554f127e9468b7cf2efdc26fe2d4bb234b1c3e3512a1a409899d2ffacdceed62",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 138,
+   "surface": "post",
+   "image": "data/studio/pool/138.jpg",
+   "direction": "Cartes superposées",
+   "concept": "Trois cartes en cascade : quantité, prix du lot, équivalent à l'unité",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Votre réserve est prête."
+   },
+   "sha256": "15cc94207b7ca08880ed139066c3283d41e71253ef2d46643908e955fd6f5a63",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 139,
+   "surface": "post",
+   "image": "data/studio/pool/139.jpg",
+   "direction": "Fiche annotée",
+   "concept": "Les caractéristiques Shopify pointées sur la photo",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un lot, cinq fauteuils."
+   },
+   "sha256": "e9415fe43d2a783a6fde33275ed6b8919c9af0d11e7cf62b96f33cc6d0157fe4",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 140,
+   "surface": "post",
+   "image": "data/studio/pool/140.jpg",
+   "direction": "Sous le scialytique",
+   "concept": "Lumière opératoire sur un plateau, instruments posés",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq prêts à servir."
+   },
+   "sha256": "5e4f2d54376eff7909d3d539a6f3ea8a5c4b8d3694b230ac6f2bae9f64163cd9",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 141,
+   "surface": "post",
+   "image": "data/studio/pool/141.jpg",
+   "direction": "Comparateur 5 / 50",
+   "concept": "Deux barres vraies : le prix par instrument baisse quand le lot grandit",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Éviction, polissage, retouches."
+   },
+   "sha256": "345108763bfdf7e9506a082e501ed32f468538ec8018a80ab192dae13c2cda86",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 142,
+   "surface": "post",
+   "image": "data/studio/pool/142.jpg",
+   "direction": "Salle de stérilisation",
+   "concept": "Mur carrelé, étagère nette, instruments prêts",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Voyez plus grand."
+   },
+   "sha256": "14c30df8e6364ab546addb87ce8bfc51916d54b08f98ef84086f19d55fdea72a",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 143,
+   "surface": "post",
+   "image": "data/studio/pool/143.jpg",
+   "direction": "Face-à-face",
+   "concept": "Deux instruments croisés, la quantité au centre",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Raccord rapide, lot malin."
+   },
+   "sha256": "1a4d89d938aa3668d2704c5644c17eb5bcfd1df9b9d508fd8ec694596713f8e7",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 144,
+   "surface": "post",
+   "image": "data/studio/pool/144.jpg",
+   "direction": "Question directe",
+   "concept": "La question que se pose un acheteur, la réponse en grand",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "ea05683417ff7b719a428292f961ebe301d5ca4dac02885c52096c365d62db70",
+   "pack": "pack/10.json"
+  },
+  {
+   "id": 145,
+   "surface": "story",
+   "image": "data/studio/pool/145.jpg",
+   "direction": "Bon de commande",
+   "concept": "Un bon de commande déjà rempli, prêt à signer",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "EMS Woodpecker : compatible."
+   },
+   "sha256": "88f114ec7ced0c5968e6c8c0a0877e78bfd1eba7dcf85289079a823bf33f3f33",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 146,
+   "surface": "story",
+   "image": "data/studio/pool/146.jpg",
+   "direction": "Deux aplats",
+   "concept": "Moitié couleur pour l'offre, moitié claire pour l'instrument",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Renouvelez d’un seul geste."
+   },
+   "sha256": "5c88ad56589a88c08cc72333a3b151086642962f99fcf438746bc24aed84f3ea",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 147,
+   "surface": "story",
+   "image": "data/studio/pool/147.jpg",
+   "direction": "Liste cochée",
+   "concept": "Les points qui comptent, cochés un par un",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Plus grand le lot, plus bas l’unité."
+   },
+   "sha256": "e89f3ea4d69407e4824f6e34b1e8c968dfa7a64c092ee57dc8fc6c86ad5c18f7",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 148,
+   "surface": "story",
+   "image": "data/studio/pool/148.jpg",
+   "direction": "Planche de timbres",
+   "concept": "Une planche à détacher, un instrument par vignette",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Équipez chaque poste."
+   },
+   "sha256": "a12073d4d19976231ae09daa1abfb59424cd4ed4ee26fb50c4407cb7b4235c5b",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 149,
+   "surface": "story",
+   "image": "data/studio/pool/149.jpg",
+   "direction": "Prix en vedette",
+   "concept": "Le prix du lot en très grand, l'instrument posé dessus",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Pas un. Cinq."
+   },
+   "sha256": "14a646585992aecf865c85cb456e09dd428ab16a22240290bc4802d59d0485fe",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 150,
+   "surface": "story",
+   "image": "data/studio/pool/150.jpg",
+   "direction": "Rayon et étiquette",
+   "concept": "Les instruments en rayon, l'étiquette de prix sur la tablette",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Une de plus ? Cinq de plus."
+   },
+   "sha256": "3e28a080bba7720d00c0e188ed9df3c5b44468ca76a5bec4e63610daae2d25de",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 151,
+   "surface": "story",
+   "image": "data/studio/pool/151.jpg",
+   "direction": "Quatre prêtes, une en révision",
+   "concept": "Un instrument s'absente, les quatre autres travaillent",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "3e67d8f97f974f2f7b9e38ef688ea91f9dce8472f096bc74cac9025a16feb9c7",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 152,
+   "surface": "story",
+   "image": "data/studio/pool/152.jpg",
+   "direction": "Question directe",
+   "concept": "La question que se pose un acheteur, la réponse en grand",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "85b27b24dac815a218e389d5ec739faa4ccf1dd6df87b510939865814c4548a7",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 153,
+   "surface": "story",
+   "image": "data/studio/pool/153.jpg",
+   "direction": "Lumière du matin",
+   "concept": "La lumière d'une fenêtre à travers les stores, ombre portée réelle",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Satelec DTE : compatible."
+   },
+   "sha256": "e11ef36eee4c395ea4dea6e446cad2cafa186a31805ccd165725750864835e33",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 154,
+   "surface": "story",
+   "image": "data/studio/pool/154.jpg",
+   "direction": "Tableau à volets",
+   "concept": "La quantité s'affiche comme sur un tableau de gare",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le réassort en grand."
+   },
+   "sha256": "1e109fedb38daf9c58df7361a11a9f69852f57aed27df32f3da41991cdfe3be7",
+   "pack": "pack/11.json"
+  },
+  {
+   "id": 155,
+   "surface": "story",
+   "image": "data/studio/pool/155.jpg",
+   "direction": "Couronne",
+   "concept": "Les instruments en cercle autour de la quantité",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "La turbine, au pluriel."
+   },
+   "sha256": "43eafb0f16bc8aba907a47875249ba5241dcece8950bc3de96b2e4c84d857118",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 156,
+   "surface": "story",
+   "image": "data/studio/pool/156.jpg",
+   "direction": "Trois étages",
+   "concept": "Trois bandes pleine largeur : quantité, instrument, prix",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "1d00b7304e73f2a46460859cec68f466a6327a1b78cdc2f27cfec95e7e274d90",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 157,
+   "surface": "story",
+   "image": "data/studio/pool/157.jpg",
+   "direction": "Reflet",
+   "concept": "Posé sur une surface brillante, avec son reflet",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le détartreur, au pluriel."
+   },
+   "sha256": "fa0eb1bc5de43e376c8fe6af1e3d32821f0504aff9c9a43a383aab43843086c1",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 158,
+   "surface": "story",
+   "image": "data/studio/pool/158.jpg",
+   "direction": "Note au mur",
+   "concept": "Un mémo collé au-dessus du plan de travail",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Une seule commande, cinquante fois prêt."
+   },
+   "sha256": "b12925a55f80c46575225c0a920c34f09f752705cebe32ff44084f04f61a549b",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 159,
+   "surface": "story",
+   "image": "data/studio/pool/159.jpg",
+   "direction": "Plan du cabinet",
+   "concept": "Le lot réparti fauteuil par fauteuil",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le calcul est vite fait."
+   },
+   "sha256": "636337450f01cac0f7f0a78255eb269c61c95eb27336a83f4a97e72d34d8856a",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 160,
+   "surface": "story",
+   "image": "data/studio/pool/160.jpg",
+   "direction": "Sous le scialytique",
+   "concept": "Lumière opératoire sur un plateau, instruments posés",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq, et la semaine roule."
+   },
+   "sha256": "a3733ee7e06eaa4facf54881f1715d2431824f7056c4f8ee9b54687adc045a4e",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 161,
+   "surface": "story",
+   "image": "data/studio/pool/161.jpg",
+   "direction": "Billet",
+   "concept": "Un billet à détacher : destination, votre cabinet",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Pas une. Cinq."
+   },
+   "sha256": "1116e402c466ef0499c64bca27e3a1694a237ea084835e6e488a873f9faf9aaa",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 162,
+   "surface": "story",
+   "image": "data/studio/pool/162.jpg",
+   "direction": "Inventaire réel",
+   "concept": "Tous les instruments du lot, photographiés et alignés : la quantité se voit",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le rouge vous va bien."
+   },
+   "sha256": "d3a2d945a130a0ada19bea991b41e78fcb9c1e8d6d3344f022a1628ae5d9eaa7",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 163,
+   "surface": "story",
+   "image": "data/studio/pool/163.jpg",
+   "direction": "Opération",
+   "concept": "La division posée en grand : prix du lot, quantité, prix par instrument",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "La rotation sans stress."
+   },
+   "sha256": "635b5ee2fd51339dc17ffb9b48ba75d17e668b9818c21fac74c1becc0e7c55a8",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 164,
+   "surface": "story",
+   "image": "data/studio/pool/164.jpg",
+   "direction": "Vagues de papier",
+   "concept": "Couches de papier découpé, l'instrument émerge",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un stock qui tient la route."
+   },
+   "sha256": "276eff0a4887129aba54b08e80234675f62ceae47070adc78ba9a095f5b46c23",
+   "pack": "pack/12.json"
+  },
+  {
+   "id": 165,
+   "surface": "story",
+   "image": "data/studio/pool/165.jpg",
+   "direction": "Chiffre géant",
+   "concept": "Le nombre d'instruments remplit l'affiche, le produit passe devant",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "5e96902459b2ec843f157474bad8c0d0b0b500399663305d3d60c23b94db28ee",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 166,
+   "surface": "story",
+   "image": "data/studio/pool/166.jpg",
+   "direction": "Mosaïque",
+   "concept": "Une information par case : quantité, prix, photo, caractéristiques",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Équipez tout le centre."
+   },
+   "sha256": "67851309a8a291fd881a60be768715b848a80f406cfe7a98d1a592c378323ff7",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 167,
+   "surface": "story",
+   "image": "data/studio/pool/167.jpg",
+   "direction": "Bandeau diagonal",
+   "concept": "Une bande prix traverse l'image en biais, produit en mouvement",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le stock, c’est réglé."
+   },
+   "sha256": "0a845b7aa707015e07060a733bab5b6da2c19097338b388574404d717aa45a3a",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 168,
+   "surface": "story",
+   "image": "data/studio/pool/168.jpg",
+   "direction": "Affiche suisse",
+   "concept": "Grille stricte, texte vertical, très grand contraste",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Un seul lot, toute l’équipe."
+   },
+   "sha256": "a6940a2f1fafe1f0784ea1675bb5870072ba8d5f783abac6c87dbd6556dbcb54",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 169,
+   "surface": "story",
+   "image": "data/studio/pool/169.jpg",
+   "direction": "Ticket de caisse",
+   "concept": "Le calcul posé noir sur blanc, comme un ticket",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Toujours un temps d’avance."
+   },
+   "sha256": "8a2228e1d0228d7a8a18c1c3116387534cf6295c3f7b36ebb303fbda1d0a8f1f",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 170,
+   "surface": "story",
+   "image": "data/studio/pool/170.jpg",
+   "direction": "Socle lumineux",
+   "concept": "Présentation produit premium sur socle, fond clair",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Grand cabinet, grand lot."
+   },
+   "sha256": "8cf2fd7bbccd17219fbe337e514eb628d575ef5c30a90f92552cd8a569a5f446",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 171,
+   "surface": "story",
+   "image": "data/studio/pool/171.jpg",
+   "direction": "Ligne de fuite",
+   "concept": "Une file d'instruments qui s'éloigne : l'effet de série",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Dix fauteuils, cinq chacun."
+   },
+   "sha256": "9e60e329a88669a2c2ad8955b673b150f3d43fd58fcf5440356f7bb3bf892de4",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 172,
+   "surface": "story",
+   "image": "data/studio/pool/172.jpg",
+   "direction": "Papier millimétré",
+   "concept": "Le trait du dessin technique, clair et précis",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "L’essentiel, par cinq."
+   },
+   "sha256": "74e98c0e3a6cde7400457ba2b3f68515235a8a74d15b7be83c8caf3c66c69518",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 173,
+   "surface": "story",
+   "image": "data/studio/pool/173.jpg",
+   "direction": "Trame typographique",
+   "concept": "Le nom du produit répété en fond, l'instrument au premier plan",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "c5b8284c003e68e310c93a2e81f801cadb4a102dcc62c87a82c1872d66130230",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 174,
+   "surface": "story",
+   "image": "data/studio/pool/174.jpg",
+   "direction": "Le carton",
+   "concept": "Un carton prêt à partir, étiqueté avec le contenu du lot",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le 1:1, au pluriel."
+   },
+   "sha256": "6ad4ac03aed497d309419ffb743f9698229f807ff90e04badf60ec4a3afaf317",
+   "pack": "pack/13.json"
+  },
+  {
+   "id": 175,
+   "surface": "story",
+   "image": "data/studio/pool/175.jpg",
+   "direction": "Accroche plein cadre",
+   "concept": "Une phrase, un instrument couché, l'offre en pied",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "L’essentiel du détartrage."
+   },
+   "sha256": "061efd4ea3452584aaa32f791f636973002e821192d39ae340833a529fb530b9",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 176,
+   "surface": "story",
+   "image": "data/studio/pool/176.jpg",
+   "direction": "Tiroir du cabinet",
+   "concept": "Vue de dessus d'un tiroir : cinq emplacements, cinq instruments",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un lot pour souffler."
+   },
+   "sha256": "9d59311c88da7e8f3c9dea1c568376d85720418a7b0928968ed48ba2f1953ea8",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 177,
+   "surface": "story",
+   "image": "data/studio/pool/177.jpg",
+   "direction": "Annonce de presse",
+   "concept": "Noir sur blanc, filets et serif : une annonce de journal professionnel",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Une par fauteuil."
+   },
+   "sha256": "90e78b886814b989b8b1ee341a3278c2efcb529d9e71cdc762bd812d2aabfc76",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 178,
+   "surface": "story",
+   "image": "data/studio/pool/178.jpg",
+   "direction": "Disque de couleur",
+   "concept": "Un grand disque plein, l'instrument le traverse",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le lot qui dépanne."
+   },
+   "sha256": "8600ff53d74954bb9e03a159664660be04834374548ea64495f41d46e2737a23",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 179,
+   "surface": "story",
+   "image": "data/studio/pool/179.jpg",
+   "direction": "Salle de stérilisation",
+   "concept": "Mur carrelé, étagère nette, instruments prêts",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Faites le plein."
+   },
+   "sha256": "e3b843334e521ce6c17b7513df476ad9e106a291819452304aa2af4cd8405ed6",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 180,
+   "surface": "story",
+   "image": "data/studio/pool/180.jpg",
+   "direction": "Étiquette suspendue",
+   "concept": "Une étiquette de prix géante accrochée à l'instrument",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Passez au format centre."
+   },
+   "sha256": "617fc818f5fcf35cef378c3e7eeb4ef19c844d74c75bdf925d5e91198257c052",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 181,
+   "surface": "story",
+   "image": "data/studio/pool/181.jpg",
+   "direction": "Comparateur 5 / 50",
+   "concept": "Deux barres vraies : le prix par instrument baisse quand le lot grandit",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Vos turbines tournent, le stock suit."
+   },
+   "sha256": "aca030531c2ccfbf1f83ba42a47f973587c6a3022dfe42a1dba97a704cef063f",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 182,
+   "surface": "story",
+   "image": "data/studio/pool/182.jpg",
+   "direction": "Cartes superposées",
+   "concept": "Trois cartes en cascade : quantité, prix du lot, équivalent à l'unité",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq d’avance."
+   },
+   "sha256": "7ef49783b76f985c933ddb56ad3e8e3b97930af2c7bdcbe086453e76fb4c350c",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 183,
+   "surface": "story",
+   "image": "data/studio/pool/183.jpg",
+   "direction": "Une semaine",
+   "concept": "Cinq jours, cinq instruments : l'argument de la rotation",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Votre générateur ne change pas."
+   },
+   "sha256": "f5df594d778584a6f1ace50b20345369dc16011acb5032aa363174c4d49691df",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 184,
+   "surface": "story",
+   "image": "data/studio/pool/184.jpg",
+   "direction": "Porte-instruments",
+   "concept": "Rangés sur l'unit, à portée de main",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Toujours une prête dans le tiroir."
+   },
+   "sha256": "46b5f988b1554e2f9b165a1198c562dfcbbefe441314ebca6a5960e60ff61309",
+   "pack": "pack/14.json"
+  },
+  {
+   "id": 185,
+   "surface": "story",
+   "image": "data/studio/pool/185.jpg",
+   "direction": "Éventail",
+   "concept": "Les cinq instruments du lot déployés en éventail",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Clic, c’est raccordé."
+   },
+   "sha256": "7fa6c5112105fea319f6f84e7d57dae5665dbc6c724d52dad174495e6c8eff84",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 186,
+   "surface": "story",
+   "image": "data/studio/pool/186.jpg",
+   "direction": "Coup de tampon",
+   "concept": "La quantité tamponnée à l'encre sur l'image",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Comptez par cinquante."
+   },
+   "sha256": "7828cd458cd555038795f68797f9bbe569aa359030959a83f8987e1daff9ae9b",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 187,
+   "surface": "story",
+   "image": "data/studio/pool/187.jpg",
+   "direction": "Nuancier",
+   "concept": "Une carte de nuancier : la couleur, l'instrument, la référence",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Voir grand, payer moins l’unité."
+   },
+   "sha256": "2962efd3b16eaba3c227b62ff0dac70a201b4f94dd852d2a149122cfd8cdd8ca",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 188,
+   "surface": "story",
+   "image": "data/studio/pool/188.jpg",
+   "direction": "Fenêtre produit",
+   "concept": "Gros plan cadré, bords francs, offre en colonne",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "La bague bleue, en nombre."
+   },
+   "sha256": "a45088182c1050a2b737c914de66eb3b0c762f62e799910b69f3cfdc8a7bec1b",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 189,
+   "surface": "story",
+   "image": "data/studio/pool/189.jpg",
+   "direction": "Couverture de magazine",
+   "concept": "Mise en page de couverture, l'instrument en vedette",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Pour les cabinets qui tournent."
+   },
+   "sha256": "7e0de329e777003ace74f6c223c2e8dc9fa439f15889490e4e74ababd4d05dd4",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 190,
+   "surface": "story",
+   "image": "data/studio/pool/190.jpg",
+   "direction": "Verre dépoli",
+   "concept": "Formes douces en fond, carte translucide pour l'offre",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Moins d’attente, plus de réserve."
+   },
+   "sha256": "f7c0103fc7b3508350da935e62c98c55629763f0266f6b9e0a880b25c4833ff7",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 191,
+   "surface": "story",
+   "image": "data/studio/pool/191.jpg",
+   "direction": "Photo rapprochée",
+   "concept": "Vraie photo de détail en plein cadre, offre en encart",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Avec LED, et en nombre."
+   },
+   "sha256": "d0ff47d988c445f57209ee7f03b07a5c96eb81b0cbbd31b2af66141a065ced85",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 192,
+   "surface": "story",
+   "image": "data/studio/pool/192.jpg",
+   "direction": "Cinquante points",
+   "concept": "Une pastille par instrument : cinquante, exactement",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Gardez votre générateur."
+   },
+   "sha256": "55a9bf809d48c3ab4ab8456723018b85556a68142aed87b513c2b8a00a7cbfd0",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 193,
+   "surface": "story",
+   "image": "data/studio/pool/193.jpg",
+   "direction": "Compteur d’économie",
+   "concept": "Un lot de 50 comparé à dix lots de 5, calcul affiché",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "b1810325ec6d851e9cf00e63bdacdc1a6e5bf804e7dd8cb09c086af53706ecd6",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 194,
+   "surface": "story",
+   "image": "data/studio/pool/194.jpg",
+   "direction": "Fiche annotée",
+   "concept": "Les caractéristiques Shopify pointées sur la photo",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Gardez votre générateur EMS."
+   },
+   "sha256": "797e1c7501c74ec0cfc24ff721ead19b5450b520c842e898494f31d6880a9643",
+   "pack": "pack/15.json"
+  },
+  {
+   "id": 195,
+   "surface": "story",
+   "image": "data/studio/pool/195.jpg",
+   "direction": "Rayures",
+   "concept": "Rayures larges aux couleurs de la boutique, pastille d'offre",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq d’un coup."
+   },
+   "sha256": "3b59a84643ef4fdede22045136185fd819ece910b3f1d9b796cd958e2fcac945",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 196,
+   "surface": "story",
+   "image": "data/studio/pool/196.jpg",
+   "direction": "Conversation",
+   "concept": "Un échange de messages au cabinet, la réponse est le lot",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "500516da95bee3627725326d5f56714b13f7860056dc74563b58ec1765d99604",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 197,
+   "surface": "story",
+   "image": "data/studio/pool/197.jpg",
+   "direction": "Perspective",
+   "concept": "Le lot entier posé au sol, vu en perspective",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le lot des cabinets de groupe."
+   },
+   "sha256": "243b098b2eb6fcd6dc8b1cc7683104b6545b39f11532454102e9de7af111071e",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 198,
+   "surface": "story",
+   "image": "data/studio/pool/198.jpg",
+   "direction": "Face-à-face",
+   "concept": "Deux instruments croisés, la quantité au centre",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "De quoi tourner sereinement."
+   },
+   "sha256": "8afa620614391f78b2ee5909d6606fbfc20164cdfc983fe2de956863c849f3f0",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 199,
+   "surface": "story",
+   "image": "data/studio/pool/199.jpg",
+   "direction": "Bon de commande",
+   "concept": "Un bon de commande déjà rempli, prêt à signer",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Triple spray, et en nombre."
+   },
+   "sha256": "6cd6695b3daa1553895536a67a9aa777252aeeaba056c5a8f5bc612552aaa7a9",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 200,
+   "surface": "story",
+   "image": "data/studio/pool/200.jpg",
+   "direction": "Deux aplats",
+   "concept": "Moitié couleur pour l'offre, moitié claire pour l'instrument",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Toujours un prêt dans le tiroir."
+   },
+   "sha256": "97ffb3a6a890b6cf02a96ec9e909de11fabd1f6809eeedf54825c2f806cd3e1d",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 201,
+   "surface": "story",
+   "image": "data/studio/pool/201.jpg",
+   "direction": "Liste cochée",
+   "concept": "Les points qui comptent, cochés un par un",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Grand lot, petit prix unitaire."
+   },
+   "sha256": "c72e60a95f3fea8221bdadaaba4f7c2d712a4bcaefdad2e1673743184a9fafee",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 202,
+   "surface": "story",
+   "image": "data/studio/pool/202.jpg",
+   "direction": "Planche de timbres",
+   "concept": "Une planche à détacher, un instrument par vignette",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Éviction, polissage, retouches."
+   },
+   "sha256": "da620fd8d83a01ab5dc4f2c661a0c3b3ebefd5df4f00047b536636c4d36ae440",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 203,
+   "surface": "story",
+   "image": "data/studio/pool/203.jpg",
+   "direction": "Prix en vedette",
+   "concept": "Le prix du lot en très grand, l'instrument posé dessus",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Pensé pour les équipes."
+   },
+   "sha256": "3c7a9d357cfffbfd674d44cb85590e13415dd434283e09ce10e1459901e55e47",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 204,
+   "surface": "story",
+   "image": "data/studio/pool/204.jpg",
+   "direction": "Rayon et étiquette",
+   "concept": "Les instruments en rayon, l'étiquette de prix sur la tablette",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Passez au rouge."
+   },
+   "sha256": "e50fcd1b6b99377d86e248103b2ef808a8de460b84a71ba66575a2bcaf361984",
+   "pack": "pack/16.json"
+  },
+  {
+   "id": 205,
+   "surface": "story",
+   "image": "data/studio/pool/205.jpg",
+   "direction": "Quatre prêtes, une en révision",
+   "concept": "Un instrument s'absente, les quatre autres travaillent",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "62437f0fa368bfcdc1d327766081ff79dd9f621c8fda84d2575e48efc333dcb8",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 206,
+   "surface": "story",
+   "image": "data/studio/pool/206.jpg",
+   "direction": "Question directe",
+   "concept": "La question que se pose un acheteur, la réponse en grand",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "4e9c8aa07620a9248c09ec2af88a3d5fb1a70389e796b352a2efbb22660755f2",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 207,
+   "surface": "story",
+   "image": "data/studio/pool/207.jpg",
+   "direction": "Lumière du matin",
+   "concept": "La lumière d'une fenêtre à travers les stores, ombre portée réelle",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "DTE ? C’est compatible."
+   },
+   "sha256": "f7641938a03e99728b59c974cd50c4bfbae8fd0ea5690d0f4f8c6797da0fe9be",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 208,
+   "surface": "story",
+   "image": "data/studio/pool/208.jpg",
+   "direction": "Tableau à volets",
+   "concept": "La quantité s'affiche comme sur un tableau de gare",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "EMS ? C’est compatible."
+   },
+   "sha256": "5ca665934208240266bf5fb8c624701b4f087c7a60017ee908528e9d488a494c",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 209,
+   "surface": "story",
+   "image": "data/studio/pool/209.jpg",
+   "direction": "Couronne",
+   "concept": "Les instruments en cercle autour de la quantité",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Cinquante d’un coup."
+   },
+   "sha256": "40a81d5bfd964d9ac60bbfbc839789f977c76cf9e9b4c858ed64acc5b9db792f",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 210,
+   "surface": "story",
+   "image": "data/studio/pool/210.jpg",
+   "direction": "Trois étages",
+   "concept": "Trois bandes pleine largeur : quantité, instrument, prix",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "7a6414e10f7f3caf123dd90935d3086d4eac540dff9a95fbf136405c0f47c3dc",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 211,
+   "surface": "story",
+   "image": "data/studio/pool/211.jpg",
+   "direction": "Reflet",
+   "concept": "Posé sur une surface brillante, avec son reflet",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le détartreur simple et net."
+   },
+   "sha256": "767d21c373381d516615e0ea944acb03bc1075ae054a8d4d2d03c213820388d5",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 212,
+   "surface": "story",
+   "image": "data/studio/pool/212.jpg",
+   "direction": "Note au mur",
+   "concept": "Un mémo collé au-dessus du plan de travail",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Une commande pour tout le centre."
+   },
+   "sha256": "b83af6cce32214cdff0b2e4b928f689b6125fefaced1249ece0c47963fe5c4af",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 213,
+   "surface": "story",
+   "image": "data/studio/pool/213.jpg",
+   "direction": "Plan du cabinet",
+   "concept": "Le lot réparti fauteuil par fauteuil",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Votre Woodpecker a du renfort."
+   },
+   "sha256": "eab35a0f6f2be57354124b508037f57edf0d07854ecf523c392764a929aa98e5",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 214,
+   "surface": "story",
+   "image": "data/studio/pool/214.jpg",
+   "direction": "Sous le scialytique",
+   "concept": "Lumière opératoire sur un plateau, instruments posés",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Ne comptez plus sur un seul."
+   },
+   "sha256": "ba0f86a3cade53bc51bcdc4caba17229b479a5d9070be7294245eec02fce5512",
+   "pack": "pack/17.json"
+  },
+  {
+   "id": 215,
+   "surface": "story",
+   "image": "data/studio/pool/215.jpg",
+   "direction": "Billet",
+   "concept": "Un billet à détacher : destination, votre cabinet",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Bague rouge, bonne affaire."
+   },
+   "sha256": "975077462c8ed38cbf086a23421d33e44f6286e2d00c5c2b52c591175644ee47",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 216,
+   "surface": "story",
+   "image": "data/studio/pool/216.jpg",
+   "direction": "Inventaire réel",
+   "concept": "Tous les instruments du lot, photographiés et alignés : la quantité se voit",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "La lumière au bout du geste."
+   },
+   "sha256": "57437faa0ab4d8accaa2099a356b143975a38dd94663291e72e9c5bc1af18002",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 217,
+   "surface": "story",
+   "image": "data/studio/pool/217.jpg",
+   "direction": "Opération",
+   "concept": "La division posée en grand : prix du lot, quantité, prix par instrument",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "La bague rouge, en série."
+   },
+   "sha256": "ddfc7c303f6f12c5a73d99e98231996c3a2393a67d1e6130645ecab839457b48",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 218,
+   "surface": "story",
+   "image": "data/studio/pool/218.jpg",
+   "direction": "Vagues de papier",
+   "concept": "Couches de papier découpé, l'instrument émerge",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "La petite série, au prix du lot."
+   },
+   "sha256": "cc68663ca9a7772c43e1948688ac931cd94e5758e3ccf6c8704925e0791ea7dc",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 219,
+   "surface": "story",
+   "image": "data/studio/pool/219.jpg",
+   "direction": "Chiffre géant",
+   "concept": "Le nombre d'instruments remplit l'affiche, le produit passe devant",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {},
+   "sha256": "6d80d70fbdeb39426c39abcbde541cbb6637452dfa81de355a139cca7ecbde1a",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 220,
+   "surface": "story",
+   "image": "data/studio/pool/220.jpg",
+   "direction": "Mosaïque",
+   "concept": "Une information par case : quantité, prix, photo, caractéristiques",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Ne comptez plus sur une seule."
+   },
+   "sha256": "db4ab2b38028e72aa27a8441e6614073b1258eb54e133d5ae2fd7af8257671c7",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 221,
+   "surface": "story",
+   "image": "data/studio/pool/221.jpg",
+   "direction": "Bandeau diagonal",
+   "concept": "Une bande prix traverse l'image en biais, produit en mouvement",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le 1:5, au pluriel."
+   },
+   "sha256": "00cd325080d9f77b5569894f1cfa5a6cc4f08d256e32c99fdec3cf3fd000a7aa",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 222,
+   "surface": "story",
+   "image": "data/studio/pool/222.jpg",
+   "direction": "Affiche suisse",
+   "concept": "Grille stricte, texte vertical, très grand contraste",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Votre cabinet, bien équipé."
+   },
+   "sha256": "db2baa9de14e6c37ac5da29bab6323567dfce95a3138e000a59b6e573e1b6041",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 223,
+   "surface": "story",
+   "image": "data/studio/pool/223.jpg",
+   "direction": "Ticket de caisse",
+   "concept": "Le calcul posé noir sur blanc, comme un ticket",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le bleu qui travaille."
+   },
+   "sha256": "29b6ebeb8d9d77a365376c305ba8a69466775a6557d80e7725f94e48c73924ce",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 224,
+   "surface": "story",
+   "image": "data/studio/pool/224.jpg",
+   "direction": "Socle lumineux",
+   "concept": "Présentation produit premium sur socle, fond clair",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Raccord rapide, lot malin."
+   },
+   "sha256": "e4a4c4d11aa23f1f1da745c55de8c87b8441dd5ffa70c74b6752f38fae37efe5",
+   "pack": "pack/18.json"
+  },
+  {
+   "id": 225,
+   "surface": "story",
+   "image": "data/studio/pool/225.jpg",
+   "direction": "Ligne de fuite",
+   "concept": "Une file d'instruments qui s'éloigne : l'effet de série",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "40 000 tours, en série."
+   },
+   "sha256": "87daa2eb311898d9eed0750d1a0ac1d543a87d4251cc07a8aceb4710f6166bc3",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 226,
+   "surface": "story",
+   "image": "data/studio/pool/226.jpg",
+   "direction": "Papier millimétré",
+   "concept": "Le trait du dessin technique, clair et précis",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "La LED, au point de traitement."
+   },
+   "sha256": "13ba9f6ddba282a0a3dd2c25c77db54f0681b8ae8d1e131f2ea2fe4c8b21fb81",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 227,
+   "surface": "story",
+   "image": "data/studio/pool/227.jpg",
+   "direction": "Trame typographique",
+   "concept": "Le nom du produit répété en fond, l'instrument au premier plan",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {},
+   "sha256": "41ecc10a0677b110e737a8d161dffbb0940931a6adb9f96f8bd054a48832793d",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 228,
+   "surface": "story",
+   "image": "data/studio/pool/228.jpg",
+   "direction": "Le carton",
+   "concept": "Un carton prêt à partir, étiqueté avec le contenu du lot",
+   "products": [
+    {
+     "handle": "ems-woodpecker",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Détartrer avec la lumière."
+   },
+   "sha256": "15f96107c045ef9cbd53383a9cc40c1069c8dfd623cd35fe1d7b9238b6a3c883",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 229,
+   "surface": "story",
+   "image": "data/studio/pool/229.jpg",
+   "direction": "Accroche plein cadre",
+   "concept": "Une phrase, un instrument couché, l'offre en pied",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Le 1:1 de tous les jours."
+   },
+   "sha256": "49239978b2878b401e62c5d361aad55ec0fc85585a41c65c3c6d1279424f6f5e",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 230,
+   "surface": "story",
+   "image": "data/studio/pool/230.jpg",
+   "direction": "Tiroir du cabinet",
+   "concept": "Vue de dessus d'un tiroir : cinq emplacements, cinq instruments",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Un par fauteuil."
+   },
+   "sha256": "de2591b2c3220a62cb2f5c7256019885829b6296421e16cf66618b1858e678ef",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 231,
+   "surface": "story",
+   "image": "data/studio/pool/231.jpg",
+   "direction": "Annonce de presse",
+   "concept": "Noir sur blanc, filets et serif : une annonce de journal professionnel",
+   "products": [
+    {
+     "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Achetez groupé, payez moins l’unité."
+   },
+   "sha256": "0a8846bf2b56ab3c3ff90ff4400f638f488f9170818215bdf3e72bf463de17b7",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 232,
+   "surface": "story",
+   "image": "data/studio/pool/232.jpg",
+   "direction": "Disque de couleur",
+   "concept": "Un grand disque plein, l'instrument le traverse",
+   "products": [
+    {
+     "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Gardez votre appareil EMS."
+   },
+   "sha256": "181adbcce6bffdcdc7062295eca48bce25d24b763fdcdf87b54059ba65a3601a",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 233,
+   "surface": "story",
+   "image": "data/studio/pool/233.jpg",
+   "direction": "Salle de stérilisation",
+   "concept": "Mur carrelé, étagère nette, instruments prêts",
+   "products": [
+    {
+     "handle": "connection-ems-woodpecker-sans-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Votre réserve est prête."
+   },
+   "sha256": "24f54cc394eade1e445ddb389ab38eef7f0dbeb58c2ec00b1fa72b3d43255355",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 234,
+   "surface": "story",
+   "image": "data/studio/pool/234.jpg",
+   "direction": "Étiquette suspendue",
+   "concept": "Une étiquette de prix géante accrochée à l'instrument",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "LED et triple spray, en série."
+   },
+   "sha256": "5a0c3c1232189fe940a674af04129271f0ecf467e72bbed0afb1afc044302e54",
+   "pack": "pack/19.json"
+  },
+  {
+   "id": 235,
+   "surface": "story",
+   "image": "data/studio/pool/235.jpg",
+   "direction": "Comparateur 5 / 50",
+   "concept": "Deux barres vraies : le prix par instrument baisse quand le lot grandit",
+   "products": [
+    {
+     "handle": "detartreur-comptatible-satelec-dte-avec-led",
+     "price": "3029.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Plus grand le lot, plus bas l’unité."
+   },
+   "sha256": "d7ca98a523392abe28a907471cb21878cdb74a18886ce79ea112fd4bb0de6288",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 236,
+   "surface": "story",
+   "image": "data/studio/pool/236.jpg",
+   "direction": "Cartes superposées",
+   "concept": "Trois cartes en cascade : quantité, prix du lot, équivalent à l'unité",
+   "products": [
+    {
+     "handle": "connection-satelec-dte",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Sans LED, sans superflu."
+   },
+   "sha256": "78933c019f58741a5ae92a7dc6061571b7bc8c160d6867bcf5e65343f7af00ea",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 237,
+   "surface": "story",
+   "image": "data/studio/pool/237.jpg",
+   "direction": "Une semaine",
+   "concept": "Cinq jours, cinq instruments : l'argument de la rotation",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Bague bleue, esprit tranquille."
+   },
+   "sha256": "51a7d90c1828a0dafed95d6f96ec7edc2a54c703f7074df58fe7ed5c32697eda",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 238,
+   "surface": "story",
+   "image": "data/studio/pool/238.jpg",
+   "direction": "Porte-instruments",
+   "concept": "Rangés sur l'unit, à portée de main",
+   "products": [
+    {
+     "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+     "price": "779.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le bon nombre pour chaque jour."
+   },
+   "sha256": "3223b3a394fd6ad7a6096e58d99373f6772a0205a0d2af6c28996ee02c68bb5b",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 239,
+   "surface": "story",
+   "image": "data/studio/pool/239.jpg",
+   "direction": "Éventail",
+   "concept": "Les cinq instruments du lot déployés en éventail",
+   "products": [
+    {
+     "handle": "connection-satelec-dte-avec-led",
+     "price": "349.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "LED intégrée, lot complet."
+   },
+   "sha256": "763f1640a54686a89337e9ee711bac44a2054eb058a3eb9ee2330c5b26f1f42a",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 240,
+   "surface": "story",
+   "image": "data/studio/pool/240.jpg",
+   "direction": "Coup de tampon",
+   "concept": "La quantité tamponnée à l'encre sur l'image",
+   "products": [
+    {
+     "handle": "turbine",
+     "price": "549.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Cinq prêtes à servir."
+   },
+   "sha256": "5576f4c93e1ac5ee13c8ca24314e86bdba43405b54a7a0df7d5a7f2c68c724c2",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 241,
+   "surface": "story",
+   "image": "data/studio/pool/241.jpg",
+   "direction": "Nuancier",
+   "concept": "Une carte de nuancier : la couleur, l'instrument, la référence",
+   "products": [
+    {
+     "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+     "price": "4709.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Voir grand, payer moins l’unité."
+   },
+   "sha256": "afeaa83160fc0437d6720962bcb443bb55794d823e303c003609eafd3606e438",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 242,
+   "surface": "story",
+   "image": "data/studio/pool/242.jpg",
+   "direction": "Fenêtre produit",
+   "concept": "Gros plan cadré, bords francs, offre en colonne",
+   "products": [
+    {
+     "handle": "contre-angle-1-5-bague-rouge-led-spray",
+     "price": "6779.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Grand lot, petit prix unitaire."
+   },
+   "sha256": "2773c31ca56be0345d6bfa8030057ae376c4d59b808a7ef0e411e5781bf83e82",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 243,
+   "surface": "story",
+   "image": "data/studio/pool/243.jpg",
+   "direction": "Couverture de magazine",
+   "concept": "Mise en page de couverture, l'instrument en vedette",
+   "products": [
+    {
+     "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+     "price": "529.99",
+     "lot": 5
+    }
+   ],
+   "caption": {
+    "headline": "Le lot qui suit votre planning."
+   },
+   "sha256": "8708c9b2d1c3ae119e18224e3e72e69663976cf7c03d61e790167e8500a47d05",
+   "pack": "pack/20.json"
+  },
+  {
+   "id": 244,
+   "surface": "story",
+   "image": "data/studio/pool/244.jpg",
+   "direction": "Cinquante points",
+   "concept": "Une pastille par instrument : cinquante, exactement",
+   "products": [
+    {
+     "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+     "price": "4529.99",
+     "lot": 50
+    }
+   ],
+   "caption": {
+    "headline": "Pensé pour les équipes."
+   },
+   "sha256": "854657393e30515dbb7328f9c19f786e4394bf693b0d64979a105af1d090e9bd",
+   "pack": "pack/20.json"
   }
  ]
 }

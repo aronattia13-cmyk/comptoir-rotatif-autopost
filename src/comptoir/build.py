@@ -58,12 +58,12 @@ def build_item(item: PlanItem, products: list[Product], articles: list[Article],
         # Création du Studio aimée par David : image telle quelle, jamais redessinée.
         c = studio.load_pool()[studio.studio_id(item.layout)]
         img = Image.open(studio.ROOT / c.image).convert("RGB")
-        want = (1080, 1920) if story else (1080, 1080)
-        if img.size != want or c.surface != item.surface:
+        tailles = {(1080, 1920)} if story else {(1080, 1080), (1080, 1350)}
+        if img.size not in tailles or c.surface != item.surface:
             raise RuntimeError(f"création Studio {c.id:02d} : format {img.size} inattendu")
         ig = studio.caption(c, products, "instagram", seed)
         fb = studio.caption(c, products, "facebook", seed)
-        post_format = "square"
+        post_format = "square" if img.size == (1080, 1080) else "portrait"
         item.payload["studio"] = {"id": c.id, "products": c.products}
     elif item.family == "product":
         p = next(x for x in products if x.handle == item.reference)
