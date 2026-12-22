@@ -1576,15 +1576,18 @@
   "layout": "studio-04",
   "photo": "data/studio/pool/04.jpg",
   "category": "turbine",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-22T09:32:04+01:00"
+    "status": "published",
+    "id": "18200132509397615",
+    "container": "17921912739550679",
+    "permalink": "https://www.instagram.com/p/DhPoYP8jtwV/"
    },
    "facebook": {
-    "status": "reserve",
-    "ts": "2026-12-22T09:32:04+01:00"
+    "status": "published",
+    "id": "1150324318158203_122124746361321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122124746361321317"
    }
   },
   "price": "549.99",
