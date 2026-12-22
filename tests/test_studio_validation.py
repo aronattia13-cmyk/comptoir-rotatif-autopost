@@ -1,0 +1,99 @@
+"""Du ❤️ dans le Studio à AutoPost : seules les créations validées arrivent dans le dépôt et la rotation."""
+import base64
+import hashlib
+import io
+import json
+import sys
+from pathlib import Path
+
+import pytest
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import studio_images  # noqa: E402
+import studio_sync  # noqa: E402
+from comptoir import publisher, studio  # noqa: E402
+
+POOL = json.loads((ROOT / "data/studio/pool.json").read_text())["creations"]
+
+
+def jpeg(taille, couleur):
+    b = io.BytesIO()
+    Image.new("RGB", taille, couleur).save(b, "JPEG")
+    return b.getvalue()
+
+
+@pytest.fixture
+def depot(tmp_path, monkeypatch):
+    im = {"90": jpeg((1080, 1350), "red"), "91": jpeg((1080, 1920), "blue"), "92": jpeg((1080, 1350), "green")}
+    pool = [{"id": int(k), "surface": "story" if k == "91" else "post", "image": f"pool/{k}.jpg", "pack": "pack/01.json",
+             "products": [{"handle": "turbine", "price": "549.99", "lot": 5}], "sha256": hashlib.sha256(v).hexdigest()}
+            for k, v in im.items()]
+    (tmp_path / "pool").mkdir()
+    (tmp_path / "pool.json").write_text(json.dumps({"creations": pool}))
+    (tmp_path / "pack.json").write_text(json.dumps({k: base64.b64encode(v).decode() for k, v in im.items()}))
+    for m in (studio_sync, studio_images):
+        monkeypatch.setattr(m, "ROOT", tmp_path)
+        monkeypatch.setattr(m, "POOL", tmp_path / "pool.json")
+        monkeypatch.setattr(m, "CHOICES", tmp_path / "choices.json")
+    return tmp_path
+
+
+def choisir(d, **k):
+    (d / "choix.jsonl").write_text("\n".join(json.dumps({"data": {"id": int(i[1:]), "v": v}}) for i, v in k.items()))
+    return studio_sync.main([str(d / "choix.jsonl")])
+
+
+def test_seules_les_creations_aimees_sont_copiees(depot, capsys):
+    assert choisir(depot, c90="like", c91="dislike", c92="") == 10
+    assert "IMAGE_A_COPIER pack/01.json : 90" in capsys.readouterr().out
+    assert studio_images.main([str(depot / "pack.json")]) == 10
+    assert [p.name for p in (depot / "pool").iterdir()] == ["90.jpg"]
+    assert studio_images.main([str(depot / "pack.json")]) == 0          # relance sans effet
+
+
+def test_image_differente_de_celle_validee_refusee(depot):
+    choisir(depot, c90="like")
+    faux = {"90": base64.b64encode(jpeg((1080, 1350), "yellow")).decode()}
+    (depot / "pack.json").write_text(json.dumps(faux))
+    assert studio_images.main([str(depot / "pack.json")]) == 1 and not list((depot / "pool").iterdir())
+
+
+def test_changement_d_avis_retire_la_creation(depot):
+    choisir(depot, c90="like")
+    assert choisir(depot, c90="dislike") == 10
+    assert json.loads((depot / "choices.json").read_text())["choices"] == {"90": "dislike"}
+
+
+def test_serie_5_complete_et_prix_exacts():
+    s5 = [c for c in POOL if 45 <= c["id"] <= 244]
+    assert len([c for c in s5 if c["surface"] == "post"]) == len([c for c in s5 if c["surface"] == "story"]) == 100
+    assert len({c["sha256"] for c in s5}) == 200 and all(len(c["products"]) == 1 and c["pack"] for c in s5)
+
+
+def test_aucune_creation_non_validee_dans_le_depot():
+    choix = json.loads((ROOT / "data/studio/choices.json").read_text())["choices"]
+    for c in POOL:
+        if c["id"] >= 45 and (ROOT / c["image"]).exists():
+            assert choix.get(str(c["id"])) in ("like", "dislike"), c["id"]    # refusée après coup : reste inutilisée
+
+
+def test_post_studio_portrait(tmp_path, monkeypatch):
+    from comptoir import build, planner
+    from test_studio import live_products
+    prods = live_products()
+    c = next(c for c in POOL if c["id"] == 45)
+    (tmp_path / "data/studio/pool").mkdir(parents=True)
+    (tmp_path / c["image"]).write_bytes(jpeg((1080, 1350), "white"))
+    monkeypatch.setattr(studio, "ROOT", tmp_path)
+    monkeypatch.setattr(build, "ROOT", tmp_path)
+    p = next(x for x in prods if x.handle == c["products"][0]["handle"])
+    it = planner.PlanItem(uid="2027-01-04-mon-post", date="2027-01-04", time="09:30", slot="mon-post", family="product",
+                          surface="post", facebook=True, reference=p.handle, layout="studio-45", price=str(p.price),
+                          lot_size=p.lot_size, title=p.display_name, url=p.url)
+    build.build_item(it, prods, [], out_dir=tmp_path)
+    assert it.payload["format"] == "portrait" and publisher._fmt(it.payload, False) == "portrait"
+    assert f"Lot de {p.lot_size}" in it.payload["caption_instagram"] and "l'unité" in it.payload["caption_instagram"]
+    assert studio.check_item_errors({"layout": "studio-45", "surface": "post", "reference": p.handle}, prods, choices={45: "like"}) == []
+    assert studio.check_item_errors({"layout": "studio-45", "surface": "post", "reference": p.handle}, prods, choices={})
