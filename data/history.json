@@ -1577,7 +1577,16 @@
   "photo": "data/studio/pool/04.jpg",
   "category": "turbine",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-22T09:32:04+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2026-12-22T09:32:04+01:00"
+   }
+  },
   "price": "549.99",
   "error": ""
  },

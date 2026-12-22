@@ -285,3 +285,5 @@
 {"ts": "2026-12-22T02:23:22+01:00", "event": "créneau vide", "uid": "2026-12-29-tue-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
 {"ts": "2026-12-22T02:23:22+01:00", "event": "créneau vide", "uid": "2026-12-30-wed-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
 {"ts": "2026-12-22T02:23:22+01:00", "event": "stock", "posts_programmes": 6, "posts_libres": 0, "posts": 6, "stories": 40, "seuil_posts": 7}
+{"ts": "2026-12-22T09:32:04+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-22T09:32:04+01:00", "event": "posts archivés", "nombre": 1}
