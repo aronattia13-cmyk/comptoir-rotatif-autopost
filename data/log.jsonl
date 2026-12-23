@@ -307,3 +307,9 @@
 {"ts": "2026-12-23T09:32:28+01:00", "event": "publié", "uid": "2026-12-23-wed-post", "links": {"instagram": "https://www.instagram.com/p/DhSNL1Wji_0/", "facebook": "https://www.facebook.com/122121827061321317/posts/122124868785321317"}}
 {"ts": "2026-12-23T16:32:12+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-23T16:32:31+01:00", "event": "publié", "uid": "2026-12-23-wed-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4058575629150448772"}}
+{"ts": "2026-12-23T20:20:38+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-23T20:20:38+01:00", "event": "créneau vide", "uid": "2026-12-26-sat-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
+{"ts": "2026-12-23T20:20:38+01:00", "event": "créneau vide", "uid": "2026-12-29-tue-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
+{"ts": "2026-12-23T20:20:38+01:00", "event": "créneau vide", "uid": "2026-12-30-wed-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
+{"ts": "2026-12-23T20:20:38+01:00", "event": "créneau vide", "uid": "2026-12-31-thu-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
+{"ts": "2026-12-23T20:20:38+01:00", "event": "stock", "posts_programmes": 4, "posts_libres": 0, "posts": 4, "stories": 40, "seuil_posts": 7}
