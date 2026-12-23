@@ -1628,7 +1628,16 @@
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_28.png?v=1750326142",
   "category": "detartreur",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-23T09:32:08+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2026-12-23T09:32:08+01:00"
+   }
+  },
   "price": "349.99",
   "error": ""
  },

@@ -302,3 +302,5 @@
 {"ts": "2026-12-23T00:49:22+01:00", "event": "créneau vide", "uid": "2026-12-31-thu-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
 {"ts": "2026-12-23T00:49:24+01:00", "event": "planifié", "uid": "2026-12-31-thu-story", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker sans LED", "reason": ""}
 {"ts": "2026-12-23T00:49:24+01:00", "event": "stock", "posts_programmes": 5, "posts_libres": 0, "posts": 5, "stories": 40, "seuil_posts": 7}
+{"ts": "2026-12-23T09:32:08+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-23T09:32:08+01:00", "event": "posts archivés", "nombre": 1}
