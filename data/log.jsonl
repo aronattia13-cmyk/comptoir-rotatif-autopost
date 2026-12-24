@@ -321,3 +321,5 @@
 {"ts": "2026-12-24T00:43:36+01:00", "event": "créneau vide", "uid": "2027-01-01-fri-post", "family": "auto", "title": "", "reason": "aucun nouveau post validé : rien à publier"}
 {"ts": "2026-12-24T00:43:37+01:00", "event": "planifié", "uid": "2027-01-01-fri-story", "family": "product", "title": "Détartreur compatible Satelec DTE sans LED", "reason": ""}
 {"ts": "2026-12-24T00:43:37+01:00", "event": "stock", "posts_programmes": 4, "posts_libres": 0, "posts": 4, "stories": 40, "seuil_posts": 7}
+{"ts": "2026-12-24T09:31:44+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-24T09:31:44+01:00", "event": "posts archivés", "nombre": 1}
