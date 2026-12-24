@@ -30,4 +30,5 @@ jobs:
           COMMANDE: ${{ inputs.commande || 'envoyer' }}
         run: python -m comptoir.linkedin "$COMMANDE"
       - if: always()
-        run: bash scripts/enregistrer.sh "LinkedIn : suivi $(date -u +%F)"
+        run: |
+          bash scripts/enregistrer.sh "LinkedIn, suivi $(date -u +%F)"
