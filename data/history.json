@@ -1706,11 +1706,13 @@
   "layout": "a-blanc-serif",
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_22.png?v=1750332884",
   "category": "turbine",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-24T16:31:55+01:00"
+    "status": "published",
+    "id": "18123985312780001",
+    "container": "17922210708550679",
+    "permalink": "https://www.instagram.com/stories/lecomptoirdurotatif/4059300240272573136"
    }
   },
   "price": "4709.99",
