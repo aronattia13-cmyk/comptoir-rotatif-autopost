@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 POOL = ROOT / "data" / "studio" / "pool.json"
 CHOICES = ROOT / "data" / "studio" / "choices.json"
 PREFIX = "studio-"
+THEMES = {"gravure": "service", "article": "tip", "conseil": "tip"}      # thème → famille AutoPost
 VALID = {"like", "dislike", "neutral"}
 
 
@@ -37,6 +38,7 @@ class Creation:
     direction: str = ""
     concept: str = ""
     caption: dict = field(default_factory=dict)
+    theme: str = ""                  # gravure | article | conseil : création sans produit ni prix
 
     @property
     def layout(self) -> str:
@@ -44,7 +46,7 @@ class Creation:
 
     @property
     def main(self) -> str:
-        return self.products[0]["handle"]
+        return self.products[0]["handle"] if self.products else self.theme
 
 
 def is_studio(layout: str | None) -> bool:
@@ -61,10 +63,13 @@ def load_pool(path: Path | None = None) -> dict[int, Creation]:
         return {}
     out = {}
     for c in json.loads(path.read_text()).get("creations", []):
-        if c.get("retire") or c.get("surface") not in ("post", "story") or not c.get("products"):
+        if c.get("retire") or c.get("surface") not in ("post", "story"):
+            continue
+        if not c.get("products") and c.get("theme") not in THEMES:
             continue
         out[int(c["id"])] = Creation(id=int(c["id"]), surface=c["surface"], image=c["image"],
-                                     products=c["products"], direction=c.get("direction", ""),
+                                     products=c.get("products") or [], direction=c.get("direction", ""),
+                                     theme="" if c.get("products") else c["theme"],
                                      concept=c.get("concept", ""), caption=c.get("caption") or {})
     return out
 
@@ -103,10 +108,39 @@ def library(settings: dict, catalog, pool=None, choices=None) -> dict[tuple[str,
     choices = load_choices() if choices is None else choices
     out: dict[tuple[str, str], list[str]] = {}
     for c in sorted(pool.values(), key=lambda c: c.id):
-        if choices.get(c.id) != "like" or price_errors(c, catalog) or not (ROOT / c.image).exists():
+        if c.theme or choices.get(c.id) != "like" or price_errors(c, catalog) or not (ROOT / c.image).exists():
             continue
         out.setdefault((c.main, c.surface), []).append(c.layout)
     return out
+
+
+def sans_produit(settings: dict, surface: str, pool=None, choices=None) -> list[Creation]:
+    """Créations ❤️ sans produit ni prix (gravure, article, conseil). Une création gravure invite à écrire
+    sur WhatsApp : elle attend tant que le numéro n'est pas renseigné."""
+    if not enabled(settings):
+        return []
+    from . import whatsapp
+    pool = load_pool() if pool is None else pool
+    choices = load_choices() if choices is None else choices
+    return [c for c in sorted(pool.values(), key=lambda c: c.id)
+            if c.theme and c.surface == surface and choices.get(c.id) == "like" and (ROOT / c.image).exists()
+            and (c.theme != "gravure" or whatsapp.link_or_none("gravure"))]
+
+
+def caption_theme(c: Creation, platform: str) -> str:
+    """Légende rédigée à l'avance et montrée à David dans le Studio, complétée par le lien utile."""
+    from . import captions as cap
+    from . import whatsapp
+    lines = [c.caption["texte"], ""]
+    url = c.caption.get("url")
+    if c.theme == "gravure":
+        lines.append(f"Écrivez-nous sur WhatsApp : {whatsapp.link_or_none('gravure')}" if platform == "facebook"
+                     else "Écrivez-nous sur WhatsApp : lien en bio.")
+    elif url:
+        lines.append(f"L'article complet : {url}" if platform == "facebook" else "L'article complet : lien en bio.")
+    if platform != "facebook":
+        lines += ["", cap.tags({"gravure": "service", "article": "blog", "conseil": "tip"}[c.theme])]
+    return "\n".join(lines).strip()
 
 
 def check_item_errors(q: dict, catalog, pool=None, choices=None) -> list[str]:

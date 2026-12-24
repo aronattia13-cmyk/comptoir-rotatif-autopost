@@ -15,7 +15,7 @@ def check_item(item: PlanItem, catalog: list[Product], verify_urls: bool = True)
         return [f"statut {item.status}"]
     if not item.photo_url and item.family not in ("service", "tip"):
         errors.append("aucune photo réelle disponible")
-    if item.family == "product" and studio.is_studio(item.layout):
+    if studio.is_studio(item.layout):
         errors += studio.check_item_errors({"layout": item.layout, "surface": item.surface}, catalog)
         if not item.payload.get("studio"):
             errors.append("créneau Studio sans données de création")

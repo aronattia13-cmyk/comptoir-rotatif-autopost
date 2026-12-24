@@ -184,7 +184,11 @@ def disponibles(surface: str, settings: dict, products, services: dict, publiabl
         if s == surface and handle in par_handle:
             for layout in layouts:
                 ajoute(par_handle[handle], layout)
-    out.sort(key=lambda c: c["layout"])
+    for c in studio.sans_produit(settings, surface):
+        out.append({"family": studio.THEMES[c.theme], "reference": c.theme, "layout": c.layout, "subject": c.layout,
+                    "surface": surface, "groupe": c.theme, "cle": c.layout,
+                    **({"theme": c.theme} if c.theme == "gravure" else {})})
+    out.sort(key=lambda c: studio.studio_id(c["layout"]))
     for x in _pieces(POSTS if surface == "post" else STORIES):
         if x["family"] == "product":
             if x["reference"] in par_handle:

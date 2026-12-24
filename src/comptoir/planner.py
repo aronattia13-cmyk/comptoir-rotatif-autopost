@@ -400,6 +400,13 @@ class Planner:
         if c["family"] == "product":
             self._fill_product(item, next(p for p in self.products if p.handle == c["reference"]), c["layout"])
             return
+        if studio.is_studio(c["layout"]):               # création du Studio sans produit ni prix
+            cr = studio.load_pool()[studio.studio_id(c["layout"])]
+            item.family, item.category, item.reference = c["family"], c["groupe"], c["reference"]
+            item.subject, item.layout = c["subject"], c["layout"]
+            item.title, item.body = cr.caption["title"], cr.caption["texte"]
+            item.photo_url, item.photo_source = cr.image, "studio"
+            return
         msg = next(m for m in self.services[c["reference"]]["messages"] if m["id"] == c["subject"])
         item.family = item.category = "service"
         item.subject, item.reference, item.layout = c["subject"], c["reference"], c["layout"]

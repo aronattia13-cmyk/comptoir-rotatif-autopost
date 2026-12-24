@@ -110,3 +110,59 @@ def test_publiee_masquee_et_refusee_supprimee(depot, monkeypatch, capsys):
     out = capsys.readouterr().out
     assert "PUBLIE_A_MASQUER c90" in out and "PUBLIE_A_MASQUER c92" not in out
     assert not (depot / "pool" / "92.jpg").exists()
+
+
+# ------------------------------------------------------------ créations sans produit ni prix (gravure, article, conseil)
+@pytest.fixture
+def themes(tmp_path, monkeypatch):
+    from comptoir import whatsapp
+    monkeypatch.delenv("WHATSAPP_NUMBER", raising=False)
+    monkeypatch.setattr(whatsapp, "SETTINGS", tmp_path / "vide.json")
+    base = {"surface": "post", "products": []}
+    pool = [{**base, "id": 90, "theme": "gravure", "image": "90.jpg", "caption": {"title": "À moi.", "texte": "Gravez."}},
+            {**base, "id": 91, "theme": "article", "image": "91.jpg", "caption": {"title": "Flux", "texte": "Lisez.", "url": "https://x/a"}},
+            {**base, "id": 92, "theme": "conseil", "image": "92.jpg", "caption": {"title": "Purge", "texte": "Purgez."}},
+            {**base, "id": 93, "theme": "conseil", "image": "93.jpg", "caption": {"title": "Non", "texte": "Non jugé."}},
+            {**base, "id": 94, "theme": "inconnu", "image": "94.jpg", "caption": {}}]
+    for c in pool:
+        (tmp_path / c["image"]).write_bytes(jpeg((1080, 1350), (c["id"], 9, 9)))
+    (tmp_path / "p.json").write_text(json.dumps({"creations": pool}))
+    monkeypatch.setattr(studio, "ROOT", tmp_path)
+    monkeypatch.setattr(studio, "POOL", tmp_path / "p.json")
+    monkeypatch.setattr(studio, "load_choices", lambda *a: {90: "like", 91: "like", 92: "like", 94: "like"})
+    return tmp_path
+
+
+def test_creations_sans_produit_planifiees_une_seule_fois(themes, monkeypatch):
+    from datetime import date
+    from comptoir import bibliotheque, build, checks, planner
+    from comptoir.history import History
+    from test_studio import live_products
+    monkeypatch.setattr(build, "ROOT", themes)
+    bibliotheque.POSTS.write_text('{"pieces": []}')
+    reglages = json.loads((ROOT / "config" / "settings.json").read_text())
+    prods = live_products()
+
+    def dix_jours():
+        pl = planner.Planner(prods, [], History([]), settings=reglages)
+        return [i for i in pl.plan(date(2027, 1, 4), 10) if i.surface == "post" and i.status == "planned"]
+
+    assert sorted(i.layout for i in dix_jours()) == ["studio-91", "studio-92"]      # gravure : attend le numéro WhatsApp
+    monkeypatch.setenv("WHATSAPP_NUMBER", "33612345678")
+    posts = dix_jours()
+    assert sorted(i.layout for i in posts) == ["studio-90", "studio-91", "studio-92"]
+    for i in posts:
+        build.build_item(i, prods, [], out_dir=themes / "m")
+        assert checks.check_item(i, prods, verify_urls=False) == []
+        textes = i.payload["caption_instagram"] + i.payload["caption_facebook"]
+        assert "€" not in textes and i.payload["format"] == "portrait"
+        if i.layout == "studio-90":
+            assert "wa.me/33612345678" in i.payload["caption_facebook"] and "WhatsApp" in i.payload["caption_instagram"]
+        if i.layout == "studio-91":
+            assert "https://x/a" in i.payload["caption_facebook"]
+
+
+def test_serie_6_sans_prix_ni_produit():
+    s6 = [c for c in POOL if 245 <= c["id"] <= 268]
+    assert len(s6) == 24 and all(c["theme"] in studio.THEMES and not c["products"] for c in s6)
+    assert not any("€" in json.dumps(c, ensure_ascii=False) for c in s6)

@@ -1,13 +1,18 @@
 """WhatsApp click-to-chat links (https://wa.me/<number>?text=...).
 
 The number is never hard-coded: it comes from the WHATSAPP_NUMBER secret /
-environment variable, international format (+33612345678 or 33612345678).
+environment variable, or "whatsapp_number" in config/settings.json (it is public
+in every wa.me link anyway), international format (+33612345678 or 33612345678).
 """
 from __future__ import annotations
 
+import json
 import os
 import re
+from pathlib import Path
 from urllib.parse import quote
+
+SETTINGS = Path(__file__).resolve().parents[2] / "config" / "settings.json"
 
 DEFAULT_MESSAGES = {
     "gravure": "Bonjour, je souhaite des renseignements sur la gravure personnalisée des instruments dentaires.",
@@ -35,8 +40,18 @@ def normalize_number(raw: str | None) -> str:
     return digits
 
 
+def configured_number() -> str | None:
+    env = os.environ.get("WHATSAPP_NUMBER")
+    if env and env.strip():
+        return env
+    try:
+        return json.loads(SETTINGS.read_text()).get("whatsapp_number")
+    except (OSError, ValueError):
+        return None
+
+
 def build_link(number: str | None = None, message: str | None = None, topic: str = "gravure") -> str:
-    digits = normalize_number(number if number is not None else os.environ.get("WHATSAPP_NUMBER"))
+    digits = normalize_number(number if number is not None else configured_number())
     text = message if message is not None else DEFAULT_MESSAGES[topic]
     return f"https://wa.me/{digits}?text={quote(text, safe='')}"
 

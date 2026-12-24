@@ -4713,6 +4713,373 @@
    },
    "sha256": "854657393e30515dbb7328f9c19f786e4394bf693b0d64979a105af1d090e9bd",
    "pack": "pack/20.json"
+  },
+  {
+   "id": 245,
+   "surface": "post",
+   "image": "data/studio/pool/245.jpg",
+   "direction": "Gravure personnalisée",
+   "concept": "Une discussion d'équipe : à qui est cet instrument ?",
+   "theme": "gravure",
+   "products": [],
+   "caption": {
+    "title": "« C’est le tien ou le mien ? »",
+    "texte": "« C’est le tien ou le mien ? »\nLa question revient tous les jours en salle de stérilisation.\n\nAvec la gravure personnalisée, chaque instrument porte la marque de son praticien. Plus besoin de demander."
+   },
+   "sha256": "cb5875c9c0fe1207b5dd2a4b70d30b727e95cec6caf94f471c7f5f59d017dbe5",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 246,
+   "surface": "post",
+   "image": "data/studio/pool/246.jpg",
+   "direction": "Gravure personnalisée",
+   "concept": "Trois instruments, trois praticiens, trois étiquettes",
+   "theme": "gravure",
+   "products": [],
+   "caption": {
+    "title": "À chacun le sien.",
+    "texte": "À chacun le sien.\n\nEn cabinet de groupe, les instruments passent de main en main, du fauteuil à la stérilisation. La gravure personnalisée permet de savoir tout de suite à qui revient chacun d’eux."
+   },
+   "sha256": "7bf4d0d0510003c90ee178c50200c7ebf0e90d1ab10a24010aeaedbb9db97b80",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 247,
+   "surface": "post",
+   "image": "data/studio/pool/247.jpg",
+   "direction": "Gravure personnalisée",
+   "concept": "Le mot affiché au mur de la stérilisation",
+   "theme": "gravure",
+   "products": [],
+   "caption": {
+    "title": "Il existe plus durable qu’un post-it.",
+    "texte": "Merci de rendre le contre-angle de Julie.\n(3e rappel.)\n\nIl existe plus durable qu’un post-it : la gravure personnalisée de vos instruments."
+   },
+   "sha256": "57292222fbb98ed63b29ebca0b48161bbbdc6dbd8b44b432bbd6aa2266aa3c67",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 248,
+   "surface": "post",
+   "image": "data/studio/pool/248.jpg",
+   "direction": "Gravure personnalisée",
+   "concept": "Deux mots en très grand, l'instrument passe devant",
+   "theme": "gravure",
+   "products": [],
+   "caption": {
+    "title": "À moi.",
+    "texte": "À moi.\n\nDeux mots que la gravure personnalisée dit à votre place, sur chacun de vos instruments."
+   },
+   "sha256": "07f19615e8f717ac2c9bbbc32377f85f3f460c32ab7d5d9e02eb02df240a8d85",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 249,
+   "surface": "post",
+   "image": "data/studio/pool/249.jpg",
+   "direction": "Gravure personnalisée",
+   "concept": "Très gros plan sur une vraie photo, une légende",
+   "theme": "gravure",
+   "products": [],
+   "caption": {
+    "title": "Il manque juste votre nom.",
+    "texte": "Il manque juste votre nom.\n\nGravure personnalisée de vos instruments, pour que chaque praticien retrouve les siens."
+   },
+   "sha256": "9f0e5f43d4bdffa63cd1271c2dfe63944f42d3a0900644f90b2da61647bd8602",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 250,
+   "surface": "post",
+   "image": "data/studio/pool/250.jpg",
+   "direction": "Gravure personnalisée",
+   "concept": "Trois chiffres empilés, une situation que tout cabinet de groupe connaît",
+   "theme": "gravure",
+   "products": [],
+   "caption": {
+    "title": "Trois praticiens, une salle de stérilisation.",
+    "texte": "Trois praticiens. Une salle de stérilisation. Et des instruments qui se ressemblent tous.\n\nLa gravure personnalisée aide chacun à retrouver les siens, sans trier, sans demander."
+   },
+   "sha256": "df7acb4d3c07cb4cab05e648a543d418c00cb428339917a6b4be79285cdffb40",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 251,
+   "surface": "post",
+   "image": "data/studio/pool/251.jpg",
+   "direction": "Gravure personnalisée",
+   "concept": "La marche à suivre, en trois lignes",
+   "theme": "gravure",
+   "products": [],
+   "caption": {
+    "title": "Faire graver ses instruments, en trois étapes.",
+    "texte": "Faire graver ses instruments, comment ça se passe ?\n\n1. Vous nous écrivez sur WhatsApp.\n2. Vous nous dites ce que vous voulez graver, et sur quels instruments.\n3. On vous répond avec la marche à suivre."
+   },
+   "sha256": "3ae8f72c7ca639bc20ee27268be9c38ff687a5c05def185d78ce4fcde59cc2dd",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 252,
+   "surface": "post",
+   "image": "data/studio/pool/252.jpg",
+   "direction": "Gravure personnalisée",
+   "concept": "L'étiquette cousue de l'école, version cabinet",
+   "theme": "gravure",
+   "products": [],
+   "caption": {
+    "title": "Petit, on cousait votre nom sur vos affaires.",
+    "texte": "Petit, on cousait votre nom sur vos affaires pour qu’elles vous reviennent.\n\nVos instruments méritent la même attention : c’est tout l’intérêt de la gravure personnalisée."
+   },
+   "sha256": "4e2f21c50bbfdbd80a7b09baafcb41ec8d4fb85fe59a7780aa44ee06620b1061",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 253,
+   "surface": "post",
+   "image": "data/studio/pool/253.jpg",
+   "direction": "Organisation du cabinet (blog)",
+   "concept": "Une une de magazine professionnel",
+   "theme": "article",
+   "products": [],
+   "caption": {
+    "title": "Et si le problème, c’était la stérilisation ?",
+    "texte": "Et si ce qui ralentit votre journée n’était pas au fauteuil, mais en stérilisation ?\n\nQuand le stock d’instruments est trop juste, chaque cycle devient une attente. Notre article détaille comment repérer ce goulot et le desserrer.",
+    "url": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires"
+   },
+   "sha256": "92adafff9b2e12d0971220e2c5fbbbe4555516eea91d24835415c9aaa1766389",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 254,
+   "surface": "post",
+   "image": "data/studio/pool/254.jpg",
+   "direction": "Organisation du cabinet (blog)",
+   "concept": "Le circuit complet d'un instrument, en boucle",
+   "theme": "article",
+   "products": [],
+   "caption": {
+    "title": "Raisonnez en flux, pas en stock.",
+    "texte": "Le soin n’est qu’une étape dans le circuit d’un instrument. Il y a aussi la désinfection, le sachet, l’autoclave, le séchage, le stockage, la traçabilité.\n\nCompter ses instruments ne suffit donc pas. Il faut raisonner sur le circuit complet.",
+    "url": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires"
+   },
+   "sha256": "12aba9c09156d5712e27dac479b39817ddaa0769fffdafa2d737cea1d6ba8309",
+   "pack": "pack/21.json"
+  },
+  {
+   "id": 255,
+   "surface": "post",
+   "image": "data/studio/pool/255.jpg",
+   "direction": "Organisation du cabinet (blog)",
+   "concept": "Un signe divisé rayé, un signe multiplié",
+   "theme": "article",
+   "products": [],
+   "caption": {
+    "title": "Le stock ne se divise pas. Il se multiplie.",
+    "texte": "Deux, trois, quatre praticiens sous le même toit : le réflexe est de partager les instruments.\n\nC’est l’inverse qu’il faut faire. Dans un cabinet de groupe, le stock ne se divise pas entre praticiens, il se multiplie par leur nombre.",
+    "url": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires"
+   },
+   "sha256": "ed9a404ee9dbf0597152702b79fac70718710c448258b1fa205ccfcd5189e93d",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 256,
+   "surface": "post",
+   "image": "data/studio/pool/256.jpg",
+   "direction": "Organisation du cabinet (blog)",
+   "concept": "Deux colonnes, deux façons de vivre la même journée",
+   "theme": "article",
+   "products": [],
+   "caption": {
+    "title": "Subir ou anticiper ?",
+    "texte": "Subir : on s’organise après l’incident, on commande dans l’urgence, on rattrape le planning.\nAnticiper : les protocoles sont écrits, l’entretien est planifié, la réserve est prête.\n\nLa différence se joue rarement au fauteuil. Elle se joue avant.",
+    "url": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires"
+   },
+   "sha256": "5b1e105f7dbd334d1d40ca028e828ce9f9b8ca0126e632c37b85f439d1f2b339",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 257,
+   "surface": "post",
+   "image": "data/studio/pool/257.jpg",
+   "direction": "Organisation du cabinet (blog)",
+   "concept": "Une addition sans montant : tout ce qu'on oublie de compter",
+   "theme": "article",
+   "products": [],
+   "caption": {
+    "title": "Les coûts que personne ne note.",
+    "texte": "Une mauvaise organisation ne reçoit jamais de facture. Elle coûte pourtant tous les jours : temps d’assistante immobilisé en stérilisation, retards, tension dans l’équipe, achats faits dans l’urgence, matériel remplacé trop tôt.\n\nLe premier pas, c’est de la voir.",
+    "url": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires"
+   },
+   "sha256": "2b53ed1d4b8c54ca2dd89f510e56b40353921a365b79f34909e42a542ea38663",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 258,
+   "surface": "post",
+   "image": "data/studio/pool/258.jpg",
+   "direction": "Organisation du cabinet (blog)",
+   "concept": "Le plateau vu de dessus, annoté",
+   "theme": "article",
+   "products": [],
+   "caption": {
+    "title": "Un soin, un plateau type.",
+    "texte": "Un soin = un plateau type = une séquence connue de toute l’équipe.\n\nStandardiser n’enlève rien à votre façon de travailler. Cela enlève l’improvisation, les oublis et les allers-retours.",
+    "url": "https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires"
+   },
+   "sha256": "fc2c0e57ed3440b5003d1be848cd87203c63008e89e46f9de60a84caa71572e1",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 259,
+   "surface": "post",
+   "image": "data/studio/pool/259.jpg",
+   "direction": "Organisation du cabinet (blog)",
+   "concept": "L'heure exacte où tout peut se décaler",
+   "theme": "article",
+   "products": [],
+   "caption": {
+    "title": "9 h 12. La turbine s’arrête.",
+    "texte": "9 h 12, la turbine s’arrête. Le patient est installé, le suivant est déjà en salle d’attente.\n\nOn oublie facilement à quel point la disponibilité d’un seul instrument porte toute une journée. La question à se poser avant : qu’est-ce qui prend le relais ?",
+    "url": "https://lecomptoirdurotatif.com/blogs/infos/turbines-dentaires-led-equipez-votre-cabinet-a-la-bonne-echelle"
+   },
+   "sha256": "3c5bcd1c94a36b50c59b157471e3a37a93b224b2cf55e8a6a1122414433cc302",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 260,
+   "surface": "post",
+   "image": "data/studio/pool/260.jpg",
+   "direction": "Conseil clinique",
+   "concept": "Un seul chiffre, celui qui protège la pulpe",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "5,5 °C : le seuil à garder en tête.",
+    "texte": "5,5 °C.\n\nC’est l’élévation de température pulpaire que l’on recommande de ne pas dépasser, depuis les travaux de Zach et Cohen (1965, étude animale). Lors d’une préparation, le spray n’est donc pas un confort : débit, orientation et orifices méritent un coup d’œil avant chaque séance.\n\nSource : Zach L, Cohen G. Oral Surg Oral Med Oral Pathol 1965;19:515-530."
+   },
+   "sha256": "7b70acd97120c1a0c6f4c5212641f5ef48ce02f63914ddeb8c589a6459654230",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 261,
+   "surface": "post",
+   "image": "data/studio/pool/261.jpg",
+   "direction": "Conseil clinique",
+   "concept": "Un grand disque, trois repères",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "134 °C, 18 minutes, cycle B.",
+    "texte": "134 °C, 18 minutes, cycle de type B.\n\nC’est le cycle recommandé en chirurgie dentaire par le guide de prévention des infections de la Direction générale de la santé. Et c’est le plateau : le cycle complet, avec les phases de vide et le séchage, dure bien plus longtemps. À intégrer dans le calcul de votre rotation.\n\nSource : DGS, guide de prévention des infections liées aux soins en chirurgie dentaire et stomatologie (2006)."
+   },
+   "sha256": "81f0a01d9e30ace1478a484d71ab9ad18f0b20a66d054cfb5f93ff5fb64fee8e",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 262,
+   "surface": "post",
+   "image": "data/studio/pool/262.jpg",
+   "direction": "Conseil clinique",
+   "concept": "Deux durées, deux moments de la journée",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "Purger : 5 minutes, puis 20 à 30 secondes.",
+    "texte": "Deux durées à afficher près de l’unit :\n\n• 5 minutes de purge au moins, en début de séance, avant la première utilisation.\n• 20 à 30 secondes après chaque patient.\n\nUn geste court, facile à oublier quand la journée s’accélère.\n\nSource : critères de la grille d’évaluation ADF 2015, repris par la MACSF."
+   },
+   "sha256": "d2e473565d745c1661df6a4a1570cce35bc42d64fb1f4d1d8caf2908fe876028",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 263,
+   "surface": "post",
+   "image": "data/studio/pool/263.jpg",
+   "direction": "Conseil clinique",
+   "concept": "Une consigne nette, l'instrument barré",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "Avulsion au programme ? Laissez la turbine.",
+    "texte": "Avulsion chirurgicale au programme ? Laissez la turbine de côté.\n\nL’air qu’elle projette vers le site opératoire peut s’infiltrer sous les tissus. L’emphysème sous-cutané reste rare, mais il peut devenir sérieux. On lui préfère un instrument qui ne souffle pas d’air vers la plaie.\n\nSource : British Dental Journal 2000;188:589-590."
+   },
+   "sha256": "3bc6b82421a99d4c82cf964aa26db4bcfe5f3117d32fca69c3de2b27e91d14c8",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 264,
+   "surface": "post",
+   "image": "data/studio/pool/264.jpg",
+   "direction": "Conseil clinique",
+   "concept": "Deux instruments, deux façons de couper",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "Turbine ou multiplicateur : deux tempéraments.",
+    "texte": "Turbine ou contre-angle multiplicateur ? Deux tempéraments.\n\nLa turbine, entraînée par l’air : légère, très rapide, mais elle ralentit quand on appuie.\nLe multiplicateur, sur moteur électrique : un peu plus lourd, il garde son couple sous la charge.\n\nEt vous, lequel prenez-vous en premier pour une préparation ?"
+   },
+   "sha256": "14bf6c35a76b2ee924ab886344f3715189c4f1a536589d68a10feae3b44a3616",
+   "pack": "pack/22.json"
+  },
+  {
+   "id": 265,
+   "surface": "post",
+   "image": "data/studio/pool/265.jpg",
+   "direction": "Conseil clinique",
+   "concept": "Trois signes d'alerte cochés",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "Votre instrument vous parle.",
+    "texte": "Un bruit qui change. Une vibration nouvelle. Une tête qui chauffe.\n\nCe sont souvent les premiers signes d’une usure des roulements. Mieux vaut mettre l’instrument de côté et le faire contrôler que d’attendre la panne, surtout quand c’est la joue du patient qui sent la chaleur en premier."
+   },
+   "sha256": "43a292c4570017dcba482cb339f9cc3c77a487e44565be46008f8dcc45fb3379",
+   "pack": "pack/23.json"
+  },
+  {
+   "id": 266,
+   "surface": "post",
+   "image": "data/studio/pool/266.jpg",
+   "direction": "Conseil clinique",
+   "concept": "Quatre verbes en trame typographique",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "Dans le bon ordre.",
+    "texte": "Nettoyer. Lubrifier. Emballer. Stériliser.\n\nQuatre gestes simples, mais c’est leur ordre qui protège les roulements. En cas de doute, une seule référence : la notice du fabricant de l’instrument, qui prime sur les habitudes."
+   },
+   "sha256": "d5a1b13e4eed5bb8fb1922263631c5841fb1d86227dff0af2759fe8d5fb227a5",
+   "pack": "pack/23.json"
+  },
+  {
+   "id": 267,
+   "surface": "post",
+   "image": "data/studio/pool/267.jpg",
+   "direction": "Conseil clinique",
+   "concept": "Une fiche de traçabilité tamponnée",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "Une charge, un indicateur, une trace.",
+    "texte": "Une charge. Un indicateur. Une trace.\n\nÀ chaque passage à l’autoclave, un indicateur physico-chimique de classe 6 placé dans la charge permet de vérifier les paramètres du cycle. Il ne reste qu’à l’archiver : c’est ce qui parle pour vous le jour où l’on vous pose la question.\n\nSource : fiche stérilisation DGS, diffusée par l’UFSBD."
+   },
+   "sha256": "afcec76b53cbb25220095656f528f07ed01a66f6df6a268c6ee8440bd16b4d26",
+   "pack": "pack/23.json"
+  },
+  {
+   "id": 268,
+   "surface": "post",
+   "image": "data/studio/pool/268.jpg",
+   "direction": "Conseil clinique",
+   "concept": "La règle, un vendredi à 18 h",
+   "theme": "conseil",
+   "products": [],
+   "caption": {
+    "title": "Entre deux patients, sans exception.",
+    "texte": "Turbines et contre-angles : nettoyés et stérilisés entre deux patients, systématiquement.\n\nTout le monde le sait. Le plus difficile n’est pas la règle, c’est de garder assez de souplesse dans le planning et dans les tiroirs pour la tenir un vendredi à 18 heures.\n\nSource : ARS Provence-Alpes-Côte d’Azur, prévention des risques infectieux en cabinet dentaire."
+   },
+   "sha256": "acde79949230608823af5987a7b7537a768ff27736763102c2809d4eab25abaa",
+   "pack": "pack/23.json"
   }
  ]
 }
