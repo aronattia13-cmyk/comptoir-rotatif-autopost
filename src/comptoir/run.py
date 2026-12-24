@@ -120,6 +120,13 @@ def _archiver(history, queue):
             log("posts archivés", nombre=n)
     except bibliotheque.ArchiveIllisible as exc:
         log("ARCHIVE ILLISIBLE — posts suspendus, stories maintenues", error=str(exc))
+        return
+    try:                                   # simple rangement : un échec ne bloque jamais une publication
+        sortis = bibliotheque.retirer_publies(history)
+        if sortis:
+            log("posts publiés retirés du stock", creations=sortis)
+    except Exception as exc:
+        log("retrait du stock impossible", error=f"{type(exc).__name__}: {exc}"[:200])
 
 
 def _rendre(pl, items, products, articles, history, essais: int = 15):

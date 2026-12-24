@@ -98,6 +98,7 @@ class Monde:
         shutil.copytree(SOURCE, self.d, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache"))
         if ETAT:                                    # état figé (tests) : indépendant de la vie du dépôt
             shutil.copytree(ETAT, self.d / "data", dirs_exist_ok=True)
+            self._images_manquantes()
         self.etat = ETAT or SOURCE / "data"
         self._empreintes()
         sys.path.insert(0, str(self.d / "src"))
@@ -130,6 +131,15 @@ class Monde:
             self._rendu_factice(build)
         self.incidents, self.sorties, self.distant = Counter(), [], None
         self.pousse()
+
+    def _images_manquantes(self):
+        """Une création publiée ou refusée depuis l'état figé n'a plus d'image dans le dépôt : image factice."""
+        from PIL import Image
+        for c in json.loads((self.d / "data" / "studio" / "pool.json").read_text())["creations"]:
+            f, i = self.d / c["image"], int(c["id"])
+            if not f.exists():
+                Image.new("RGB", (1080, 1920 if c["surface"] == "story" else 1080),
+                          (i * 5 % 256, i * 11 % 256, i * 23 % 256)).save(f)
 
     def _empreintes(self):
         """Les visuels déjà programmés de l'état figé peuvent avoir été refaits depuis : empreinte à jour."""
@@ -261,7 +271,7 @@ class Monde:
         f = self.d / "data" / "studio" / "choices.json"
         d = json.loads(f.read_text())
         d["choices"] = {k: v for k, v in d["choices"].items()
-                        if not (posts if pool[int(k)].surface == "post" else stories)}
+                        if int(k) in pool and not (posts if pool[int(k)].surface == "post" else stories)}
         f.write_text(json.dumps(d))
         self.pousse()
 

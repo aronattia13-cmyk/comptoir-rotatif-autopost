@@ -6,13 +6,41 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import pytest
 
 
+FIXTURE = Path(__file__).parent / "fixtures" / "etat_2026-12-21"
+
+
+@pytest.fixture(scope="session")
+def images_studio(tmp_path_factory):
+    """Images factices des créations du Studio : les vraies quittent le dépôt une fois publiées ou refusées."""
+    import json
+    from PIL import Image
+    d = tmp_path_factory.mktemp("studio")
+    for c in json.loads((FIXTURE / "studio" / "pool.json").read_text())["creations"]:
+        i = int(c["id"])
+        im = Image.new("RGB", (1080, 1920 if c["surface"] == "story" else 1080), (i * 5 % 256, i * 11 % 256, i * 23 % 256))
+        im.save(d / f"{i:02d}.jpg")
+    return d
+
+
 @pytest.fixture(autouse=True)
-def _isolate_state(tmp_path, monkeypatch):
+def _isolate_state(tmp_path, monkeypatch, images_studio):
     """Tests must never read or write the real repository state: data/ files
     and config/LIVE_ENABLED are replaced by temporary ones. By default the
     LIVE flag is ABSENT; tests that need it create it in tmp_path."""
     import json
-    from comptoir import bibliotheque, history, planner, run
+    import os
+    import shutil
+    from comptoir import bibliotheque, history, planner, run, studio
+    pool = tmp_path / "depot" / "data" / "studio"
+    (pool / "pool").mkdir(parents=True)
+    for f in images_studio.iterdir():
+        os.link(f, pool / "pool" / f.name)
+    shutil.copy(FIXTURE / "studio" / "pool.json", pool / "pool.json")
+    monkeypatch.setattr(studio, "ROOT", tmp_path / "depot")
+    monkeypatch.setattr(studio, "POOL", pool / "pool.json")
+    for nom in ("POSTS", "STORIES"):
+        shutil.copy(FIXTURE / "bibliotheque" / f"{nom.lower()}.json", tmp_path / f"{nom.lower()}.json")
+        monkeypatch.setattr(bibliotheque, nom, tmp_path / f"{nom.lower()}.json")
     # Par défaut : ancien fonctionnement. test_bibliotheques.py active le nouveau explicitement.
     settings = json.loads(planner.SETTINGS.read_text())
     settings.pop("bibliotheques", None)

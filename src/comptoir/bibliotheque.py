@@ -115,6 +115,41 @@ def archiver(history, queue: list[dict] | None = None, path: Path | None = None)
     return ajoutes
 
 
+def retirer_publies(history, pool: Path | None = None, posts: Path | None = None) -> list[str]:
+    """Sort du stock tout post entièrement publié (demande de David, 24/12/2026) : image supprimée, création
+    marquée « publié » dans pool.json, visuel standard ôté de posts.json. L'archive garde la trace qui empêche
+    la republication. Un envoi incertain ou partiel n'est pas touché. Les stories ne sont pas concernées."""
+    pool, posts = pool or studio.POOL, posts or POSTS
+    archives = {p["cle"] for p in lire_archive()}
+    finis = {cle_de(e) for e in history.entries if e.surface == "post" and e.status == "published"
+             and all(v.get("status") not in ("uncertain", "reserve") for v in e.platforms.values())} & archives
+    sortis = []
+    if pool.exists():
+        d = json.loads(pool.read_text())
+        for c in d.get("creations", []):
+            k = f"{studio.PREFIX}{int(c['id']):02d}"
+            if c.get("surface") == "post" and k in finis and not c.get("retire"):
+                c["retire"] = "publié"
+                (studio.ROOT / c["image"]).unlink(missing_ok=True)
+                sortis.append(k)
+        if sortis:
+            _ecrire(pool, d)
+    if posts.exists():
+        d = json.loads(posts.read_text())
+        garde = [x for x in d.get("pieces", []) if cle("post", x["family"], x["reference"], x["layout"], x["subject"]) not in finis]
+        if len(garde) != len(d.get("pieces", [])):
+            sortis += [f"standard : {len(d['pieces']) - len(garde)}"]
+            d["pieces"] = garde
+            _ecrire(posts, d)
+    return sortis
+
+
+def _ecrire(path: Path, d: dict) -> None:
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+    tmp.replace(path)
+
+
 def cles_archivees(history, sauf_uid: str | None = None, path: Path | None = None) -> set[str]:
     """Archive + historique : la perte de l'un des deux ne permet jamais une republication."""
     out = {p["cle"] for p in lire_archive(path) if p["uid"] != sauf_uid}

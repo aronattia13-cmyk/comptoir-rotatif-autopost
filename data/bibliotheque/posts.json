@@ -2,18 +2,6 @@
  "note": "Posts standard validés et jamais publiés au 21/12/2026. Une fois publiés, ils passent dans data/archives/posts.json. Les 14 variantes jamais créées sont abandonnées.",
  "pieces": [
   {
-   "family": "product",
-   "reference": "connection-satelec-dte-avec-led",
-   "layout": "a-blanc-serif",
-   "subject": "detartreur|détartreur compatible satelec dte avec led"
-  },
-  {
-   "family": "product",
-   "reference": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-   "layout": "a-brume",
-   "subject": "contre-angle|contre angle 1:5 bague rouge led spray"
-  },
-  {
    "family": "service",
    "reference": "gravure",
    "layout": "a-gravure-brume",

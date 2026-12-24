@@ -15,7 +15,8 @@
      "lot": 5
     }
    ],
-   "caption": {}
+   "caption": {},
+   "retire": "refusé"
   },
   {
    "id": 2,
@@ -34,7 +35,8 @@
     "title": "Contre-angle 1:5 bague rouge — LED, spray",
     "headline": "Compatible tout moteur électrique ou pneumatique.",
     "cta": "Tous les détails : lien en bio."
-   }
+   },
+   "retire": "publié"
   },
   {
    "id": 3,
@@ -53,7 +55,8 @@
     "title": "Contre-angle bague bleue 1:1 — 40 000 tr/min, LED, simple spray",
     "headline": "Vu de près : l'éclairage LED intégré à la tête.",
     "cta": "Fiche produit : lien en bio."
-   }
+   },
+   "retire": "publié"
   },
   {
    "id": 4,
@@ -82,7 +85,8 @@
     "title": "Le plateau rotatif, au complet.",
     "headline": "Pour compléter l'équipement de votre cabinet.",
     "cta": "Tous les détails : lien en bio."
-   }
+   },
+   "retire": "publié"
   },
   {
    "id": 5,
@@ -1122,7 +1126,8 @@
     "headline": "Équipez chaque poste."
    },
    "sha256": "8b2e9dd629bddd63fe888ade37cb923bd27c87129bb12e209e2a254e01ba0c14",
-   "pack": "pack/01.json"
+   "pack": "pack/01.json",
+   "retire": "refusé"
   },
   {
    "id": 54,
@@ -1158,7 +1163,8 @@
    ],
    "caption": {},
    "sha256": "0e926e327c7c5c645c1933fd8deb731b8b9ac6b3a44cbc49c621eb9c9d030eaf",
-   "pack": "pack/02.json"
+   "pack": "pack/02.json",
+   "retire": "refusé"
   },
   {
    "id": 56,
@@ -1175,7 +1181,8 @@
    ],
    "caption": {},
    "sha256": "1d5e537848e54d8ce0cac6f83b34bb7bbf54df24494b42145b0b870fadf244a3",
-   "pack": "pack/02.json"
+   "pack": "pack/02.json",
+   "retire": "refusé"
   },
   {
    "id": 57,
@@ -1194,7 +1201,8 @@
     "headline": "Le rouge vous va bien."
    },
    "sha256": "1eb56fd82e8541edaa608f805022c990e09cebef4f69dd1cb844b3289a1a81e1",
-   "pack": "pack/02.json"
+   "pack": "pack/02.json",
+   "retire": "refusé"
   },
   {
    "id": 58,
@@ -1232,7 +1240,8 @@
     "headline": "Un lot, cinq fauteuils."
    },
    "sha256": "e63108536a8ecd58edc27ec7be996f20a74d7ebfb214e52f68e22afdcda6e178",
-   "pack": "pack/02.json"
+   "pack": "pack/02.json",
+   "retire": "refusé"
   },
   {
    "id": 60,
@@ -1251,7 +1260,8 @@
     "headline": "Le 1:1 de tous les jours."
    },
    "sha256": "59b5c9b2574d65b81876609439f0e622a4b5232d0fd87296ac32441a7503a90d",
-   "pack": "pack/02.json"
+   "pack": "pack/02.json",
+   "retire": "refusé"
   },
   {
    "id": 61,
@@ -1287,7 +1297,8 @@
     "headline": "L’essentiel, par cinq."
    },
    "sha256": "a44ff53993fe5c6740cb059a58a5adf5c9683bf5f53a18059e35cf4f3a49ba4a",
-   "pack": "pack/02.json"
+   "pack": "pack/02.json",
+   "retire": "refusé"
   },
   {
    "id": 63,

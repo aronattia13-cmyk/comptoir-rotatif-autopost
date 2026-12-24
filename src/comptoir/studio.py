@@ -55,12 +55,13 @@ def studio_id(layout: str) -> int:
     return int(layout[len(PREFIX):])
 
 
-def load_pool(path: Path = POOL) -> dict[int, Creation]:
+def load_pool(path: Path | None = None) -> dict[int, Creation]:
+    path = path or POOL
     if not path.exists():
         return {}
     out = {}
     for c in json.loads(path.read_text()).get("creations", []):
-        if c.get("surface") not in ("post", "story") or not c.get("products"):
+        if c.get("retire") or c.get("surface") not in ("post", "story") or not c.get("products"):
             continue
         out[int(c["id"])] = Creation(id=int(c["id"]), surface=c["surface"], image=c["image"],
                                      products=c["products"], direction=c.get("direction", ""),

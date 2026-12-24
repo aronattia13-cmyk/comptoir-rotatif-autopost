@@ -23,7 +23,7 @@ def main(argv=None) -> int:
     for f in fichiers:
         for num, b64 in json.loads(open(f, encoding="utf-8").read()).items():
             c = pool.get(num)
-            if num not in aimees or not c or (ROOT / c["image"]).exists():
+            if num not in aimees or not c or c.get("retire") or (ROOT / c["image"]).exists():
                 continue
             data = base64.b64decode(b64)
             with Image.open(io.BytesIO(data)) as im:

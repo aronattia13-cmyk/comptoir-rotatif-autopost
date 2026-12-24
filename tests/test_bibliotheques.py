@@ -201,3 +201,31 @@ def test_reservation_impossible_signalee(tmp_path):
     (tmp_path / "bin").mkdir()
     (tmp_path / "bin/sleep").write_text("#!/bin/sh\n"), (tmp_path / "bin/sleep").chmod(0o755)
     assert subprocess.run(["bash", str(ROOT / "scripts/enregistrer.sh"), "R"], cwd=tmp_path, env=env, capture_output=True).returncode == 1
+
+
+# ------------------------------------------------------------ sortie du stock après publication
+def test_post_publie_sort_du_stock_mais_reste_archive():
+    from comptoir import studio
+    ok = {"instagram": {"status": "published", "id": "1"}, "facebook": {"status": "published", "id": "2"}}
+    partiel = {"instagram": {"status": "published", "id": "3"}, "facebook": {"status": "uncertain"}}
+    p = json.loads(b.POSTS.read_text())["pieces"][0]
+    std = Entry(uid="2026-12-23-p", date="2026-12-23", slot="x", family=p["family"], surface="post", subject=p["subject"],
+                reference=p["reference"], layout=p["layout"], category="c", status="published", platforms=ok)
+    h = History([entree("2026-12-22-p", layout="studio-04", **ok), std,
+                 entree("2026-12-24-p", layout="studio-03", statut="uncertain", **partiel),
+                 entree("2026-12-24-s", layout="studio-13", surface="story", instagram={"status": "published", "id": "4"})])
+    b.archiver(h)
+    n = len(json.loads(b.POSTS.read_text())["pieces"])
+    assert "studio-04" in b.retirer_publies(h)
+    assert len(json.loads(b.POSTS.read_text())["pieces"]) == n - 1
+    pool = studio.load_pool()
+    assert 4 not in pool and 3 in pool and 13 in pool                 # partiel et story : conservés
+    assert not (studio.ROOT / "data/studio/pool/04.jpg").exists() and (studio.ROOT / "data/studio/pool/13.jpg").exists()
+    assert "studio-04" in b.cles_archivees(h) and b.cle_de(std) in b.cles_archivees(h)
+    assert b.retirer_publies(h) == []                                # relance sans effet
+
+
+def test_sans_archive_rien_n_est_supprime():
+    from comptoir import studio
+    h = History([entree("2026-12-22-p", layout="studio-04", instagram={"status": "published", "id": "1"})])
+    assert b.retirer_publies(h) == [] and 4 in studio.load_pool()

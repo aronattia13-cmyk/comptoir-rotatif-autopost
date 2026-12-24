@@ -37,6 +37,7 @@ def depot(tmp_path, monkeypatch):
         monkeypatch.setattr(m, "ROOT", tmp_path)
         monkeypatch.setattr(m, "POOL", tmp_path / "pool.json")
         monkeypatch.setattr(m, "CHOICES", tmp_path / "choices.json")
+    monkeypatch.setattr(studio_sync, "ARCHIVE", tmp_path / "archive.json")
     return tmp_path
 
 
@@ -83,7 +84,9 @@ def test_post_studio_portrait(tmp_path, monkeypatch):
     from comptoir import build, planner
     from test_studio import live_products
     prods = live_products()
-    c = next(c for c in POOL if c["id"] == 45)
+    c = {k: v for k, v in next(c for c in POOL if c["id"] == 45).items() if k != "retire"}
+    (tmp_path / "pool45.json").write_text(json.dumps({"creations": [c]}))
+    monkeypatch.setattr(studio, "POOL", tmp_path / "pool45.json")
     (tmp_path / "data/studio/pool").mkdir(parents=True)
     (tmp_path / c["image"]).write_bytes(jpeg((1080, 1350), "white"))
     monkeypatch.setattr(studio, "ROOT", tmp_path)
@@ -97,3 +100,13 @@ def test_post_studio_portrait(tmp_path, monkeypatch):
     assert f"Lot de {p.lot_size}" in it.payload["caption_instagram"] and "l'unité" in it.payload["caption_instagram"]
     assert studio.check_item_errors({"layout": "studio-45", "surface": "post", "reference": p.handle}, prods, choices={45: "like"}) == []
     assert studio.check_item_errors({"layout": "studio-45", "surface": "post", "reference": p.handle}, prods, choices={})
+
+
+def test_publiee_masquee_et_refusee_supprimee(depot, monkeypatch, capsys):
+    monkeypatch.setattr(studio_sync, "ARCHIVE", depot / "archive.json")
+    (depot / "archive.json").write_text(json.dumps({"posts": [{"cle": "studio-90", "uid": "x", "statut": "published"}]}))
+    (depot / "pool" / "92.jpg").write_bytes(b"x")
+    choisir(depot, c90="like", c92="dislike")
+    out = capsys.readouterr().out
+    assert "PUBLIE_A_MASQUER c90" in out and "PUBLIE_A_MASQUER c92" not in out
+    assert not (depot / "pool" / "92.jpg").exists()
