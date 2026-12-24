@@ -1,69 +1,5 @@
 [
  {
-  "uid": "2026-12-24-thu-post",
-  "date": "2026-12-24",
-  "time": "09:30",
-  "slot": "thu-post",
-  "family": "product",
-  "surface": "post",
-  "facebook": true,
-  "status": "published",
-  "reason": "",
-  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
-  "reference": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-  "category": "contre-angle",
-  "layout": "a-brume",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_10_bb3052b3-4600-48ed-aa48-863e699b0629.png?v=1750350666",
-  "photo_source": "product",
-  "price": "779.99",
-  "lot_size": 5,
-  "title": "Contre-angle 1:5 (bague rouge) LED spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-  "payload": {
-   "image": "site/media/2026-12-24-thu-post.jpg",
-   "image_sha256": "6abfadfb572ec3c59ff35fa4dfb43edcde8a81beae1a4c0b1e8d9326cfe9af4c",
-   "rendered_price": "779.99",
-   "rendered_lot": 5,
-   "caption_instagram": "Contre-angle 1:5 (bague rouge) LED spray\nLot de 5 unités — 779,99 €\n\nDisponible sur Le Comptoir du Rotatif.\nPrix affiché pour le lot de 5 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #contreangle #instrumentsrotatifs",
-   "caption_facebook": "Contre-angle 1:5 (bague rouge) LED spray\nLot de 5 unités — 779,99 €\n\nDisponible sur Le Comptoir du Rotatif.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-   "format": "portrait",
-   "design": "A"
-  }
- },
- {
-  "uid": "2026-12-24-thu-story",
-  "date": "2026-12-24",
-  "time": "16:30",
-  "slot": "thu-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "turbine|turbine raccord rapide kavo led triple spray",
-  "reference": "10-turbines-raccord-rapide-kavo-led-triple-spray",
-  "category": "turbine",
-  "layout": "a-blanc-serif",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_22.png?v=1750332884",
-  "photo_source": "product",
-  "price": "4709.99",
-  "lot_size": 50,
-  "title": "Turbines raccord rapide KaVo – LED triple spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/10-turbines-raccord-rapide-kavo-led-triple-spray",
-  "payload": {
-   "image": "site/media/2026-12-24-thu-story.jpg",
-   "image_sha256": "1f66d229a73322288c0bdfc3b7733ac3dc6c855f409a72d8380d4b02e808389a",
-   "rendered_price": "4709.99",
-   "rendered_lot": 50,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2026-12-25-fri-post",
   "date": "2026-12-25",
   "time": "09:30",
@@ -465,6 +401,216 @@
    "caption_facebook": "",
    "format": "story",
    "design": "A"
+  }
+ },
+ {
+  "uid": "2026-12-26-sat-post",
+  "date": "2026-12-26",
+  "time": "09:30",
+  "slot": "sat-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray",
+  "reference": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+  "category": "contre-angle",
+  "layout": "studio-46",
+  "photo_url": "data/studio/pool/46.jpg",
+  "photo_source": "studio",
+  "price": "4529.99",
+  "lot_size": 50,
+  "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+  "payload": {
+   "studio": {
+    "id": 46,
+    "products": [
+     {
+      "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+      "price": "4529.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2026-12-26-sat-post.jpg",
+   "image_sha256": "addff2be890593cd51208fc2318ec573a09e0854dabe3bc6d73d2d2b30dddcfa",
+   "rendered_price": "4529.99",
+   "rendered_lot": 50,
+   "caption_instagram": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray\nLot de 50 — 4 529,99 € (soit 90,60 € l'unité)\n\nUne référence de notre sélection d'instruments rotatifs.\nPrix affiché pour le lot de 50 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #contreangle #instrumentsrotatifs",
+   "caption_facebook": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray\nLot de 50 — 4 529,99 € (soit 90,60 € l'unité)\n\nUne référence de notre sélection d'instruments rotatifs.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2026-12-29-tue-post",
+  "date": "2026-12-29",
+  "time": "09:30",
+  "slot": "tue-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "turbine|turbine raccord rapide kavo led triple spray",
+  "reference": "turbine",
+  "category": "turbine",
+  "layout": "studio-52",
+  "photo_url": "data/studio/pool/52.jpg",
+  "photo_source": "studio",
+  "price": "549.99",
+  "lot_size": 5,
+  "title": "Turbine raccord rapide KaVo – LED triple spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/turbine",
+  "payload": {
+   "studio": {
+    "id": 52,
+    "products": [
+     {
+      "handle": "turbine",
+      "price": "549.99",
+      "lot": 5
+     }
+    ]
+   },
+   "image": "site/media/2026-12-29-tue-post.jpg",
+   "image_sha256": "54713e637982a2b16182aaec6cc583274a70d7b9ee10437ecb248c7b385a7625",
+   "rendered_price": "549.99",
+   "rendered_lot": 5,
+   "caption_instagram": "Turbine raccord rapide KaVo – LED triple spray\nLot de 5 — 549,99 € (soit 110 € l'unité)\n\nLe lot qui dépanne.\nPrix affiché pour le lot de 5 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #turbinedentaire #instrumentsrotatifs",
+   "caption_facebook": "Turbine raccord rapide KaVo – LED triple spray\nLot de 5 — 549,99 € (soit 110 € l'unité)\n\nLe lot qui dépanne.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/turbine",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2026-12-30-wed-post",
+  "date": "2026-12-30",
+  "time": "09:30",
+  "slot": "wed-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "detartreur|détartreur compatible satelec dte san led",
+  "reference": "connection-satelec-dte",
+  "category": "detartreur",
+  "layout": "studio-85",
+  "photo_url": "data/studio/pool/85.jpg",
+  "photo_source": "studio",
+  "price": "349.99",
+  "lot_size": 5,
+  "title": "Détartreur compatible Satelec DTE sans LED",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/connection-satelec-dte",
+  "payload": {
+   "studio": {
+    "id": 85,
+    "products": [
+     {
+      "handle": "connection-satelec-dte",
+      "price": "349.99",
+      "lot": 5
+     }
+    ]
+   },
+   "image": "site/media/2026-12-30-wed-post.jpg",
+   "image_sha256": "772b1a0b6fdb3943666c30106681faca8dfe2a597e17968e04e66f13df03c143",
+   "rendered_price": "349.99",
+   "rendered_lot": 5,
+   "caption_instagram": "Détartreur compatible Satelec DTE sans LED\nLot de 5 — 349,99 € (soit 70 € l'unité)\n\nUn de plus ? Cinq de plus.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #detartreur #parodontie",
+   "caption_facebook": "Détartreur compatible Satelec DTE sans LED\nLot de 5 — 349,99 € (soit 70 € l'unité)\n\nUn de plus ? Cinq de plus.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/connection-satelec-dte",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2026-12-31-thu-post",
+  "date": "2026-12-31",
+  "time": "09:30",
+  "slot": "thu-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
+  "reference": "contre-angle-1-5-bague-rouge-led-spray",
+  "category": "contre-angle",
+  "layout": "studio-45",
+  "photo_url": "data/studio/pool/45.jpg",
+  "photo_source": "studio",
+  "price": "6779.99",
+  "lot_size": 50,
+  "title": "Contre-angles 1:5 (bague rouge) LED spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/contre-angle-1-5-bague-rouge-led-spray",
+  "payload": {
+   "studio": {
+    "id": 45,
+    "products": [
+     {
+      "handle": "contre-angle-1-5-bague-rouge-led-spray",
+      "price": "6779.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2026-12-31-thu-post.jpg",
+   "image_sha256": "6d4649fc96ff6bb3eb55dae51c7ddb88ce0c1b0897b09b4334b9d8e030708e78",
+   "rendered_price": "6779.99",
+   "rendered_lot": 50,
+   "caption_instagram": "Contre-angles 1:5 (bague rouge) LED spray\nLot de 50 — 6 779,99 € (soit 135,60 € l'unité)\n\nGrand lot, petit prix unitaire.\nPrix affiché pour le lot de 50 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #contreangle #instrumentsrotatifs",
+   "caption_facebook": "Contre-angles 1:5 (bague rouge) LED spray\nLot de 50 — 6 779,99 € (soit 135,60 € l'unité)\n\nGrand lot, petit prix unitaire.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/contre-angle-1-5-bague-rouge-led-spray",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-01-fri-post",
+  "date": "2027-01-01",
+  "time": "09:30",
+  "slot": "fri-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "detartreur|détartreur compatible ems woodpecker avec led",
+  "reference": "detatreur-comptatible-ems-woodpecker-avec-led",
+  "category": "detartreur",
+  "layout": "studio-51",
+  "photo_url": "data/studio/pool/51.jpg",
+  "photo_source": "studio",
+  "price": "3029.99",
+  "lot_size": 50,
+  "title": "Détartreurs compatibles EMS Woodpecker avec LED",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/detatreur-comptatible-ems-woodpecker-avec-led",
+  "payload": {
+   "studio": {
+    "id": 51,
+    "products": [
+     {
+      "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+      "price": "3029.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-01-fri-post.jpg",
+   "image_sha256": "6db27cf6292f4147f72b7faed7db147579fce47e00b684ab7908351af5e68fb7",
+   "rendered_price": "3029.99",
+   "rendered_lot": 50,
+   "caption_instagram": "Détartreurs compatibles EMS Woodpecker avec LED\nLot de 50 — 3 029,99 € (soit 60,60 € l'unité)\n\nVoir grand, payer moins l’unité.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #detartreur #parodontie",
+   "caption_facebook": "Détartreurs compatibles EMS Woodpecker avec LED\nLot de 50 — 3 029,99 € (soit 60,60 € l'unité)\n\nVoir grand, payer moins l’unité.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/detatreur-comptatible-ems-woodpecker-avec-led",
+   "format": "portrait",
+   "design": "studio"
   }
  }
 ]

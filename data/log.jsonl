@@ -326,3 +326,10 @@
 {"ts": "2026-12-24T09:32:08+01:00", "event": "publié", "uid": "2026-12-24-thu-post", "links": {"instagram": "https://www.instagram.com/p/DhUx7vLCf0a/", "facebook": "https://www.facebook.com/122121827061321317/posts/122124940185321317"}}
 {"ts": "2026-12-24T16:31:55+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-24T16:32:05+01:00", "event": "publié", "uid": "2026-12-24-thu-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4059300240272573136"}}
+{"ts": "2026-12-24T20:20:37+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-24T20:20:37+01:00", "event": "planifié", "uid": "2026-12-26-sat-post", "family": "product", "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray", "reason": ""}
+{"ts": "2026-12-24T20:20:37+01:00", "event": "planifié", "uid": "2026-12-29-tue-post", "family": "product", "title": "Turbine raccord rapide KaVo – LED triple spray", "reason": ""}
+{"ts": "2026-12-24T20:20:37+01:00", "event": "planifié", "uid": "2026-12-30-wed-post", "family": "product", "title": "Détartreur compatible Satelec DTE sans LED", "reason": ""}
+{"ts": "2026-12-24T20:20:37+01:00", "event": "planifié", "uid": "2026-12-31-thu-post", "family": "product", "title": "Contre-angles 1:5 (bague rouge) LED spray", "reason": ""}
+{"ts": "2026-12-24T20:20:37+01:00", "event": "planifié", "uid": "2027-01-01-fri-post", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker avec LED", "reason": ""}
+{"ts": "2026-12-24T20:20:37+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 9, "posts": 17, "stories": 40, "seuil_posts": 7}
