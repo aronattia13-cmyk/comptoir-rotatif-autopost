@@ -1,0 +1,137 @@
+{
+ "premier_lundi": "2027-01-04",
+ "publications": [
+  {
+   "id": "P01",
+   "jour": 0,
+   "heure": "12:30",
+   "pilier": "Marque",
+   "sujet": "Le matériel dentaire professionnel au juste prix",
+   "niveau": "vert",
+   "valide": false,
+   "media": "p01-juste-prix.jpg",
+   "texte": "Le Comptoir du Rotatif arrive sur LinkedIn.\n\nNotre idée tient en une ligne : le matériel dentaire professionnel au juste prix.\n\nNous nous adressons aux chirurgiens-dentistes, aux cabinets et aux centres dentaires. Les prix sont affichés, sans devis à demander. Acheter en quantité fait baisser le prix, et le catalogue va s’élargir.\n\nIci, nous parlerons surtout de votre quotidien : organiser les achats, tenir un budget, éviter la rupture un jour chargé.\n\nPar quel sujet voulez-vous commencer ?"
+  },
+  {
+   "id": "P02",
+   "jour": 2,
+   "heure": "12:30",
+   "pilier": "Organisation",
+   "sujet": "L’inventaire du cabinet en vingt minutes",
+   "niveau": "vert",
+   "valide": false,
+   "media": "",
+   "texte": "Que contient vraiment la réserve de votre cabinet ?\n\nUne méthode simple, à deux, en vingt minutes :\n\n1. Une personne ouvre les tiroirs, l’autre note. Pas de tri pendant le comptage.\n2. Trois colonnes suffisent : ce qui sert chaque jour, chaque mois, jamais.\n3. Pour la première colonne, notez la quantité sous laquelle vous êtes en difficulté.\n\nLa troisième colonne montre l’argent immobilisé. La première donne votre prochaine commande.\n\nQui s’en charge chez vous ?"
+  },
+  {
+   "id": "P03",
+   "jour": 4,
+   "heure": "12:30",
+   "pilier": "Achat",
+   "sujet": "Le prix affiché n’est pas le coût",
+   "niveau": "vert",
+   "valide": false,
+   "media": "p03-cout-reel.jpg",
+   "texte": "Deux fournisseurs, deux prix. Lequel coûte le moins cher ?\n\nAvant de répondre, ajoutez au prix affiché :\n\n- les frais de port\n- le temps passé à obtenir un devis\n- le délai de livraison, si vous devez vous dépanner entre-temps\n- les conditions de retour\n\nLe moins cher sur l’étiquette ne l’est pas toujours à l’arrivée.\n\nQuel est le coût caché que vous rencontrez le plus souvent ?"
+  },
+  {
+   "id": "P04",
+   "jour": 7,
+   "heure": "12:30",
+   "pilier": "Organisation",
+   "sujet": "Combien d’instruments par fauteuil : le calcul",
+   "niveau": "orange",
+   "valide": false,
+   "media": "p04-combien-par-fauteuil.pdf",
+   "texte": "Combien de turbines faut-il par fauteuil ?\n\nLa réponse dépend de trois durées que chaque cabinet peut relever en une journée : le cycle de stérilisation complet, l’attente avant l’autoclave et l’intervalle entre deux patients.\n\nLe calcul tient en une page. Refaites-le avec vos chiffres et dites-nous ce que vous obtenez."
+  },
+  {
+   "id": "P05",
+   "jour": 9,
+   "heure": "12:30",
+   "pilier": "Échange",
+   "sujet": "Qui passe les commandes dans votre cabinet ?",
+   "niveau": "vert",
+   "valide": false,
+   "media": "p05-qui-commande.jpg",
+   "texte": "Qui passe les commandes de matériel dans votre cabinet ?\n\nLe titulaire, entre deux patients ? L’assistante ? Une personne dédiée ? Tout le monde un peu ?\n\nEt surtout : comment cette personne sait-elle qu’il est temps de commander ?\n\nRacontez-nous votre organisation, elle peut servir à d’autres."
+  },
+  {
+   "id": "P06",
+   "jour": 11,
+   "heure": "12:30",
+   "pilier": "Achat",
+   "sujet": "Acheter en quantité : quand c’est utile, quand ça ne l’est pas",
+   "niveau": "vert",
+   "valide": false,
+   "media": "",
+   "texte": "Acheter en quantité fait baisser le prix unitaire. Ce n’est pas toujours une bonne affaire.\n\nC’est utile quand le matériel sert tous les jours, qu’il se conserve et que toute l’équipe utilise le même modèle.\n\nC’est une erreur quand le besoin est incertain, que la place manque ou que la quantité dépasse ce que vous utiliserez avant de changer d’équipement.\n\nUne question pour trancher : dans combien de mois aurai-je fini de m’en servir ?"
+  },
+  {
+   "id": "P07",
+   "jour": 14,
+   "heure": "12:30",
+   "pilier": "Organisation",
+   "sujet": "Ouvrir un fauteuil : partir de la date d’ouverture",
+   "niveau": "vert",
+   "valide": false,
+   "media": "p07-retroplanning.jpg",
+   "texte": "Vous ouvrez un fauteuil dans trois mois ? Partez de la date d’ouverture et remontez.\n\n- J-90 : liste complète du matériel, avec ce qui existe déjà au cabinet\n- J-60 : commandes aux délais les plus longs\n- J-30 : réception, contrôle, rangement\n- J-7 : une journée test avec l’équipe, sans patient\n\nC’est la journée test qui révèle ce que la liste a oublié.\n\nQu’est-ce qui vous a manqué le jour J ?"
+  },
+  {
+   "id": "P08",
+   "jour": 16,
+   "heure": "12:30",
+   "pilier": "Achat",
+   "sujet": "Réparer ou remplacer : quatre chiffres pour décider",
+   "niveau": "orange",
+   "valide": false,
+   "media": "",
+   "texte": "Réparer ou remplacer un instrument : quatre chiffres suffisent.\n\n1. Le devis de réparation, frais de port compris.\n2. Le nombre de jours sans l’instrument.\n3. La durée de garantie de la réparation.\n4. Le prix du neuf.\n\nSi le devis approche le prix du neuf, la question est tranchée. S’il en est loin et que votre stock absorbe l’absence, la réparation garde tout son sens.\n\nQuel était votre dernier devis ?"
+  },
+  {
+   "id": "P09",
+   "jour": 18,
+   "heure": "12:30",
+   "pilier": "Achat",
+   "sujet": "Budget matériel : trois enveloppes",
+   "niveau": "vert",
+   "valide": false,
+   "media": "p09-trois-enveloppes.jpg",
+   "texte": "Un budget matériel tient en trois enveloppes.\n\nLa première couvre le quotidien : ce qui se consomme et revient chaque mois.\nLa deuxième couvre le renouvellement : ce qui s’use et qu’il faudra remplacer un jour connu.\nLa troisième couvre l’imprévu : la panne du mardi matin.\n\nBeaucoup de budgets oublient la deuxième, et elle finit par vider la troisième.\n\nAvez-vous une ligne « renouvellement » dans vos comptes ?"
+  },
+  {
+   "id": "P10",
+   "jour": 21,
+   "heure": "12:30",
+   "pilier": "Marque",
+   "sujet": "Comment nous travaillons",
+   "niveau": "vert",
+   "valide": false,
+   "media": "",
+   "texte": "Trois choix que nous avons faits au Comptoir du Rotatif.\n\nLes prix sont affichés sur le site, pas dans un devis.\nNous vendons aux professionnels, et nos conditions sont pensées pour eux.\nUne vraie personne répond au téléphone, du lundi au vendredi, de 9 h à 18 h.\n\nQu’attendez-vous d’un fournisseur que vous ne trouvez pas aujourd’hui ?"
+  },
+  {
+   "id": "P11",
+   "jour": 23,
+   "heure": "12:30",
+   "pilier": "Organisation",
+   "sujet": "Moins de modèles, moins de problèmes",
+   "niveau": "vert",
+   "valide": false,
+   "media": "p11-standardiser.jpg",
+   "texte": "Combien de modèles différents pour un même usage dans votre cabinet ?\n\nRéduire ce nombre simplifie beaucoup de choses : une seule procédure d’entretien à transmettre, une seule référence à recommander, et un remplaçant qui trouve ses repères tout de suite.\n\nIl y a une limite : si tout dépend d’un seul modèle, prévoyez une réserve.\n\nChez vous, standardisé ou au goût de chacun ?"
+  },
+  {
+   "id": "P12",
+   "jour": 25,
+   "heure": "12:30",
+   "pilier": "Échange",
+   "sujet": "Quel équipement manque à un prix juste ?",
+   "niveau": "vert",
+   "valide": false,
+   "media": "",
+   "texte": "Notre catalogue va s’élargir. Nous préférons vous demander par où commencer.\n\nQuel matériel achetez-vous régulièrement en vous disant que le prix n’est pas justifié ?\n\nUne réponse d’un mot suffit. Nous lirons tout, et nous dirons ici ce que nous en avons retenu."
+  }
+ ]
+}

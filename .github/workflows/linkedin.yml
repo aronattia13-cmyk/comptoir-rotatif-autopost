@@ -1,0 +1,33 @@
+# Page LinkedIn via Buffer. Sans config/LINKEDIN_ENABLED : simulation, rien n'est envoyé.
+# Indépendant d'Instagram et de Facebook ; même groupe d'exécution pour ne pas écrire en même temps.
+name: LinkedIn
+on:
+  schedule:
+    - cron: "40 17 * * 0"        # dimanche soir : programme les 14 prochains jours
+  workflow_dispatch:
+    inputs:
+      commande:
+        type: choice
+        options: [etat, verifier, envoyer, mesures]
+        default: etat
+permissions:
+  contents: write
+concurrency: { group: comptoir-state, cancel-in-progress: false }
+jobs:
+  linkedin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - env:
+          PYTHONPATH: src
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_LINKEDIN_CHANNEL_ID: ${{ vars.BUFFER_LINKEDIN_CHANNEL_ID }}
+          AUTOPOST_PERSIST: git
+          COMMANDE: ${{ inputs.commande || 'envoyer' }}
+        run: python -m comptoir.linkedin "$COMMANDE"
+      - if: always()
+        run: bash scripts/enregistrer.sh "LinkedIn : suivi $(date -u +%F)"
