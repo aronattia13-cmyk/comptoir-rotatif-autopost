@@ -333,3 +333,7 @@
 {"ts": "2026-12-24T20:20:37+01:00", "event": "planifié", "uid": "2026-12-31-thu-post", "family": "product", "title": "Contre-angles 1:5 (bague rouge) LED spray", "reason": ""}
 {"ts": "2026-12-24T20:20:37+01:00", "event": "planifié", "uid": "2027-01-01-fri-post", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker avec LED", "reason": ""}
 {"ts": "2026-12-24T20:20:37+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 9, "posts": 17, "stories": 40, "seuil_posts": 7}
+{"ts": "2026-12-25T00:27:47+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-25T00:27:47+01:00", "event": "planifié", "uid": "2027-01-02-sat-post", "family": "product", "title": "Turbines raccord rapide KaVo – LED triple spray", "reason": ""}
+{"ts": "2026-12-25T00:27:47+01:00", "event": "planifié", "uid": "2027-01-02-sat-story", "family": "product", "title": "Contre-angles 1:5 (bague rouge) LED spray", "reason": ""}
+{"ts": "2026-12-25T00:27:47+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 15, "posts": 24, "stories": 53, "seuil_posts": 7}

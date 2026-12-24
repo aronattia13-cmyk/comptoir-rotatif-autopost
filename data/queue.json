@@ -612,5 +612,89 @@
    "format": "portrait",
    "design": "studio"
   }
+ },
+ {
+  "uid": "2027-01-02-sat-post",
+  "date": "2027-01-02",
+  "time": "09:30",
+  "slot": "sat-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "turbine|turbine raccord rapide kavo led triple spray",
+  "reference": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+  "category": "turbine",
+  "layout": "studio-54",
+  "photo_url": "data/studio/pool/54.jpg",
+  "photo_source": "studio",
+  "price": "4709.99",
+  "lot_size": 50,
+  "title": "Turbines raccord rapide KaVo – LED triple spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/10-turbines-raccord-rapide-kavo-led-triple-spray",
+  "payload": {
+   "studio": {
+    "id": 54,
+    "products": [
+     {
+      "handle": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+      "price": "4709.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-02-sat-post.jpg",
+   "image_sha256": "f21d539c76c83c5774b64ed277378529f8cc707450964e71bbb920416c51de2c",
+   "rendered_price": "4709.99",
+   "rendered_lot": 50,
+   "caption_instagram": "Turbines raccord rapide KaVo – LED triple spray\nLot de 50 — 4 709,99 € (soit 94,20 € l'unité)\n\nPensé pour les équipes.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #turbinedentaire #instrumentsrotatifs",
+   "caption_facebook": "Turbines raccord rapide KaVo – LED triple spray\nLot de 50 — 4 709,99 € (soit 94,20 € l'unité)\n\nPensé pour les équipes.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/10-turbines-raccord-rapide-kavo-led-triple-spray",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-02-sat-story",
+  "date": "2027-01-02",
+  "time": "16:30",
+  "slot": "sat-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
+  "reference": "contre-angle-1-5-bague-rouge-led-spray",
+  "category": "contre-angle",
+  "layout": "studio-162",
+  "photo_url": "data/studio/pool/162.jpg",
+  "photo_source": "studio",
+  "price": "6779.99",
+  "lot_size": 50,
+  "title": "Contre-angles 1:5 (bague rouge) LED spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/contre-angle-1-5-bague-rouge-led-spray",
+  "payload": {
+   "studio": {
+    "id": 162,
+    "products": [
+     {
+      "handle": "contre-angle-1-5-bague-rouge-led-spray",
+      "price": "6779.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-02-sat-story.jpg",
+   "image_sha256": "88584392f29ab472a556c3d9bf4c98bcfb0c2c1df157d27532fb162cdd71ce0b",
+   "rendered_price": "6779.99",
+   "rendered_lot": 50,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
+  }
  }
 ]
