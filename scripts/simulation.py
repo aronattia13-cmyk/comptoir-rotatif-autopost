@@ -146,9 +146,10 @@ class Monde:
         f = self.d / "data" / "queue.json"
         q = json.loads(f.read_text())
         for x in q:
-            img = self.d / (x.get("payload") or {}).get("image", "absent")
-            if x["status"] == "planned" and img.is_file():
-                x["payload"]["image_sha256"] = hashlib.sha256(img.read_bytes()).hexdigest()
+            for cle in ("image", "facebook_image"):
+                img = self.d / ((x.get("payload") or {}).get(cle) or "absent")
+                if x["status"] == "planned" and img.is_file():
+                    x["payload"][cle + "_sha256"] = hashlib.sha256(img.read_bytes()).hexdigest()
         f.write_text(json.dumps(q))
 
     def _rendu_factice(self, build):

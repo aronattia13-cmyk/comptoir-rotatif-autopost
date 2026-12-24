@@ -30,7 +30,7 @@ def _isolate_state(tmp_path, monkeypatch, images_studio):
     import json
     import os
     import shutil
-    from comptoir import bibliotheque, history, planner, run, studio
+    from comptoir import bibliotheque, history, planner, run, studio, whatsapp
     pool = tmp_path / "depot" / "data" / "studio"
     (pool / "pool").mkdir(parents=True)
     for f in images_studio.iterdir():
@@ -48,6 +48,8 @@ def _isolate_state(tmp_path, monkeypatch, images_studio):
     monkeypatch.setattr(planner, "SETTINGS", tmp_path / "settings.json")
     monkeypatch.setattr(bibliotheque, "ARCHIVE", tmp_path / "archives" / "posts.json")
     monkeypatch.delenv("AUTOPOST_PERSIST", raising=False)
+    monkeypatch.delenv("WHATSAPP_NUMBER", raising=False)
+    monkeypatch.setattr(whatsapp, "SETTINGS", tmp_path / "sans_numero.json")
     monkeypatch.setattr(run, "LIVE_FLAG", tmp_path / "LIVE_ENABLED")
     monkeypatch.setattr(run, "LOG", tmp_path / "log.jsonl")
     monkeypatch.setattr(run, "QUEUE", tmp_path / "queue.json")
