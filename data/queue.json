@@ -629,5 +629,83 @@
    "format": "story",
    "design": "studio"
   }
+ },
+ {
+  "uid": "2027-01-03-sun-post",
+  "date": "2027-01-03",
+  "time": "09:30",
+  "slot": "sun-post",
+  "family": "tip",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "studio-254",
+  "reference": "article",
+  "category": "article",
+  "layout": "studio-254",
+  "photo_url": "data/studio/pool/254.jpg",
+  "photo_source": "studio",
+  "price": "",
+  "lot_size": 0,
+  "title": "Raisonnez en flux, pas en stock.",
+  "body": "Le soin n’est qu’une étape dans le circuit d’un instrument. Il y a aussi la désinfection, le sachet, l’autoclave, le séchage, le stockage, la traçabilité.\n\nCompter ses instruments ne suffit donc pas. Il faut raisonner sur le circuit complet.",
+  "url": "",
+  "payload": {
+   "studio": {
+    "id": 254,
+    "products": []
+   },
+   "image": "site/media/2027-01-03-sun-post.jpg",
+   "image_sha256": "8f5d9402cfbefa2f0963f7c8ddbeee92f36e109d0f5e9e6f4d2783207ab5224a",
+   "rendered_price": "",
+   "rendered_lot": 0,
+   "caption_instagram": "Le soin n’est qu’une étape dans le circuit d’un instrument. Il y a aussi la désinfection, le sachet, l’autoclave, le séchage, le stockage, la traçabilité.\n\nCompter ses instruments ne suffit donc pas. Il faut raisonner sur le circuit complet.\n\nL'article complet : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #organisationcabinet #materieldentaire",
+   "caption_facebook": "Le soin n’est qu’une étape dans le circuit d’un instrument. Il y a aussi la désinfection, le sachet, l’autoclave, le séchage, le stockage, la traçabilité.\n\nCompter ses instruments ne suffit donc pas. Il faut raisonner sur le circuit complet.\n\nL'article complet : https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-03-sun-story",
+  "date": "2027-01-03",
+  "time": "16:30",
+  "slot": "sun-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray",
+  "reference": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+  "category": "contre-angle",
+  "layout": "studio-173",
+  "photo_url": "data/studio/pool/173.jpg",
+  "photo_source": "studio",
+  "price": "4529.99",
+  "lot_size": 50,
+  "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+  "payload": {
+   "studio": {
+    "id": 173,
+    "products": [
+     {
+      "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+      "price": "4529.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-03-sun-story.jpg",
+   "image_sha256": "12a3333d0fa3a9c4a27181748ab405c3cedc79aa37f45904b98307d87c1d9f46",
+   "rendered_price": "4529.99",
+   "rendered_lot": 50,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
+  }
  }
 ]

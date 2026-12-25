@@ -2024,5 +2024,37 @@
   "platforms": {},
   "price": "6779.99",
   "error": ""
+ },
+ {
+  "uid": "2027-01-03-sun-post",
+  "date": "2027-01-03",
+  "slot": "sun-post",
+  "family": "tip",
+  "surface": "post",
+  "subject": "studio-254",
+  "reference": "article",
+  "layout": "studio-254",
+  "photo": "data/studio/pool/254.jpg",
+  "category": "article",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
+ },
+ {
+  "uid": "2027-01-03-sun-story",
+  "date": "2027-01-03",
+  "slot": "sun-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray",
+  "reference": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
+  "layout": "studio-173",
+  "photo": "data/studio/pool/173.jpg",
+  "category": "contre-angle",
+  "status": "planned",
+  "platforms": {},
+  "price": "4529.99",
+  "error": ""
  }
 ]
