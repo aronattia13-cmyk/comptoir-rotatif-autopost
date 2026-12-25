@@ -1730,7 +1730,16 @@
   "photo": "",
   "category": "service",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-25T09:31:49+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2026-12-25T09:31:49+01:00"
+   }
+  },
   "price": "",
   "error": ""
  },

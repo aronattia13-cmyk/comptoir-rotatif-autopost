@@ -337,3 +337,5 @@
 {"ts": "2026-12-25T00:27:47+01:00", "event": "planifié", "uid": "2027-01-02-sat-post", "family": "product", "title": "Turbines raccord rapide KaVo – LED triple spray", "reason": ""}
 {"ts": "2026-12-25T00:27:47+01:00", "event": "planifié", "uid": "2027-01-02-sat-story", "family": "product", "title": "Contre-angles 1:5 (bague rouge) LED spray", "reason": ""}
 {"ts": "2026-12-25T00:27:47+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 15, "posts": 24, "stories": 53, "seuil_posts": 7}
+{"ts": "2026-12-25T09:31:49+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-25T09:31:49+01:00", "event": "posts archivés", "nombre": 1}
