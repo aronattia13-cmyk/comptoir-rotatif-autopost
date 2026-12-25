@@ -599,11 +599,19 @@
    "cle": "service|gravure-un-instrument",
    "uid": "2026-12-25-fri-post",
    "date": "2026-12-25",
-   "statut": "planned",
+   "statut": "published",
    "titre": "Un instrument, un collaborateur",
    "image": "site/media/2026-12-25-fri-post.jpg",
    "sha256": "1bcb26633633408ce9d721c70d3fcb05eb0ecda021ce5b66ef909923708d0abd",
-   "legende": "Un instrument, un collaborateur\n\nLa gravure personnalisée permet de savoir à qui revient chaque instrument rotatif.\n\nRenseignements sur WhatsApp : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #gravure #organisationcabinet"
+   "legende": "Un instrument, un collaborateur\n\nLa gravure personnalisée permet de savoir à qui revient chaque instrument rotatif.\n\nRenseignements sur WhatsApp : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #gravure #organisationcabinet",
+   "instagram": {
+    "id": "18216613294365033",
+    "lien": "https://www.instagram.com/p/DhXWvBKiahB/"
+   },
+   "facebook": {
+    "id": "1150324318158203_122125029177321317",
+    "lien": "https://www.facebook.com/122121827061321317/posts/122125029177321317"
+   }
   }
  ]
 }

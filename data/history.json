@@ -1729,15 +1729,18 @@
   "layout": "a-gravure-brume",
   "photo": "",
   "category": "service",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-25T09:31:49+01:00"
+    "status": "published",
+    "id": "18216613294365033",
+    "container": "17922315516550679",
+    "permalink": "https://www.instagram.com/p/DhXWvBKiahB/"
    },
    "facebook": {
-    "status": "reserve",
-    "ts": "2026-12-25T09:31:49+01:00"
+    "status": "published",
+    "id": "1150324318158203_122125029177321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122125029177321317"
    }
   },
   "price": "",

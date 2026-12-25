@@ -4,12 +4,6 @@
   {
    "family": "service",
    "reference": "gravure",
-   "layout": "a-gravure-brume",
-   "subject": "gravure-un-instrument"
-  },
-  {
-   "family": "service",
-   "reference": "gravure",
    "layout": "a-gravure-blanc",
    "subject": "gravure-equipe"
   },
