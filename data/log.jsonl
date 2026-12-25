@@ -341,3 +341,4 @@
 {"ts": "2026-12-25T09:31:49+01:00", "event": "posts archivés", "nombre": 1}
 {"ts": "2026-12-25T09:32:06+01:00", "event": "publié", "uid": "2026-12-25-fri-post", "links": {"instagram": "https://www.instagram.com/p/DhXWvBKiahB/", "facebook": "https://www.facebook.com/122121827061321317/posts/122125029177321317"}}
 {"ts": "2026-12-25T09:32:06+01:00", "event": "posts publiés retirés du stock", "creations": ["standard : 1"]}
+{"ts": "2026-12-25T16:31:48+01:00", "event": "mode", "mode": "live"}
