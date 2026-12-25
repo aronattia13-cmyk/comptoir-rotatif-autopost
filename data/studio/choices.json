@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:47:36+01:00",
+ "updated": "2026-12-25T08:52:47+01:00",
  "source": "Studio pub (base « choix »), synchronisé par la tâche planifiée de Claude",
  "choices": {
   "1": "dislike",
@@ -212,6 +212,27 @@
   "241": "like",
   "242": "dislike",
   "243": "dislike",
-  "244": "dislike"
+  "244": "dislike",
+  "245": "dislike",
+  "246": "dislike",
+  "247": "dislike",
+  "248": "like",
+  "249": "dislike",
+  "253": "dislike",
+  "254": "like",
+  "255": "like",
+  "256": "like",
+  "257": "dislike",
+  "258": "dislike",
+  "259": "dislike",
+  "260": "dislike",
+  "261": "dislike",
+  "262": "dislike",
+  "263": "dislike",
+  "264": "dislike",
+  "265": "dislike",
+  "266": "dislike",
+  "267": "dislike",
+  "268": "dislike"
  }
 }
