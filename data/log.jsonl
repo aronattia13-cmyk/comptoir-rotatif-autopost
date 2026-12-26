@@ -355,3 +355,5 @@
 {"ts": "2026-12-26T09:32:35+01:00", "event": "posts publiés retirés du stock", "creations": ["studio-46"]}
 {"ts": "2026-12-26T16:31:47+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-26T16:32:02+01:00", "event": "publié", "uid": "2026-12-26-sat-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4060749726194995549"}}
+{"ts": "2026-12-26T20:20:41+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-26T20:20:41+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 20, "posts": 28, "stories": 53, "seuil_posts": 7}

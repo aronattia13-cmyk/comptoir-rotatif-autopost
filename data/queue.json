@@ -1,37 +1,5 @@
 [
  {
-  "uid": "2026-12-26-sat-story",
-  "date": "2026-12-26",
-  "time": "16:30",
-  "slot": "sat-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
-  "reference": "contre-angle-1-5-bague-rouge-led-spray",
-  "category": "contre-angle",
-  "layout": "a-blanc-serif",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/Blue_Modern_Dental_Clinic_Logo_1563_x_203_px_700_x_700_px_1400_x_203_px_1400_x_203_px_500_x_300_px_700_x_500_px_700_x_400_px_700_x_350_px_700_x_300_px_700_x_200_px_700_x_200_p_10_bb3052b3-4600-48ed-aa48-863e699b0629.png?v=1750350666",
-  "photo_source": "product",
-  "price": "6779.99",
-  "lot_size": 50,
-  "title": "Contre-angles 1:5 (bague rouge) LED spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/contre-angle-1-5-bague-rouge-led-spray",
-  "payload": {
-   "image": "site/media/2026-12-26-sat-story.jpg",
-   "image_sha256": "1c9a2f921e8279a2fbf66a5a3d18607a8e2c412c4d6b5b65632ac983e54ff9e3",
-   "rendered_price": "6779.99",
-   "rendered_lot": 50,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2026-12-27-sun-post",
   "date": "2026-12-27",
   "time": "09:30",
@@ -334,48 +302,6 @@
    "caption_facebook": "",
    "format": "story",
    "design": "A"
-  }
- },
- {
-  "uid": "2026-12-26-sat-post",
-  "date": "2026-12-26",
-  "time": "09:30",
-  "slot": "sat-post",
-  "family": "product",
-  "surface": "post",
-  "facebook": true,
-  "status": "published",
-  "reason": "",
-  "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray",
-  "reference": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
-  "category": "contre-angle",
-  "layout": "studio-46",
-  "photo_url": "data/studio/pool/46.jpg",
-  "photo_source": "studio",
-  "price": "4529.99",
-  "lot_size": 50,
-  "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
-  "payload": {
-   "studio": {
-    "id": 46,
-    "products": [
-     {
-      "handle": "10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
-      "price": "4529.99",
-      "lot": 50
-     }
-    ]
-   },
-   "image": "site/media/2026-12-26-sat-post.jpg",
-   "image_sha256": "addff2be890593cd51208fc2318ec573a09e0854dabe3bc6d73d2d2b30dddcfa",
-   "rendered_price": "4529.99",
-   "rendered_lot": 50,
-   "caption_instagram": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray\nLot de 50 — 4 529,99 € (soit 90,60 € l'unité)\n\nUne référence de notre sélection d'instruments rotatifs.\nPrix affiché pour le lot de 50 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #contreangle #instrumentsrotatifs",
-   "caption_facebook": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray\nLot de 50 — 4 529,99 € (soit 90,60 € l'unité)\n\nUne référence de notre sélection d'instruments rotatifs.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/10-contre-angle-bague-bleue-1-1-40-000-tours-mn-led-simple-spray",
-   "format": "portrait",
-   "design": "studio"
   }
  },
  {
