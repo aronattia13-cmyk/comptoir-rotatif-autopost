@@ -993,7 +993,8 @@
    ],
    "caption": {},
    "sha256": "bb8bc3be3385f0ba62905ec8287a0ff2d305ec8e2a70288318be1370e38a1a7d",
-   "pack": "pack/01.json"
+   "pack": "pack/01.json",
+   "retire": "publié"
   },
   {
    "id": 47,

@@ -1924,15 +1924,18 @@
   "layout": "studio-46",
   "photo": "data/studio/pool/46.jpg",
   "category": "contre-angle",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-26T09:32:11+01:00"
+    "status": "published",
+    "id": "17919820281667377",
+    "container": "17922450759550679",
+    "permalink": "https://www.instagram.com/p/DhZ7ky-Hj0u/"
    },
    "facebook": {
-    "status": "reserve",
-    "ts": "2026-12-26T09:32:11+01:00"
+    "status": "published",
+    "id": "1150324318158203_122125114539321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122125114539321317"
    }
   },
   "price": "4529.99",
