@@ -349,3 +349,5 @@
 {"ts": "2026-12-26T00:26:01+01:00", "event": "planifié", "uid": "2027-01-03-sun-post", "family": "tip", "title": "Raisonnez en flux, pas en stock.", "reason": ""}
 {"ts": "2026-12-26T00:26:01+01:00", "event": "planifié", "uid": "2027-01-03-sun-story", "family": "product", "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray", "reason": ""}
 {"ts": "2026-12-26T00:26:01+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 20, "posts": 29, "stories": 53, "seuil_posts": 7}
+{"ts": "2026-12-26T09:32:11+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-26T09:32:11+01:00", "event": "posts archivés", "nombre": 1}
