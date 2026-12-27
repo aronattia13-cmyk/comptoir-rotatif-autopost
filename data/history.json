@@ -1831,11 +1831,13 @@
   "layout": "studio-13",
   "photo": "data/studio/pool/13.jpg",
   "category": "contre-angle",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-27T16:31:57+01:00"
+    "status": "published",
+    "id": "17959568700373301",
+    "container": "17922616386550679",
+    "permalink": "https://www.instagram.com/stories/lecomptoirdurotatif/4061474594862657804"
    }
   },
   "price": "529.99",
