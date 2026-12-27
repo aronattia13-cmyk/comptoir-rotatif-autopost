@@ -635,11 +635,19 @@
    "cle": "service|gravure-equipe",
    "uid": "2026-12-27-sun-post",
    "date": "2026-12-27",
-   "statut": "planned",
+   "statut": "published",
    "titre": "Vos instruments, identifiés",
    "image": "site/media/2026-12-27-sun-post.jpg",
    "sha256": "f7b057f4e8164e0dfbe8c35c379e55799befb5c95461e16c5f8724a9de2a9777",
-   "legende": "Vos instruments, identifiés\n\nPraticiens et assistants retrouvent facilement leurs propres instruments.\n\nRenseignements sur WhatsApp : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #gravure #organisationcabinet"
+   "legende": "Vos instruments, identifiés\n\nPraticiens et assistants retrouvent facilement leurs propres instruments.\n\nRenseignements sur WhatsApp : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #gravure #organisationcabinet",
+   "instagram": {
+    "id": "18098128631679907",
+    "lien": "https://www.instagram.com/p/DhcgWLwDp-H/"
+   },
+   "facebook": {
+    "id": "1150324318158203_122125193745321317",
+    "lien": "https://www.facebook.com/122121827061321317/posts/122125193745321317"
+   }
   }
  ]
 }
