@@ -2094,5 +2094,37 @@
   "platforms": {},
   "price": "4529.99",
   "error": ""
+ },
+ {
+  "uid": "2027-01-04-mon-post",
+  "date": "2027-01-04",
+  "slot": "mon-post",
+  "family": "service",
+  "surface": "post",
+  "subject": "studio-248",
+  "reference": "gravure",
+  "layout": "studio-248",
+  "photo": "data/studio/pool/248.jpg",
+  "category": "gravure",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
+ },
+ {
+  "uid": "2027-01-04-mon-story",
+  "date": "2027-01-04",
+  "slot": "mon-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "turbine|turbine raccord rapide kavo led triple spray",
+  "reference": "turbine",
+  "layout": "studio-17",
+  "photo": "data/studio/pool/17.jpg",
+  "category": "turbine",
+  "status": "planned",
+  "platforms": {},
+  "price": "549.99",
+  "error": ""
  }
 ]

@@ -1,82 +1,5 @@
 [
  {
-  "uid": "2026-12-27-sun-post",
-  "date": "2026-12-27",
-  "time": "09:30",
-  "slot": "sun-post",
-  "family": "service",
-  "surface": "post",
-  "facebook": true,
-  "status": "published",
-  "reason": "",
-  "subject": "gravure-equipe",
-  "reference": "gravure",
-  "category": "service",
-  "layout": "a-gravure-blanc",
-  "photo_url": "",
-  "photo_source": "typographic",
-  "price": "",
-  "lot_size": 0,
-  "title": "Vos instruments, identifiés",
-  "body": "Praticiens et assistants retrouvent facilement leurs propres instruments.",
-  "url": "",
-  "payload": {
-   "whatsapp_link": "https://wa.me/33695990096?text=Bonjour%2C%20je%20souhaite%20des%20renseignements%20sur%20la%20gravure%20personnalis%C3%A9e%20des%20instruments%20dentaires.",
-   "facebook_image": "site/media/2026-12-27-sun-post-fb.jpg",
-   "image": "site/media/2026-12-27-sun-post.jpg",
-   "image_sha256": "f7b057f4e8164e0dfbe8c35c379e55799befb5c95461e16c5f8724a9de2a9777",
-   "facebook_image_sha256": "f7b057f4e8164e0dfbe8c35c379e55799befb5c95461e16c5f8724a9de2a9777",
-   "rendered_price": "",
-   "rendered_lot": 0,
-   "caption_instagram": "Vos instruments, identifiés\n\nPraticiens et assistants retrouvent facilement leurs propres instruments.\n\nRenseignements sur WhatsApp : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #gravure #organisationcabinet",
-   "caption_facebook": "Vos instruments, identifiés\n\nPraticiens et assistants retrouvent facilement leurs propres instruments.\n\nRenseignements sur WhatsApp : https://wa.me/33695990096?text=Bonjour%2C%20je%20souhaite%20des%20renseignements%20sur%20la%20gravure%20personnalis%C3%A9e%20des%20instruments%20dentaires.",
-   "format": "portrait",
-   "design": "A"
-  }
- },
- {
-  "uid": "2026-12-27-sun-story",
-  "date": "2026-12-27",
-  "time": "16:30",
-  "slot": "sun-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray",
-  "reference": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
-  "category": "contre-angle",
-  "layout": "studio-13",
-  "photo_url": "data/studio/pool/13.jpg",
-  "photo_source": "studio",
-  "price": "529.99",
-  "lot_size": 5,
-  "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
-  "payload": {
-   "studio": {
-    "id": 13,
-    "products": [
-     {
-      "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
-      "price": "529.99",
-      "lot": 5
-     }
-    ]
-   },
-   "image": "site/media/2026-12-27-sun-story.jpg",
-   "image_sha256": "e0fcccf87b1d0ee3f9a2d4d93eb23e2e616ef0130edbf1330cabd53dcedfc2e6",
-   "rendered_price": "529.99",
-   "rendered_lot": 5,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "studio"
-  }
- },
- {
   "uid": "2026-12-28-mon-post",
   "date": "2026-12-28",
   "time": "09:30",
@@ -628,6 +551,94 @@
    "image_sha256": "12a3333d0fa3a9c4a27181748ab405c3cedc79aa37f45904b98307d87c1d9f46",
    "rendered_price": "4529.99",
    "rendered_lot": 50,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-04-mon-post",
+  "date": "2027-01-04",
+  "time": "09:30",
+  "slot": "mon-post",
+  "family": "service",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "studio-248",
+  "reference": "gravure",
+  "category": "gravure",
+  "layout": "studio-248",
+  "photo_url": "data/studio/pool/248.jpg",
+  "photo_source": "studio",
+  "price": "",
+  "lot_size": 0,
+  "title": "À moi.",
+  "body": "À moi.\n\nDeux mots que la gravure personnalisée dit à votre place, sur chacun de vos instruments.",
+  "url": "",
+  "payload": {
+   "studio": {
+    "id": 248,
+    "products": []
+   },
+   "image": "site/media/2027-01-04-mon-post.jpg",
+   "image_sha256": "2084b8423036db2e65083102f24e065d6621ebd67c0106f1fcc5abfca8edfd28",
+   "rendered_price": "",
+   "rendered_lot": 0,
+   "caption_instagram": "À moi.\n\nDeux mots que la gravure personnalisée dit à votre place, sur chacun de vos instruments.\n\nÉcrivez-nous sur WhatsApp : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #gravure #organisationcabinet",
+   "caption_facebook": "À moi.\n\nDeux mots que la gravure personnalisée dit à votre place, sur chacun de vos instruments.\n\nÉcrivez-nous sur WhatsApp : https://wa.me/33695990096?text=Bonjour%2C%20je%20souhaite%20des%20renseignements%20sur%20la%20gravure%20personnalis%C3%A9e%20des%20instruments%20dentaires.",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-04-mon-story",
+  "date": "2027-01-04",
+  "time": "16:30",
+  "slot": "mon-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "turbine|turbine raccord rapide kavo led triple spray",
+  "reference": "turbine",
+  "category": "turbine",
+  "layout": "studio-17",
+  "photo_url": "data/studio/pool/17.jpg",
+  "photo_source": "studio",
+  "price": "549.99",
+  "lot_size": 5,
+  "title": "Turbine raccord rapide KaVo – LED triple spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/turbine",
+  "payload": {
+   "studio": {
+    "id": 17,
+    "products": [
+     {
+      "handle": "turbine",
+      "price": "549.99",
+      "lot": 5
+     },
+     {
+      "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+      "price": "779.99",
+      "lot": 5
+     },
+     {
+      "handle": "connection-satelec-dte-avec-led",
+      "price": "349.99",
+      "lot": 5
+     }
+    ]
+   },
+   "image": "site/media/2027-01-04-mon-story.jpg",
+   "image_sha256": "f98d4a52bab0c85dcc20413a90911db792db699d6c20eb280d87c30ab0c2a445",
+   "rendered_price": "549.99",
+   "rendered_lot": 5,
    "caption_instagram": "",
    "caption_facebook": "",
    "format": "story",
