@@ -1804,7 +1804,16 @@
   "photo": "",
   "category": "service",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-27T09:32:01+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2026-12-27T09:32:01+01:00"
+   }
+  },
   "price": "",
   "error": ""
  },

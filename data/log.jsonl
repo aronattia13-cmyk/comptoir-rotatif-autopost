@@ -359,3 +359,5 @@
 {"ts": "2026-12-26T20:20:41+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 20, "posts": 28, "stories": 53, "seuil_posts": 7}
 {"ts": "2026-12-26T23:47:18+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-12-26T23:47:18+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 20, "posts": 28, "stories": 53, "seuil_posts": 7}
+{"ts": "2026-12-27T09:32:01+01:00", "event": "mode", "mode": "live"}
+{"ts": "2026-12-27T09:32:01+01:00", "event": "posts archivés", "nombre": 1}
