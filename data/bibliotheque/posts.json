@@ -1,11 +1,4 @@
 {
  "note": "Posts standard validés et jamais publiés au 21/12/2026. Une fois publiés, ils passent dans data/archives/posts.json. Les 14 variantes jamais créées sont abandonnées.",
- "pieces": [
-  {
-   "family": "product",
-   "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
-   "layout": "a-brume",
-   "subject": "detartreur|détartreur compatible ems woodpecker san led"
-  }
- ]
+ "pieces": []
 }

@@ -373,3 +373,5 @@
 {"ts": "2026-12-27T23:51:54+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 19, "posts": 27, "stories": 53, "seuil_posts": 7}
 {"ts": "2026-12-28T09:32:13+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-28T09:32:13+01:00", "event": "posts archivés", "nombre": 1}
+{"ts": "2026-12-28T09:32:30+01:00", "event": "publié", "uid": "2026-12-28-mon-post", "links": {"instagram": "https://www.instagram.com/p/DhfFKmKl0WH/", "facebook": "https://www.facebook.com/122121827061321317/posts/122125287429321317"}}
+{"ts": "2026-12-28T09:32:30+01:00", "event": "posts publiés retirés du stock", "creations": ["standard : 1"]}
