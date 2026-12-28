@@ -1882,11 +1882,13 @@
   "layout": "studio-14",
   "photo": "data/studio/pool/14.jpg",
   "category": "turbine",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-28T16:31:47+01:00"
+    "status": "published",
+    "id": "18137667007775530",
+    "container": "17922747324550679",
+    "permalink": "https://www.instagram.com/stories/lecomptoirdurotatif/4062199275635582959"
    }
   },
   "price": "549.99",
