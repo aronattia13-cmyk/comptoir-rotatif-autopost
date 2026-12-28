@@ -2145,5 +2145,37 @@
   "platforms": {},
   "price": "549.99",
   "error": ""
+ },
+ {
+  "uid": "2027-01-05-tue-post",
+  "date": "2027-01-05",
+  "slot": "tue-post",
+  "family": "product",
+  "surface": "post",
+  "subject": "detartreur|détartreur compatible satelec dte avec led",
+  "reference": "detartreur-comptatible-satelec-dte-avec-led",
+  "layout": "studio-47",
+  "photo": "data/studio/pool/47.jpg",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "3029.99",
+  "error": ""
+ },
+ {
+  "uid": "2027-01-05-tue-story",
+  "date": "2027-01-05",
+  "slot": "tue-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "detartreur|détartreur compatible ems woodpecker avec led",
+  "reference": "detatreur-comptatible-ems-woodpecker-avec-led",
+  "layout": "studio-152",
+  "photo": "data/studio/pool/152.jpg",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "3029.99",
+  "error": ""
  }
 ]

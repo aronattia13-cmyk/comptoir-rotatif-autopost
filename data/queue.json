@@ -1,94 +1,5 @@
 [
  {
-  "uid": "2026-12-28-mon-post",
-  "date": "2026-12-28",
-  "time": "09:30",
-  "slot": "mon-post",
-  "family": "product",
-  "surface": "post",
-  "facebook": true,
-  "status": "published",
-  "reason": "",
-  "subject": "detartreur|détartreur compatible ems woodpecker san led",
-  "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
-  "category": "detartreur",
-  "layout": "a-brume",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur3_2.png?v=1750332586",
-  "photo_source": "product",
-  "price": "3029.99",
-  "lot_size": 50,
-  "title": "Détartreurs compatibles EMS Woodpecker sans LED",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/10-detartreurs-compatibles-ems-woodpecker-sans-led",
-  "payload": {
-   "image": "site/media/2026-12-28-mon-post.jpg",
-   "image_sha256": "76cac58a7183c9840de218730a0909931fbde67db13374967fbe1dad2930a1c1",
-   "rendered_price": "3029.99",
-   "rendered_lot": 50,
-   "caption_instagram": "Détartreurs compatibles EMS Woodpecker sans LED\nLot de 50 unités — 3 029,99 €\n\nÀ retrouver dans notre catalogue.\nPrix affiché pour le lot de 50 unités.\nUn format adapté aux cabinets multi-praticiens et aux centres dentaires.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #detartreur #parodontie",
-   "caption_facebook": "Détartreurs compatibles EMS Woodpecker sans LED\nLot de 50 unités — 3 029,99 €\n\nÀ retrouver dans notre catalogue.\nPrix affiché pour le lot de 50 unités.\nUn format adapté aux cabinets multi-praticiens et aux centres dentaires.\n\nFiche produit : https://lecomptoirdurotatif.com/products/10-detartreurs-compatibles-ems-woodpecker-sans-led",
-   "format": "portrait",
-   "design": "A"
-  }
- },
- {
-  "uid": "2026-12-28-mon-story",
-  "date": "2026-12-28",
-  "time": "16:30",
-  "slot": "mon-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "turbine|turbine raccord rapide kavo led triple spray",
-  "reference": "turbine",
-  "category": "turbine",
-  "layout": "studio-14",
-  "photo_url": "data/studio/pool/14.jpg",
-  "photo_source": "studio",
-  "price": "549.99",
-  "lot_size": 5,
-  "title": "Turbine raccord rapide KaVo – LED triple spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/turbine",
-  "payload": {
-   "studio": {
-    "id": 14,
-    "products": [
-     {
-      "handle": "turbine",
-      "price": "549.99",
-      "lot": 5
-     },
-     {
-      "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
-      "price": "779.99",
-      "lot": 5
-     },
-     {
-      "handle": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
-      "price": "529.99",
-      "lot": 5
-     },
-     {
-      "handle": "connection-satelec-dte-avec-led",
-      "price": "349.99",
-      "lot": 5
-     }
-    ]
-   },
-   "image": "site/media/2026-12-28-mon-story.jpg",
-   "image_sha256": "fd980ec85f5a4a3523ddbb832930c32f08ea32e1766cc2b10a385b089818f3a4",
-   "rendered_price": "549.99",
-   "rendered_lot": 5,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "studio"
-  }
- },
- {
   "uid": "2026-12-29-tue-story",
   "date": "2026-12-29",
   "time": "16:30",
@@ -639,6 +550,90 @@
    "image_sha256": "f98d4a52bab0c85dcc20413a90911db792db699d6c20eb280d87c30ab0c2a445",
    "rendered_price": "549.99",
    "rendered_lot": 5,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-05-tue-post",
+  "date": "2027-01-05",
+  "time": "09:30",
+  "slot": "tue-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "detartreur|détartreur compatible satelec dte avec led",
+  "reference": "detartreur-comptatible-satelec-dte-avec-led",
+  "category": "detartreur",
+  "layout": "studio-47",
+  "photo_url": "data/studio/pool/47.jpg",
+  "photo_source": "studio",
+  "price": "3029.99",
+  "lot_size": 50,
+  "title": "Détartreurs compatibles Satelec DTE avec LED",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/detartreur-comptatible-satelec-dte-avec-led",
+  "payload": {
+   "studio": {
+    "id": 47,
+    "products": [
+     {
+      "handle": "detartreur-comptatible-satelec-dte-avec-led",
+      "price": "3029.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-05-tue-post.jpg",
+   "image_sha256": "249355524ae0980dafeeb6feb46ecc32cf55cf89b199f09b550ae73c19b6cfb8",
+   "rendered_price": "3029.99",
+   "rendered_lot": 50,
+   "caption_instagram": "Détartreurs compatibles Satelec DTE avec LED\nLot de 50 — 3 029,99 € (soit 60,60 € l'unité)\n\nGardez votre générateur.\nPrix affiché pour le lot de 50 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #detartreur #parodontie",
+   "caption_facebook": "Détartreurs compatibles Satelec DTE avec LED\nLot de 50 — 3 029,99 € (soit 60,60 € l'unité)\n\nGardez votre générateur.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/detartreur-comptatible-satelec-dte-avec-led",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-05-tue-story",
+  "date": "2027-01-05",
+  "time": "16:30",
+  "slot": "tue-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "detartreur|détartreur compatible ems woodpecker avec led",
+  "reference": "detatreur-comptatible-ems-woodpecker-avec-led",
+  "category": "detartreur",
+  "layout": "studio-152",
+  "photo_url": "data/studio/pool/152.jpg",
+  "photo_source": "studio",
+  "price": "3029.99",
+  "lot_size": 50,
+  "title": "Détartreurs compatibles EMS Woodpecker avec LED",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/detatreur-comptatible-ems-woodpecker-avec-led",
+  "payload": {
+   "studio": {
+    "id": 152,
+    "products": [
+     {
+      "handle": "detatreur-comptatible-ems-woodpecker-avec-led",
+      "price": "3029.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-05-tue-story.jpg",
+   "image_sha256": "4fec89f17e3feb009d4a889cbcf1d66c22f977ebfe5c20eb8eeb00f89ab477d7",
+   "rendered_price": "3029.99",
+   "rendered_lot": 50,
    "caption_instagram": "",
    "caption_facebook": "",
    "format": "story",
