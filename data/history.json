@@ -1855,7 +1855,16 @@
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur3_2.png?v=1750332586",
   "category": "detartreur",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-28T09:32:13+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2026-12-28T09:32:13+01:00"
+   }
+  },
   "price": "3029.99",
   "error": ""
  },
