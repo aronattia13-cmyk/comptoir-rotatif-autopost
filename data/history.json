@@ -1998,7 +1998,16 @@
   "photo": "data/studio/pool/52.jpg",
   "category": "turbine",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-29T09:31:52+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2026-12-29T09:31:52+01:00"
+   }
+  },
   "price": "549.99",
   "error": ""
  },
