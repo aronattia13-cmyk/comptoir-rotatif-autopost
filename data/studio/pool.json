@@ -1108,7 +1108,8 @@
     "headline": "Le lot qui dépanne."
    },
    "sha256": "b77fd3fd82cc2cc6111cc6af666185350b6e41baca010a99873769b0b3884cdf",
-   "pack": "pack/01.json"
+   "pack": "pack/01.json",
+   "retire": "publié"
   },
   {
    "id": 53,

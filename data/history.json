@@ -1997,15 +1997,18 @@
   "layout": "studio-52",
   "photo": "data/studio/pool/52.jpg",
   "category": "turbine",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-29T09:31:52+01:00"
+    "status": "published",
+    "id": "18141271006654506",
+    "container": "17922829413550679",
+    "permalink": "https://www.instagram.com/p/Dhhp62djcQz/"
    },
    "facebook": {
-    "status": "reserve",
-    "ts": "2026-12-29T09:31:52+01:00"
+    "status": "published",
+    "id": "1150324318158203_122125368825321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122125368825321317"
    }
   },
   "price": "549.99",
