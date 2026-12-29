@@ -2177,5 +2177,37 @@
   "platforms": {},
   "price": "3029.99",
   "error": ""
+ },
+ {
+  "uid": "2027-01-06-wed-post",
+  "date": "2027-01-06",
+  "slot": "wed-post",
+  "family": "product",
+  "surface": "post",
+  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
+  "reference": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+  "layout": "studio-50",
+  "photo": "data/studio/pool/50.jpg",
+  "category": "contre-angle",
+  "status": "planned",
+  "platforms": {},
+  "price": "779.99",
+  "error": ""
+ },
+ {
+  "uid": "2027-01-06-wed-story",
+  "date": "2027-01-06",
+  "slot": "wed-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "detartreur|détartreur compatible satelec dte avec led",
+  "reference": "detartreur-comptatible-satelec-dte-avec-led",
+  "layout": "studio-157",
+  "photo": "data/studio/pool/157.jpg",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "3029.99",
+  "error": ""
  }
 ]

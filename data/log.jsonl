@@ -381,3 +381,7 @@
 {"ts": "2026-12-28T20:20:34+01:00", "event": "planifié", "uid": "2027-01-05-tue-post", "family": "product", "title": "Détartreurs compatibles Satelec DTE avec LED", "reason": ""}
 {"ts": "2026-12-28T20:20:34+01:00", "event": "planifié", "uid": "2027-01-05-tue-story", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker avec LED", "reason": ""}
 {"ts": "2026-12-28T20:20:35+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 18, "posts": 26, "stories": 53, "seuil_posts": 7}
+{"ts": "2026-12-29T03:24:10+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-29T03:24:10+01:00", "event": "planifié", "uid": "2027-01-06-wed-post", "family": "product", "title": "Contre-angle 1:5 (bague rouge) LED spray", "reason": ""}
+{"ts": "2026-12-29T03:24:10+01:00", "event": "planifié", "uid": "2027-01-06-wed-story", "family": "product", "title": "Détartreurs compatibles Satelec DTE avec LED", "reason": ""}
+{"ts": "2026-12-29T03:24:10+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 17, "posts": 26, "stories": 53, "seuil_posts": 7}

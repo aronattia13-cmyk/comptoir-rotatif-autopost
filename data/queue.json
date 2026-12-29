@@ -639,5 +639,89 @@
    "format": "story",
    "design": "studio"
   }
+ },
+ {
+  "uid": "2027-01-06-wed-post",
+  "date": "2027-01-06",
+  "time": "09:30",
+  "slot": "wed-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
+  "reference": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+  "category": "contre-angle",
+  "layout": "studio-50",
+  "photo_url": "data/studio/pool/50.jpg",
+  "photo_source": "studio",
+  "price": "779.99",
+  "lot_size": 5,
+  "title": "Contre-angle 1:5 (bague rouge) LED spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+  "payload": {
+   "studio": {
+    "id": 50,
+    "products": [
+     {
+      "handle": "nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+      "price": "779.99",
+      "lot": 5
+     }
+    ]
+   },
+   "image": "site/media/2027-01-06-wed-post.jpg",
+   "image_sha256": "29d331b489e2179a2acff1c45bc9f6679563c087bed5dcaee9069252642ec34d",
+   "rendered_price": "779.99",
+   "rendered_lot": 5,
+   "caption_instagram": "Contre-angle 1:5 (bague rouge) LED spray\nLot de 5 — 779,99 € (soit 156 € l'unité)\n\nCinq prêts à servir.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #contreangle #instrumentsrotatifs",
+   "caption_facebook": "Contre-angle 1:5 (bague rouge) LED spray\nLot de 5 — 779,99 € (soit 156 € l'unité)\n\nCinq prêts à servir.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/nsk-style-dentaire-1-5-augmentation-piece-a-main-contre-angle-fiber-lumiere-led-tete-standard-ajustement-ti-max-x95l-cartouche-rotor",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-06-wed-story",
+  "date": "2027-01-06",
+  "time": "16:30",
+  "slot": "wed-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "detartreur|détartreur compatible satelec dte avec led",
+  "reference": "detartreur-comptatible-satelec-dte-avec-led",
+  "category": "detartreur",
+  "layout": "studio-157",
+  "photo_url": "data/studio/pool/157.jpg",
+  "photo_source": "studio",
+  "price": "3029.99",
+  "lot_size": 50,
+  "title": "Détartreurs compatibles Satelec DTE avec LED",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/detartreur-comptatible-satelec-dte-avec-led",
+  "payload": {
+   "studio": {
+    "id": 157,
+    "products": [
+     {
+      "handle": "detartreur-comptatible-satelec-dte-avec-led",
+      "price": "3029.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-06-wed-story.jpg",
+   "image_sha256": "75e97414dcb95726f481285d70c42495b4374ae028f78f9eb69c8dc635e9c6eb",
+   "rendered_price": "3029.99",
+   "rendered_lot": 50,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
+  }
  }
 ]
