@@ -1733,7 +1733,8 @@
     "headline": "Un de plus ? Cinq de plus."
    },
    "sha256": "40184b56f09f3d85d5fcd1ad8090a97fbd3e01c6476d666c5f741dc1cb7fdaf4",
-   "pack": "pack/05.json"
+   "pack": "pack/05.json",
+   "retire": "publié"
   },
   {
    "id": 86,

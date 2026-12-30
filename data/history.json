@@ -2032,15 +2032,18 @@
   "layout": "studio-85",
   "photo": "data/studio/pool/85.jpg",
   "category": "detartreur",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-30T09:32:06+01:00"
+    "status": "published",
+    "id": "18356651890254397",
+    "container": "17922949827550679",
+    "permalink": "https://www.instagram.com/p/DhkOvjhj5Jb/"
    },
    "facebook": {
-    "status": "reserve",
-    "ts": "2026-12-30T09:32:06+01:00"
+    "status": "published",
+    "id": "1150324318158203_122125451175321317",
+    "permalink": "https://www.facebook.com/122121827061321317/posts/122125451175321317"
    }
   },
   "price": "349.99",
