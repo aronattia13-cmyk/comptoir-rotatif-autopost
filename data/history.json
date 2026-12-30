@@ -2033,7 +2033,16 @@
   "photo": "data/studio/pool/85.jpg",
   "category": "detartreur",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-30T09:32:06+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2026-12-30T09:32:06+01:00"
+   }
+  },
   "price": "349.99",
   "error": ""
  },
