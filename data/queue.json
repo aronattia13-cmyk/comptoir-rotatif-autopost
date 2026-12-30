@@ -639,5 +639,89 @@
    "format": "story",
    "design": "studio"
   }
+ },
+ {
+  "uid": "2027-01-07-thu-post",
+  "date": "2027-01-07",
+  "time": "09:30",
+  "slot": "thu-post",
+  "family": "product",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "detartreur|détartreur compatible ems woodpecker san led",
+  "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+  "category": "detartreur",
+  "layout": "studio-49",
+  "photo_url": "data/studio/pool/49.jpg",
+  "photo_source": "studio",
+  "price": "3029.99",
+  "lot_size": 50,
+  "title": "Détartreurs compatibles EMS Woodpecker sans LED",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/10-detartreurs-compatibles-ems-woodpecker-sans-led",
+  "payload": {
+   "studio": {
+    "id": 49,
+    "products": [
+     {
+      "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+      "price": "3029.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-07-thu-post.jpg",
+   "image_sha256": "360f4fe1ce3eacca58a17900f74e94d4b279fdb43b8c3482abe21fd53e2eede2",
+   "rendered_price": "3029.99",
+   "rendered_lot": 50,
+   "caption_instagram": "Détartreurs compatibles EMS Woodpecker sans LED\nLot de 50 — 3 029,99 € (soit 60,60 € l'unité)\n\nGrand cabinet, grand lot.\nPrix affiché pour le lot de 50 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #detartreur #parodontie",
+   "caption_facebook": "Détartreurs compatibles EMS Woodpecker sans LED\nLot de 50 — 3 029,99 € (soit 60,60 € l'unité)\n\nGrand cabinet, grand lot.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/10-detartreurs-compatibles-ems-woodpecker-sans-led",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-07-thu-story",
+  "date": "2027-01-07",
+  "time": "16:30",
+  "slot": "thu-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "detartreur|détartreur compatible ems woodpecker san led",
+  "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+  "category": "detartreur",
+  "layout": "studio-168",
+  "photo_url": "data/studio/pool/168.jpg",
+  "photo_source": "studio",
+  "price": "3029.99",
+  "lot_size": 50,
+  "title": "Détartreurs compatibles EMS Woodpecker sans LED",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/10-detartreurs-compatibles-ems-woodpecker-sans-led",
+  "payload": {
+   "studio": {
+    "id": 168,
+    "products": [
+     {
+      "handle": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+      "price": "3029.99",
+      "lot": 50
+     }
+    ]
+   },
+   "image": "site/media/2027-01-07-thu-story.jpg",
+   "image_sha256": "19845ff57fc7533d4d18d266a86a8235ded6e270b803560d1961e189d31dffc4",
+   "rendered_price": "3029.99",
+   "rendered_lot": 50,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
+  }
  }
 ]

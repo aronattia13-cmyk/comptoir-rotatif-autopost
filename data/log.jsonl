@@ -393,3 +393,7 @@
 {"ts": "2026-12-29T16:32:10+01:00", "event": "publié", "uid": "2026-12-29-tue-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4062924143843123868"}}
 {"ts": "2026-12-29T20:20:39+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-12-29T20:20:39+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 17, "posts": 25, "stories": 53, "seuil_posts": 7}
+{"ts": "2026-12-30T01:37:06+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-30T01:37:06+01:00", "event": "planifié", "uid": "2027-01-07-thu-post", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker sans LED", "reason": ""}
+{"ts": "2026-12-30T01:37:06+01:00", "event": "planifié", "uid": "2027-01-07-thu-story", "family": "product", "title": "Détartreurs compatibles EMS Woodpecker sans LED", "reason": ""}
+{"ts": "2026-12-30T01:37:06+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 16, "posts": 25, "stories": 53, "seuil_posts": 7}

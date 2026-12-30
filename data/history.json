@@ -2228,5 +2228,37 @@
   "platforms": {},
   "price": "3029.99",
   "error": ""
+ },
+ {
+  "uid": "2027-01-07-thu-post",
+  "date": "2027-01-07",
+  "slot": "thu-post",
+  "family": "product",
+  "surface": "post",
+  "subject": "detartreur|détartreur compatible ems woodpecker san led",
+  "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+  "layout": "studio-49",
+  "photo": "data/studio/pool/49.jpg",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "3029.99",
+  "error": ""
+ },
+ {
+  "uid": "2027-01-07-thu-story",
+  "date": "2027-01-07",
+  "slot": "thu-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "detartreur|détartreur compatible ems woodpecker san led",
+  "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
+  "layout": "studio-168",
+  "photo": "data/studio/pool/168.jpg",
+  "category": "detartreur",
+  "status": "planned",
+  "platforms": {},
+  "price": "3029.99",
+  "error": ""
  }
 ]
