@@ -1929,7 +1929,12 @@
   "photo": "",
   "category": "service",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-30T16:31:47+01:00"
+   }
+  },
   "price": "",
   "error": ""
  },
