@@ -1,38 +1,5 @@
 [
  {
-  "uid": "2026-12-30-wed-story",
-  "date": "2026-12-30",
-  "time": "16:30",
-  "slot": "wed-story",
-  "family": "service",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "gravure-identifier",
-  "reference": "gravure",
-  "category": "service",
-  "layout": "a-gravure-blanc",
-  "photo_url": "",
-  "photo_source": "typographic",
-  "price": "",
-  "lot_size": 0,
-  "title": "Gravure personnalisée de vos instruments",
-  "body": "Identifiez en un coup d'œil les instruments attribués à chaque collaborateur du cabinet.",
-  "url": "",
-  "payload": {
-   "whatsapp_link": "https://wa.me/33695990096?text=Bonjour%2C%20je%20souhaite%20des%20renseignements%20sur%20la%20gravure%20personnalis%C3%A9e%20des%20instruments%20dentaires.",
-   "image": "site/media/2026-12-30-wed-story.jpg",
-   "image_sha256": "323fd913c4a6545270263cb8a486f86fae170ed4ab4f35ba648ccfe8f89f50f2",
-   "rendered_price": "",
-   "rendered_lot": 0,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2026-12-31-thu-story",
   "date": "2026-12-31",
   "time": "16:30",
@@ -94,48 +61,6 @@
    "caption_facebook": "",
    "format": "story",
    "design": "A"
-  }
- },
- {
-  "uid": "2026-12-30-wed-post",
-  "date": "2026-12-30",
-  "time": "09:30",
-  "slot": "wed-post",
-  "family": "product",
-  "surface": "post",
-  "facebook": true,
-  "status": "published",
-  "reason": "",
-  "subject": "detartreur|détartreur compatible satelec dte san led",
-  "reference": "connection-satelec-dte",
-  "category": "detartreur",
-  "layout": "studio-85",
-  "photo_url": "data/studio/pool/85.jpg",
-  "photo_source": "studio",
-  "price": "349.99",
-  "lot_size": 5,
-  "title": "Détartreur compatible Satelec DTE sans LED",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/connection-satelec-dte",
-  "payload": {
-   "studio": {
-    "id": 85,
-    "products": [
-     {
-      "handle": "connection-satelec-dte",
-      "price": "349.99",
-      "lot": 5
-     }
-    ]
-   },
-   "image": "site/media/2026-12-30-wed-post.jpg",
-   "image_sha256": "772b1a0b6fdb3943666c30106681faca8dfe2a597e17968e04e66f13df03c143",
-   "rendered_price": "349.99",
-   "rendered_lot": 5,
-   "caption_instagram": "Détartreur compatible Satelec DTE sans LED\nLot de 5 — 349,99 € (soit 70 € l'unité)\n\nUn de plus ? Cinq de plus.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #detartreur #parodontie",
-   "caption_facebook": "Détartreur compatible Satelec DTE sans LED\nLot de 5 — 349,99 € (soit 70 € l'unité)\n\nUn de plus ? Cinq de plus.\nPrix affiché pour le lot de 5 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/connection-satelec-dte",
-   "format": "portrait",
-   "design": "studio"
   }
  },
  {
