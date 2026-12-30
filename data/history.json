@@ -1928,11 +1928,13 @@
   "layout": "a-gravure-blanc",
   "photo": "",
   "category": "service",
-  "status": "planned",
+  "status": "published",
   "platforms": {
    "instagram": {
-    "status": "reserve",
-    "ts": "2026-12-30T16:31:47+01:00"
+    "status": "published",
+    "id": "18104029523660456",
+    "container": "17923004976550679",
+    "permalink": "https://www.instagram.com/stories/lecomptoirdurotatif/4063648829278757363"
    }
   },
   "price": "",
