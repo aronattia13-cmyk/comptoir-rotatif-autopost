@@ -2279,5 +2279,37 @@
   "platforms": {},
   "price": "3029.99",
   "error": ""
+ },
+ {
+  "uid": "2027-01-08-fri-post",
+  "date": "2027-01-08",
+  "slot": "fri-post",
+  "family": "product",
+  "surface": "post",
+  "subject": "turbine|turbine raccord rapide kavo led triple spray",
+  "reference": "10-turbines-raccord-rapide-kavo-led-triple-spray",
+  "layout": "studio-61",
+  "photo": "data/studio/pool/61.jpg",
+  "category": "turbine",
+  "status": "planned",
+  "platforms": {},
+  "price": "4709.99",
+  "error": ""
+ },
+ {
+  "uid": "2027-01-08-fri-story",
+  "date": "2027-01-08",
+  "slot": "fri-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "contre-angle|contre angle bague bleue 1:1 40 000 tr min led simple spray",
+  "reference": "contre-angle-dentaire-1-1-a-basse-vitesse-piece-a-main-avec-lumiere-led-et-anneau-bleu-a-fiber-optique-pulverisation-deau-interne-pour-la-dentisterie-de-precision",
+  "layout": "studio-195",
+  "photo": "data/studio/pool/195.jpg",
+  "category": "contre-angle",
+  "status": "planned",
+  "platforms": {},
+  "price": "529.99",
+  "error": ""
  }
 ]

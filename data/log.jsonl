@@ -405,3 +405,7 @@
 {"ts": "2026-12-30T16:31:58+01:00", "event": "publié", "uid": "2026-12-30-wed-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4063648829278757363"}}
 {"ts": "2026-12-30T20:21:04+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-12-30T20:21:04+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 16, "posts": 24, "stories": 53, "seuil_posts": 7}
+{"ts": "2026-12-31T01:28:00+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2026-12-31T01:28:00+01:00", "event": "planifié", "uid": "2027-01-08-fri-post", "family": "product", "title": "Turbines raccord rapide KaVo – LED triple spray", "reason": ""}
+{"ts": "2026-12-31T01:28:00+01:00", "event": "planifié", "uid": "2027-01-08-fri-story", "family": "product", "title": "Contre-angle bague bleue 1:1 40 000 tr/min LED simple spray", "reason": ""}
+{"ts": "2026-12-31T01:28:00+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 15, "posts": 24, "stories": 53, "seuil_posts": 7}
