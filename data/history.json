@@ -2068,7 +2068,16 @@
   "photo": "data/studio/pool/45.jpg",
   "category": "contre-angle",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2026-12-31T09:31:42+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2026-12-31T09:31:42+01:00"
+   }
+  },
   "price": "6779.99",
   "error": ""
  },
