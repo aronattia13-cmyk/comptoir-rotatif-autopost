@@ -1,37 +1,5 @@
 [
  {
-  "uid": "2026-12-31-thu-story",
-  "date": "2026-12-31",
-  "time": "16:30",
-  "slot": "thu-story",
-  "family": "product",
-  "surface": "story",
-  "facebook": false,
-  "status": "published",
-  "reason": "",
-  "subject": "detartreur|détartreur compatible ems woodpecker san led",
-  "reference": "10-detartreurs-compatibles-ems-woodpecker-sans-led",
-  "category": "detartreur",
-  "layout": "a-brume",
-  "photo_url": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur3_2.png?v=1750332586",
-  "photo_source": "product",
-  "price": "3029.99",
-  "lot_size": 50,
-  "title": "Détartreurs compatibles EMS Woodpecker sans LED",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/10-detartreurs-compatibles-ems-woodpecker-sans-led",
-  "payload": {
-   "image": "site/media/2026-12-31-thu-story.jpg",
-   "image_sha256": "e79053d8a05150f3d185119abf0c7b9c113a65f61af2ed8cb9e1eee63fbcb6b9",
-   "rendered_price": "3029.99",
-   "rendered_lot": 50,
-   "caption_instagram": "",
-   "caption_facebook": "",
-   "format": "story",
-   "design": "A"
-  }
- },
- {
   "uid": "2027-01-01-fri-story",
   "date": "2027-01-01",
   "time": "16:30",
@@ -61,48 +29,6 @@
    "caption_facebook": "",
    "format": "story",
    "design": "A"
-  }
- },
- {
-  "uid": "2026-12-31-thu-post",
-  "date": "2026-12-31",
-  "time": "09:30",
-  "slot": "thu-post",
-  "family": "product",
-  "surface": "post",
-  "facebook": true,
-  "status": "published",
-  "reason": "",
-  "subject": "contre-angle|contre angle 1:5 bague rouge led spray",
-  "reference": "contre-angle-1-5-bague-rouge-led-spray",
-  "category": "contre-angle",
-  "layout": "studio-45",
-  "photo_url": "data/studio/pool/45.jpg",
-  "photo_source": "studio",
-  "price": "6779.99",
-  "lot_size": 50,
-  "title": "Contre-angles 1:5 (bague rouge) LED spray",
-  "body": "",
-  "url": "https://lecomptoirdurotatif.com/products/contre-angle-1-5-bague-rouge-led-spray",
-  "payload": {
-   "studio": {
-    "id": 45,
-    "products": [
-     {
-      "handle": "contre-angle-1-5-bague-rouge-led-spray",
-      "price": "6779.99",
-      "lot": 50
-     }
-    ]
-   },
-   "image": "site/media/2026-12-31-thu-post.jpg",
-   "image_sha256": "6d4649fc96ff6bb3eb55dae51c7ddb88ce0c1b0897b09b4334b9d8e030708e78",
-   "rendered_price": "6779.99",
-   "rendered_lot": 50,
-   "caption_instagram": "Contre-angles 1:5 (bague rouge) LED spray\nLot de 50 — 6 779,99 € (soit 135,60 € l'unité)\n\nGrand lot, petit prix unitaire.\nPrix affiché pour le lot de 50 unités.\n\nTous les détails : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #contreangle #instrumentsrotatifs",
-   "caption_facebook": "Contre-angles 1:5 (bague rouge) LED spray\nLot de 50 — 6 779,99 € (soit 135,60 € l'unité)\n\nGrand lot, petit prix unitaire.\nPrix affiché pour le lot de 50 unités.\n\nFiche produit : https://lecomptoirdurotatif.com/products/contre-angle-1-5-bague-rouge-led-spray",
-   "format": "portrait",
-   "design": "studio"
   }
  },
  {
