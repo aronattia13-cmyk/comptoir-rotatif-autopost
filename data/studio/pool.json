@@ -976,7 +976,8 @@
     "headline": "Grand lot, petit prix unitaire."
    },
    "sha256": "fb1ee168b28c6d3d73ca161e25941e5dd296684753d3a11194d2f140aba1978b",
-   "pack": "pack/01.json"
+   "pack": "pack/01.json",
+   "retire": "publié"
   },
   {
    "id": 46,

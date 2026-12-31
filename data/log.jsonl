@@ -411,3 +411,5 @@
 {"ts": "2026-12-31T01:28:00+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 15, "posts": 24, "stories": 53, "seuil_posts": 7}
 {"ts": "2026-12-31T09:31:42+01:00", "event": "mode", "mode": "live"}
 {"ts": "2026-12-31T09:31:42+01:00", "event": "posts archivés", "nombre": 1}
+{"ts": "2026-12-31T09:32:10+01:00", "event": "publié", "uid": "2026-12-31-thu-post", "links": {"instagram": "https://www.instagram.com/p/Dhmzfprmr3g/", "facebook": "https://www.facebook.com/122121827061321317/posts/122125537719321317"}}
+{"ts": "2026-12-31T09:32:10+01:00", "event": "posts publiés retirés du stock", "creations": ["studio-45"]}
