@@ -1090,7 +1090,8 @@
     "headline": "Voir grand, payer moins l’unité."
    },
    "sha256": "58569aeac08aa04a45a14ec6ffe8bfc04d08c20825c02bae6aee7ac2aaec0a25",
-   "pack": "pack/01.json"
+   "pack": "pack/01.json",
+   "retire": "publié"
   },
   {
    "id": 52,
