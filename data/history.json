@@ -2103,7 +2103,16 @@
   "photo": "data/studio/pool/51.jpg",
   "category": "detartreur",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2027-01-01T09:31:40+01:00"
+   },
+   "facebook": {
+    "status": "reserve",
+    "ts": "2027-01-01T09:31:40+01:00"
+   }
+  },
   "price": "3029.99",
   "error": ""
  },

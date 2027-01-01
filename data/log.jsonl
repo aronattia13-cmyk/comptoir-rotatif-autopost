@@ -421,3 +421,5 @@
 {"ts": "2027-01-01T01:33:21+01:00", "event": "planifié", "uid": "2027-01-09-sat-post", "family": "tip", "title": "Le stock ne se divise pas. Il se multiplie.", "reason": ""}
 {"ts": "2027-01-01T01:33:21+01:00", "event": "planifié", "uid": "2027-01-09-sat-story", "family": "product", "title": "Turbine raccord rapide KaVo – LED triple spray", "reason": ""}
 {"ts": "2027-01-01T01:33:21+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 14, "posts": 23, "stories": 53, "seuil_posts": 7}
+{"ts": "2027-01-01T09:31:40+01:00", "event": "mode", "mode": "live"}
+{"ts": "2027-01-01T09:31:40+01:00", "event": "posts archivés", "nombre": 1}
