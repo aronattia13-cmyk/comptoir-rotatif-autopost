@@ -1975,7 +1975,12 @@
   "photo": "https://cdn.shopify.com/s/files/1/0931/4163/1299/files/detartreur_3_2.png?v=1750327468",
   "category": "detartreur",
   "status": "planned",
-  "platforms": {},
+  "platforms": {
+   "instagram": {
+    "status": "reserve",
+    "ts": "2027-01-01T16:31:35+01:00"
+   }
+  },
   "price": "349.99",
   "error": ""
  },
