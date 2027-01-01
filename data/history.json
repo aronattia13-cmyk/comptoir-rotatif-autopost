@@ -2330,5 +2330,37 @@
   "platforms": {},
   "price": "529.99",
   "error": ""
+ },
+ {
+  "uid": "2027-01-09-sat-post",
+  "date": "2027-01-09",
+  "slot": "sat-post",
+  "family": "tip",
+  "surface": "post",
+  "subject": "studio-255",
+  "reference": "article",
+  "layout": "studio-255",
+  "photo": "data/studio/pool/255.jpg",
+  "category": "article",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
+ },
+ {
+  "uid": "2027-01-09-sat-story",
+  "date": "2027-01-09",
+  "slot": "sat-story",
+  "family": "product",
+  "surface": "story",
+  "subject": "turbine|turbine raccord rapide kavo led triple spray",
+  "reference": "turbine",
+  "layout": "studio-18",
+  "photo": "data/studio/pool/18.jpg",
+  "category": "turbine",
+  "status": "planned",
+  "platforms": {},
+  "price": "549.99",
+  "error": ""
  }
 ]

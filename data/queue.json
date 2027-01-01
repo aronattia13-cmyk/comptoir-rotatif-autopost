@@ -658,5 +658,83 @@
    "format": "story",
    "design": "studio"
   }
+ },
+ {
+  "uid": "2027-01-09-sat-post",
+  "date": "2027-01-09",
+  "time": "09:30",
+  "slot": "sat-post",
+  "family": "tip",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "studio-255",
+  "reference": "article",
+  "category": "article",
+  "layout": "studio-255",
+  "photo_url": "data/studio/pool/255.jpg",
+  "photo_source": "studio",
+  "price": "",
+  "lot_size": 0,
+  "title": "Le stock ne se divise pas. Il se multiplie.",
+  "body": "Deux, trois, quatre praticiens sous le même toit : le réflexe est de partager les instruments.\n\nC’est l’inverse qu’il faut faire. Dans un cabinet de groupe, le stock ne se divise pas entre praticiens, il se multiplie par leur nombre.",
+  "url": "",
+  "payload": {
+   "studio": {
+    "id": 255,
+    "products": []
+   },
+   "image": "site/media/2027-01-09-sat-post.jpg",
+   "image_sha256": "4d84cbc34c1bfc9b8f75b3c11aa1c1f5d8bce62285ec10fac767cbf71b2d5460",
+   "rendered_price": "",
+   "rendered_lot": 0,
+   "caption_instagram": "Deux, trois, quatre praticiens sous le même toit : le réflexe est de partager les instruments.\n\nC’est l’inverse qu’il faut faire. Dans un cabinet de groupe, le stock ne se divise pas entre praticiens, il se multiplie par leur nombre.\n\nL'article complet : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #organisationcabinet #materieldentaire",
+   "caption_facebook": "Deux, trois, quatre praticiens sous le même toit : le réflexe est de partager les instruments.\n\nC’est l’inverse qu’il faut faire. Dans un cabinet de groupe, le stock ne se divise pas entre praticiens, il se multiplie par leur nombre.\n\nL'article complet : https://lecomptoirdurotatif.com/blogs/infos/organisation-rationnelle-et-choix-malins-pour-survivre-aux-nouvelles-contraintes-reglementaires-dans-les-cabinets-dentaires",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-09-sat-story",
+  "date": "2027-01-09",
+  "time": "16:30",
+  "slot": "sat-story",
+  "family": "product",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "turbine|turbine raccord rapide kavo led triple spray",
+  "reference": "turbine",
+  "category": "turbine",
+  "layout": "studio-18",
+  "photo_url": "data/studio/pool/18.jpg",
+  "photo_source": "studio",
+  "price": "549.99",
+  "lot_size": 5,
+  "title": "Turbine raccord rapide KaVo – LED triple spray",
+  "body": "",
+  "url": "https://lecomptoirdurotatif.com/products/turbine",
+  "payload": {
+   "studio": {
+    "id": 18,
+    "products": [
+     {
+      "handle": "turbine",
+      "price": "549.99",
+      "lot": 5
+     }
+    ]
+   },
+   "image": "site/media/2027-01-09-sat-story.jpg",
+   "image_sha256": "a1e45b257a152b3fe88e16ddbf585af0cf9136d7265961f099583f5187ca4457",
+   "rendered_price": "549.99",
+   "rendered_lot": 5,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "studio"
+  }
  }
 ]

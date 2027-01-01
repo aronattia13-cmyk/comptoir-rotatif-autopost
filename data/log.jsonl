@@ -417,3 +417,7 @@
 {"ts": "2026-12-31T16:51:20+01:00", "event": "publié", "uid": "2026-12-31-thu-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4064383306602199453"}}
 {"ts": "2026-12-31T20:20:33+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
 {"ts": "2026-12-31T20:20:33+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 15, "posts": 23, "stories": 53, "seuil_posts": 7}
+{"ts": "2027-01-01T01:33:21+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2027-01-01T01:33:21+01:00", "event": "planifié", "uid": "2027-01-09-sat-post", "family": "tip", "title": "Le stock ne se divise pas. Il se multiplie.", "reason": ""}
+{"ts": "2027-01-01T01:33:21+01:00", "event": "planifié", "uid": "2027-01-09-sat-story", "family": "product", "title": "Turbine raccord rapide KaVo – LED triple spray", "reason": ""}
+{"ts": "2027-01-01T01:33:21+01:00", "event": "stock", "posts_programmes": 9, "posts_libres": 14, "posts": 23, "stories": 53, "seuil_posts": 7}
