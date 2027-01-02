@@ -439,3 +439,5 @@
 {"ts": "2027-01-02T09:32:28+01:00", "event": "posts publiés retirés du stock", "creations": ["studio-54"]}
 {"ts": "2027-01-02T16:31:36+01:00", "event": "mode", "mode": "live"}
 {"ts": "2027-01-02T16:31:48+01:00", "event": "publié", "uid": "2027-01-02-sat-story", "links": {"instagram": "https://www.instagram.com/stories/lecomptoirdurotatif/4065823067191894444"}}
+{"ts": "2027-01-02T20:20:39+01:00", "event": "catalogue", "products": 15, "publishable": 14, "articles": 3}
+{"ts": "2027-01-02T20:20:39+01:00", "event": "stock", "posts_programmes": 8, "posts_libres": 13, "posts": 21, "stories": 53, "seuil_posts": 7}
