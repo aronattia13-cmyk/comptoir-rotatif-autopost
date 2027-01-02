@@ -437,3 +437,4 @@
 {"ts": "2027-01-02T09:32:02+01:00", "event": "posts archivés", "nombre": 1}
 {"ts": "2027-01-02T09:32:28+01:00", "event": "publié", "uid": "2027-01-02-sat-post", "links": {"instagram": "https://www.instagram.com/p/Dhr9HyUD_uG/", "facebook": "https://www.facebook.com/122121827061321317/posts/122125697061321317"}}
 {"ts": "2027-01-02T09:32:28+01:00", "event": "posts publiés retirés du stock", "creations": ["studio-54"]}
+{"ts": "2027-01-02T16:31:36+01:00", "event": "mode", "mode": "live"}
