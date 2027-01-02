@@ -1150,7 +1150,8 @@
     "headline": "Pensé pour les équipes."
    },
    "sha256": "d33c4a1b35e60088175546f9355dd5b511a055abdfde74d4e4289abb92885641",
-   "pack": "pack/01.json"
+   "pack": "pack/01.json",
+   "retire": "publié"
   },
   {
    "id": 55,
