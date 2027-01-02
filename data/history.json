@@ -2381,5 +2381,37 @@
   "platforms": {},
   "price": "549.99",
   "error": ""
+ },
+ {
+  "uid": "2027-01-10-sun-post",
+  "date": "2027-01-10",
+  "slot": "sun-post",
+  "family": "service",
+  "surface": "post",
+  "subject": "studio-251",
+  "reference": "gravure",
+  "layout": "studio-251",
+  "photo": "data/studio/pool/251.jpg",
+  "category": "gravure",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
+ },
+ {
+  "uid": "2027-01-10-sun-story",
+  "date": "2027-01-10",
+  "slot": "sun-story",
+  "family": "service",
+  "surface": "story",
+  "subject": "gravure-un-instrument",
+  "reference": "gravure",
+  "layout": "a-gravure-brume",
+  "photo": "",
+  "category": "service",
+  "status": "planned",
+  "platforms": {},
+  "price": "",
+  "error": ""
  }
 ]

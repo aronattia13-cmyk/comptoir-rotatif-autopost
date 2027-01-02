@@ -662,5 +662,74 @@
    "format": "story",
    "design": "studio"
   }
+ },
+ {
+  "uid": "2027-01-10-sun-post",
+  "date": "2027-01-10",
+  "time": "09:30",
+  "slot": "sun-post",
+  "family": "service",
+  "surface": "post",
+  "facebook": true,
+  "status": "planned",
+  "reason": "",
+  "subject": "studio-251",
+  "reference": "gravure",
+  "category": "gravure",
+  "layout": "studio-251",
+  "photo_url": "data/studio/pool/251.jpg",
+  "photo_source": "studio",
+  "price": "",
+  "lot_size": 0,
+  "title": "Faire graver ses instruments, en trois étapes.",
+  "body": "Faire graver ses instruments, comment ça se passe ?\n\n1. Vous nous écrivez sur WhatsApp.\n2. Vous nous dites ce que vous voulez graver, et sur quels instruments.\n3. On vous répond avec la marche à suivre.",
+  "url": "",
+  "payload": {
+   "studio": {
+    "id": 251,
+    "products": []
+   },
+   "image": "site/media/2027-01-10-sun-post.jpg",
+   "image_sha256": "2ed7a9f0884dc6c1a88dd383dc0dbe1719995551935b535fd76bcc22ae4cf9a3",
+   "rendered_price": "",
+   "rendered_lot": 0,
+   "caption_instagram": "Faire graver ses instruments, comment ça se passe ?\n\n1. Vous nous écrivez sur WhatsApp.\n2. Vous nous dites ce que vous voulez graver, et sur quels instruments.\n3. On vous répond avec la marche à suivre.\n\nÉcrivez-nous sur WhatsApp : lien en bio.\n\n#chirurgiendentiste #cabinetdentaire #dentiste #gravure #organisationcabinet",
+   "caption_facebook": "Faire graver ses instruments, comment ça se passe ?\n\n1. Vous nous écrivez sur WhatsApp.\n2. Vous nous dites ce que vous voulez graver, et sur quels instruments.\n3. On vous répond avec la marche à suivre.\n\nÉcrivez-nous sur WhatsApp : https://wa.me/33695990096?text=Bonjour%2C%20je%20souhaite%20des%20renseignements%20sur%20la%20gravure%20personnalis%C3%A9e%20des%20instruments%20dentaires.",
+   "format": "portrait",
+   "design": "studio"
+  }
+ },
+ {
+  "uid": "2027-01-10-sun-story",
+  "date": "2027-01-10",
+  "time": "16:30",
+  "slot": "sun-story",
+  "family": "service",
+  "surface": "story",
+  "facebook": false,
+  "status": "planned",
+  "reason": "",
+  "subject": "gravure-un-instrument",
+  "reference": "gravure",
+  "category": "service",
+  "layout": "a-gravure-brume",
+  "photo_url": "",
+  "photo_source": "typographic",
+  "price": "",
+  "lot_size": 0,
+  "title": "Un instrument, un collaborateur",
+  "body": "La gravure personnalisée permet de savoir à qui revient chaque instrument rotatif.",
+  "url": "",
+  "payload": {
+   "whatsapp_link": "https://wa.me/33695990096?text=Bonjour%2C%20je%20souhaite%20des%20renseignements%20sur%20la%20gravure%20personnalis%C3%A9e%20des%20instruments%20dentaires.",
+   "image": "site/media/2027-01-10-sun-story.jpg",
+   "image_sha256": "62e10d89ddafcac6fb9edd89852b8cac596f9b4efe1aed03000756def18992e0",
+   "rendered_price": "",
+   "rendered_lot": 0,
+   "caption_instagram": "",
+   "caption_facebook": "",
+   "format": "story",
+   "design": "A"
+  }
  }
 ]
